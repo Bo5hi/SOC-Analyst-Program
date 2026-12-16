@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MCCoE SOC Analyst Program</title>
 <link rel="icon" href="assets/mccoe-logo.png">
+<script>try { if (localStorage.getItem('soc_theme') === 'dark') document.documentElement.setAttribute('data-theme', 'dark'); } catch (e) {}</script>
 <link rel="stylesheet" href="styles.css">
 <link rel="stylesheet" href="css/tools/base.css">
 <link rel="stylesheet" href="css/tools/edr.css">
@@ -56,6 +57,7 @@
     </nav>
     <div class="user">
       <span id="user-name"></span>
+      <button class="btn btn-ghost btn-sm theme-toggle" id="theme-toggle" type="button" aria-pressed="false">Dark mode</button>
       <button class="btn btn-ghost btn-sm" id="signout">Sign out</button>
     </div>
   </header>

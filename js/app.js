@@ -55,6 +55,21 @@
     });
   });
 
+  var themeBtn = document.getElementById('theme-toggle');
+  function showTheme() {
+    var dark = document.documentElement.getAttribute('data-theme') === 'dark';
+    themeBtn.textContent = dark ? 'Light mode' : 'Dark mode';
+    themeBtn.setAttribute('aria-pressed', dark ? 'true' : 'false');
+  }
+  themeBtn.onclick = function () {
+    var dark = document.documentElement.getAttribute('data-theme') !== 'dark';
+    if (dark) document.documentElement.setAttribute('data-theme', 'dark');
+    else document.documentElement.removeAttribute('data-theme');
+    try { localStorage.setItem('soc_theme', dark ? 'dark' : 'light'); } catch (e) {}
+    showTheme();
+  };
+  showTheme();
+
   document.getElementById('signout').onclick = function () {
     if (SOC.user && SOC.data) SOC.save();
     SOC.signOut();

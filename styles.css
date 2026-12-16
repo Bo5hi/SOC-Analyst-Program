@@ -610,3 +610,69 @@ details.weekhead[open] > summary { margin-bottom: 8px; }
 .lesson-video video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #14171d; border-radius: 8px; }
 .lesson-video-cap { font-size: 13px; margin-top: 6px; }
 .lesson-video-cap .eyebrow { display: inline; margin-right: 4px; }
+
+/* Dark mode: course pages only. Tools and the Search app keep their product look, so they get the light colors back. */
+@media screen {
+  html[data-theme="dark"] {
+    color-scheme: dark;
+    --bg: #0f1217;
+    --card: #181c23;
+    --ink: #e4e7ec;
+    --muted: #9ba3b0;
+    --line: #2d333d;
+    --red: #d42a22;
+    --red-dark: #ff8076;
+    --red-tint: #35191a;
+    --top: #090b0e;
+    --green: #5cc78d;
+    --green-tint: #14301f;
+    --amber: #e8b866;
+    --amber-tint: #30260f;
+    --blue-tint: #222935;
+    --shadow: none;
+  }
+  html[data-theme="dark"] .tool-host,
+  html[data-theme="dark"] .ks {
+    color-scheme: light;
+    --bg: #f3f4f6;
+    --card: #ffffff;
+    --ink: #1b2130;
+    --muted: #5d6676;
+    --line: #e1e4ea;
+    --red-dark: #a91f19;
+    --red-tint: #fdeceb;
+    --green: #1d7f45;
+    --green-tint: #e6f4ec;
+    --amber: #9a6512;
+    --amber-tint: #fdf3e1;
+    --blue-tint: #eef2f8;
+    color: var(--ink);
+  }
+  html[data-theme="dark"] .tool-host { background: var(--bg); border-radius: var(--radius); padding: 14px 16px; }
+  html[data-theme="dark"] .btn-primary:hover { background: #b3231c; }
+  html[data-theme="dark"] .banner { border-bottom-color: #5a4520; }
+  html[data-theme="dark"] .progress { background: #2d333d; }
+  html[data-theme="dark"] .wk-outline { background: #141820; }
+  html[data-theme="dark"] .wk-done, html[data-theme="dark"] .task-ok, html[data-theme="dark"] .q-right { border-color: #2f6b47 !important; }
+  html[data-theme="dark"] .wk-active { background: #e4e7ec; border-color: #e4e7ec; color: #0f1217; }
+  html[data-theme="dark"] .num { color: #fff; background: #3a4250; }
+  html[data-theme="dark"] .steptab .num { background: #3a4250; }
+  html[data-theme="dark"] .steptab-done .num { background: #1d7f45; }
+  html[data-theme="dark"] .steptab-active .num { background: var(--red); }
+  html[data-theme="dark"] .lesson th, html[data-theme="dark"] .brief th { background: #1f242d; }
+  html[data-theme="dark"] .brief, html[data-theme="dark"] .exam-locked, html[data-theme="dark"] .rubric, html[data-theme="dark"] .pf-empty, html[data-theme="dark"] .lab-side, html[data-theme="dark"] .wk-outline { background: #141820; }
+  html[data-theme="dark"] textarea, html[data-theme="dark"] select, html[data-theme="dark"] input[type="text"], html[data-theme="dark"] .login-card input { background: #0f1217; color: var(--ink); border-color: #3a4250; }
+  html[data-theme="dark"] .opt:hover, html[data-theme="dark"] .qitem:hover, html[data-theme="dark"] .toc-item:hover { background: #222833; }
+  html[data-theme="dark"] .q-wrong, html[data-theme="dark"] .task-wrong { border-color: #6b2f2b !important; }
+  html[data-theme="dark"] .task-revealed { border-color: #6b5320; }
+  html[data-theme="dark"] .explain, html[data-theme="dark"] .note { background: #1f242d; }
+  html[data-theme="dark"] .qitem-active { border-color: #3a4452; }
+  html[data-theme="dark"] .lesson code, html[data-theme="dark"] .brief code, html[data-theme="dark"] .task code { background: #262c36; }
+  html[data-theme="dark"] .lesson pre code, html[data-theme="dark"] .brief pre code { background: none; }
+  html[data-theme="dark"] .lab-file { background: var(--card); }
+  html[data-theme="dark"] .toc-check { border-color: #4a5260; }
+  html[data-theme="dark"] .toc-done .toc-check { border-color: var(--green); background: var(--green); color: #0f1217; }
+  html[data-theme="dark"] .evidence, html[data-theme="dark"] .lesson pre, html[data-theme="dark"] .brief pre, html[data-theme="dark"] pre.data, html[data-theme="dark"] pre.doc-view { background: #0a0c10; border: 1px solid #2d333d; }
+  html[data-theme="dark"] .btn-primary, html[data-theme="dark"] .pill-done, html[data-theme="dark"] .tag { font-weight: 600; }
+}
+.theme-toggle { white-space: nowrap; }
