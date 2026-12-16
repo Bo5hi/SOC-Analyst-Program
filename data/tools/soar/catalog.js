@@ -1,0 +1,5 @@
+SOC_TOOLS.registerCatalog('soar', [
+  { id: 'soar-tutorial', title: 'Tutorial: risky sign-in triage', week: '', summary: 'Six Entra ID risky sign-in alerts. Enrich the source IP (watch the 4-per-minute plan limit), branch on the score, look up whether the user is a VIP, count failures in the SIEM, and give every path a disposition. An example playbook is included.' },
+  { id: 'w10-edr-malware', title: 'Week 10 Day 3: KST-PB-07 EDR malware alerts', week: 10, summary: 'The 12 EDR alerts of 17 March 2027 with ThreatRep detections, the approval log and the SOC time model. Build KST-PB-07 as deployed (dedupe, enrich, branches A to D) and check your paper walkthrough.' },
+  { id: 'w10-phish-triage', title: 'Week 10 Day 4: KST-PB-12 on 20 reported emails', week: 10, summary: 'The 20 user-reported emails from the week of 15 March 2027 with URL reputation, attachment sandbox, DMARC, simulation header and an AI summary step. Build KST-PB-12 rule by rule, run it, then test a rule-order change.' }
+]);

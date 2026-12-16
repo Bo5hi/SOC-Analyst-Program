@@ -1,0 +1,155 @@
+{
+ "name": "AA27-063A COPPER FOUNDRY",
+ "versions": {
+  "attack": "20",
+  "navigator": "5.3.2",
+  "layer": "4.5"
+ },
+ "domain": "enterprise-attack",
+ "description": "Espionage actor targeting engineering data at U.S. industrial manufacturers (fictional advisory, released 4 March 2027).",
+ "sorting": 0,
+ "layout": {
+  "layout": "side",
+  "aggregateFunction": "average",
+  "showID": false,
+  "showName": true,
+  "showAggregateScores": false,
+  "countUnscored": false,
+  "expandedSubtechniques": "annotated"
+ },
+ "hideDisabled": false,
+ "techniques": [
+  {
+   "techniqueID": "T1190",
+   "color": "",
+   "comment": "Exploits VPN appliance vulnerabilities",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1133",
+   "color": "",
+   "comment": "Uses the victim's VPN",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1078.002",
+   "color": "",
+   "comment": "Signs in with stuffed or stolen domain credentials",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1021.001",
+   "color": "",
+   "comment": "RDP from the VPN pool to workstations",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1053.005",
+   "color": "",
+   "comment": "SYSTEM task launching the implant",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1036.004",
+   "color": "",
+   "comment": "Task names and folders imitate Windows tasks",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1003.001",
+   "color": "",
+   "comment": "MiniDump of LSASS through comsvcs.dll",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1218.011",
+   "color": "",
+   "comment": "rundll32.exe used to call comsvcs.dll",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1071.001",
+   "color": "",
+   "comment": "HTTPS beacon every five minutes",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1560.001",
+   "color": "",
+   "comment": "7za.exe password-protected archives",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1567.002",
+   "color": "",
+   "comment": "Renamed rclone uploads to cloud storage",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  }
+ ],
+ "gradient": {
+  "colors": [
+   "#ffffffff",
+   "#90caf9ff",
+   "#1e66c8ff"
+  ],
+  "minValue": 0,
+  "maxValue": 1
+ },
+ "legendItems": [
+  {
+   "label": "Used by COPPER FOUNDRY",
+   "color": "#1e66c8"
+  }
+ ],
+ "metadata": [],
+ "links": [],
+ "showTacticRowBackground": false,
+ "tacticRowBackground": "#dddddd",
+ "selectTechniquesAcrossTactics": true,
+ "selectSubtechniquesWithParent": false,
+ "selectVisibleTechniques": false
+}

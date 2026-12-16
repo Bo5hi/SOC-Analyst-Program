@@ -1,0 +1,11 @@
+TimeGenerated,OperationName,Category,Result,LoggedByService,InitiatedByUPN,InitiatedByIP,TargetName,TargetType,Detail
+2027-03-02T14:31:02.000Z,Reset user password,UserManagement,success,Self-service Password Management,adm_jsmith@kestrelmfg.example,10.10.40.12,kdunn@kestrelmfg.example,User,Admin reset password for user
+2027-03-02T14:33:40.000Z,Update user,UserManagement,success,Core Directory,adm_jsmith@kestrelmfg.example,10.10.40.12,kdunn@kestrelmfg.example,User,Modified: StsRefreshTokensValidFrom
+2027-03-02T15:02:15.000Z,Add member to group,GroupManagement,success,Core Directory,adm_jsmith@kestrelmfg.example,10.10.40.12,SG-Plant1-Supervisors,Group,Member added: gramos@kestrelmfg.example
+2027-03-02T15:33:12.000Z,Add service principal,ApplicationManagement,success,Core Directory,mreyes@kestrelmfg.example,192.0.2.140,Mail Archive Sync,ServicePrincipal,AppId: 7c2e91d4-5b8a-4f3e-9d16-0a4b8e2f7c35; Publisher: unverified
+2027-03-02T15:33:12.000Z,Add delegated permission grant,ApplicationManagement,success,Core Directory,mreyes@kestrelmfg.example,192.0.2.140,Microsoft Graph,ServicePrincipal,DelegatedPermissionGrant.Scope: Mail.ReadWrite Mail.Send offline_access User.Read
+2027-03-02T15:33:12.000Z,Consent to application,ApplicationManagement,success,Core Directory,mreyes@kestrelmfg.example,192.0.2.140,Mail Archive Sync,ServicePrincipal,ConsentContext.IsAdminConsent: False; ConsentAction.Permissions: Scope: Mail.ReadWrite Mail.Send offline_access User.Read
+2027-03-02T15:46:30.000Z,User registered security info,UserManagement,success,Authentication Methods,mreyes@kestrelmfg.example,192.0.2.140,mreyes@kestrelmfg.example,User,User registered Authenticator App with Notification and Code
+2027-03-02T16:20:55.000Z,Consent to application,ApplicationManagement,success,Core Directory,adm_jsmith@kestrelmfg.example,10.10.40.12,Kestrel Expense Portal,ServicePrincipal,ConsentContext.IsAdminConsent: True; ConsentAction.Permissions: Scope: User.Read
+2027-03-02T17:05:48.000Z,User registered security info,UserManagement,success,Authentication Methods,bwright@kestrelmfg.example,203.0.113.5,bwright@kestrelmfg.example,User,User registered Authenticator App with Notification and Code
+2027-03-02T18:40:13.000Z,Update user,UserManagement,success,Core Directory,adm_jsmith@kestrelmfg.example,10.10.40.12,xchen@kestrelmfg.example,User,"Modified: Department, JobTitle"

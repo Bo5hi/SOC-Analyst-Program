@@ -1,0 +1,16 @@
+{
+  "events": {
+    "kst-vpn-01-2027-02-06-to-03-07.csv": {
+      "index": "vpn",
+      "sourcetype": "kestrel:vpn",
+      "timeField": "time_utc",
+      "host": "KST-VPN-01",
+      "format": "csv"
+    }
+  },
+  "lookups": {
+    "aa27-063a-iocs.csv": {
+      "lookup": "aa27_063a_iocs"
+    }
+  }
+}

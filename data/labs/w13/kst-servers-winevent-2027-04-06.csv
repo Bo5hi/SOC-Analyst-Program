@@ -1,0 +1,907 @@
+TimeCreated,Computer,LogName,EventCode,TargetUserName,TargetDomainName,SubjectUserName,LogonType,IpAddress,WorkstationName,LogonProcessName,AuthenticationPackageName,LmPackageName,KeyLength,TargetLogonId,Status,SubStatus,FailureReason,ShareName,ServiceName,ServiceFileName,ServiceStartType,ServiceAccount,PrivilegeList,Image,ProcessId,ParentImage,ParentProcessId,CommandLine,TargetFilename,PackageName,ErrorCode,Message
+2027-04-06 13:00:39,KST-DC-01,Security,4776,scanner_mfp,,,,,KST-MFP-05,,,,,,,,,,,,,,,,,,,,,MICROSOFT_AUTHENTICATION_PACKAGE_V1_0,0x0,The computer attempted to validate the credentials for an account.
+2027-04-06 13:01:52,KST-FS-01,Security,4624,mreyes,KESTREL,,3,10.10.20.64,KST-PUR-WS-004,Kerberos,Kerberos,,,0x1C94CB1,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 13:01:53,KST-FS-01,Security,5140,mreyes,KESTREL,,,10.10.20.64,,,,,,,,,,\\*\Purchasing,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 13:02:00,KST-DC-01,Security,4769,dkim@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.30.61,,,,,,,0x0,,,,krbtgt,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 13:02:19,KST-FS-01,Security,4624,tgarcia,KESTREL,,3,10.10.20.88,KST-LT-0388,Kerberos,Kerberos,,,0x7A346C9,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 13:02:19,KST-FS-01,Security,5140,tgarcia,KESTREL,,,10.10.20.88,,,,,,,,,,\\*\Engineering,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 13:02:21,KST-DC-01,Security,4769,kmorgan@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.50.14,,,,,,,0x0,,,,KST-SQL-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 13:04:31,KST-FS-01,Security,4624,tgarcia,KESTREL,,3,10.10.20.88,KST-LT-0388,Kerberos,Kerberos,,,0xFD41965,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 13:04:31,KST-FS-01,Security,5140,tgarcia,KESTREL,,,10.10.20.88,,,,,,,,,,\\*\Engineering,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 13:05:15,KST-FS-01,Security,4624,bnguyen,KESTREL,,3,10.10.20.52,KST-FIN-WS-005,Kerberos,Kerberos,,,0x22B6A90,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 13:05:15,KST-FS-01,Security,5140,bnguyen,KESTREL,,,10.10.20.52,,,,,,,,,,\\*\Finance,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 13:05:18,KST-FS-01,Security,4624,tgarcia,KESTREL,,3,10.10.20.88,KST-LT-0388,Kerberos,Kerberos,,,0xD3BFBEC,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 13:05:18,KST-FS-01,Security,5140,tgarcia,KESTREL,,,10.10.20.88,,,,,,,,,,\\*\Engineering,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 13:05:27,KST-FS-01,Security,4624,KST-BKP-01$,KESTREL,,3,10.20.6.10,KST-BKP-01,Kerberos,Kerberos,,,0x6176080,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 13:05:27,KST-FS-01,Security,5140,KST-BKP-01$,KESTREL,,,10.20.6.10,,,,,,,,,,\\*\IPC$,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 13:05:38,KST-DC-01,Security,4769,afoster@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.50.41,,,,,,,0x0,,,,KST-SQL-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 13:05:47,KST-DC-01,Security,4768,cbrooks,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.30.73,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 13:06:45,KST-DC-01,Security,4769,rpatel@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.30.88,,,,,,,0x0,,,,KST-FS-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 13:06:46,KST-DC-02,Security,4768,dlang,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.20.15,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 13:07:10,KST-DC-02,Security,4768,rpatel,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.30.88,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 13:08:00,KST-DC-01,Security,4769,tgarcia@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.20.88,,,,,,,0x0,,,,KST-SQL-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 13:08:29,KST-DC-02,Security,4768,bcole,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.20.39,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 13:09:05,KST-FS-01,Security,4624,lmorris,KESTREL,,3,10.10.50.29,KST-HR-WS-009,Kerberos,Kerberos,,,0xCE32B22,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 13:09:05,KST-FS-01,Security,5140,lmorris,KESTREL,,,10.10.50.29,,,,,,,,,,\\*\HR,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 13:09:06,KST-DC-01,Security,4769,tgarcia@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.20.88,,,,,,,0x0,,,,KST-SQL-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 13:10:26,KST-DC-01,Security,4768,hpark,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.40.33,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 13:11:38,KST-FS-01,Security,4624,jsmith,KESTREL,,3,10.10.40.12,KST-IT-WS-002,Kerberos,Kerberos,,,0xA9FD9A3,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 13:11:38,KST-FS-01,Security,5140,jsmith,KESTREL,,,10.10.40.12,,,,,,,,,,\\*\IT,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 13:11:42,KST-DC-02,Security,4768,mortiz,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.20.95,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 13:12:09,KST-DC-01,Security,4769,lmorris@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.50.29,,,,,,,0x0,,,,KST-EXCH-HYB-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 13:12:34,KST-DC-01,Security,4769,rpatel@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.30.88,,,,,,,0x0,,,,krbtgt,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 13:12:37,KST-FS-01,Security,4634,lmorris,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 13:14:13,KST-FS-01,Security,4634,jsmith,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 13:14:16,KST-DC-01,Security,4769,ewalsh@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.30.66,,,,,,,0x0,,,,KST-ERP-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 13:14:41,KST-DC-02,Security,4768,tgarcia,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.20.88,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 13:15:09,KST-BKP-01,Security,4624,svc_backup,KESTREL,,5,-,-,Advapi,Negotiate,,,0x42D306B,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 13:15:29,KST-FS-01,Security,4624,svc_scan,KESTREL,,3,10.20.5.40,KST-VSCAN-01,Kerberos,Kerberos,,,0xBA5C436,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 13:15:48,KST-DC-01,Security,4768,dkim,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.30.61,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 13:15:56,KST-FS-01,Security,4624,tgarcia,KESTREL,,3,10.10.20.88,KST-LT-0388,Kerberos,Kerberos,,,0x89C57EE,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 13:15:56,KST-FS-01,Security,5140,tgarcia,KESTREL,,,10.10.20.88,,,,,,,,,,\\*\Engineering,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 13:15:59,KST-DC-02,Security,4769,ewalsh@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.30.66,,,,,,,0x0,,,,KST-SQL-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 13:16:03,KST-FS-01,Security,4624,dkim,KESTREL,,3,10.10.30.61,KST-ENG-WS-011,Kerberos,Kerberos,,,0xD34AD56,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 13:16:03,KST-FS-01,Security,5140,dkim,KESTREL,,,10.10.30.61,,,,,,,,,,\\*\Engineering,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 13:17:47,KST-DC-02,Security,4768,bcole,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.20.39,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 13:18:09,KST-DC-02,Security,4768,cbrooks,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.30.73,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 13:19:43,KST-BKP-01,Security,4624,svc_backup,KESTREL,,5,-,-,Advapi,Negotiate,,,0x2A2143D,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 13:20:16,KST-BKP-01,Security,4624,svc_backup,KESTREL,,5,-,-,Advapi,Negotiate,,,0xE5B91CE,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 13:20:35,KST-DC-01,Security,4768,bnguyen,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.20.52,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 13:20:39,KST-FS-01,Security,4624,rpatel,KESTREL,,3,10.10.30.88,KST-LT-0118,Kerberos,Kerberos,,,0x8327239,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 13:20:39,KST-FS-01,Security,5140,rpatel,KESTREL,,,10.10.30.88,,,,,,,,,,\\*\Engineering,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 13:23:06,KST-FS-01,Security,4624,mortiz,KESTREL,,3,10.10.20.95,KST-FIN-WS-016,Kerberos,Kerberos,,,0xD005464,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 13:23:06,KST-FS-01,Security,5140,mortiz,KESTREL,,,10.10.20.95,,,,,,,,,,\\*\Finance,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 13:23:08,KST-DC-01,Security,4769,mortiz@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.20.95,,,,,,,0x0,,,,krbtgt,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 13:24:59,KST-FS-01,Security,4624,mortiz,KESTREL,,3,10.10.20.95,KST-FIN-WS-016,Kerberos,Kerberos,,,0xBFD1181,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 13:24:59,KST-FS-01,Security,5140,mortiz,KESTREL,,,10.10.20.95,,,,,,,,,,\\*\Finance,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 13:25:03,KST-BKP-01,Security,4624,svc_backup,KESTREL,,5,-,-,Advapi,Negotiate,,,0xFB58481,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 13:25:10,KST-DC-02,Security,4768,ewalsh,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.30.66,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 13:25:24,KST-DC-01,Security,4769,rdiaz@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.30.24,,,,,,,0x0,,,,KST-SQL-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 13:25:58,KST-DC-01,Security,4769,bcole@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.20.39,,,,,,,0x0,,,,KST-EXCH-HYB-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 13:26:39,KST-FS-01,Security,4624,kmorgan,KESTREL,,3,10.10.50.14,KST-HR-WS-004,Kerberos,Kerberos,,,0x291F6C4,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 13:26:39,KST-FS-01,Security,5140,kmorgan,KESTREL,,,10.10.50.14,,,,,,,,,,\\*\HR,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 13:27:05,KST-FS-01,Security,4624,bnguyen,KESTREL,,3,10.10.20.52,KST-FIN-WS-005,Kerberos,Kerberos,,,0xE49A2B7,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 13:27:05,KST-FS-01,Security,5140,bnguyen,KESTREL,,,10.10.20.52,,,,,,,,,,\\*\Finance,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 13:27:48,KST-DC-01,Security,4769,rdiaz@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.30.24,,,,,,,0x0,,,,KST-SQL-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 13:27:59,KST-FS-01,Security,4634,mreyes,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 13:29:08,KST-FS-01,Security,4634,dkim,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 13:29:10,KST-BKP-01,Security,4624,svc_backup,KESTREL,,5,-,-,Advapi,Negotiate,,,0xCFD436F,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 13:29:10,KST-BKP-01,Security,4624,svc_backup,KESTREL,,5,-,-,Advapi,Negotiate,,,0x5F220C3,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 13:30:35,KST-FS-01,Security,4624,cbrooks,KESTREL,,3,10.10.30.73,KST-LT-0263,Kerberos,Kerberos,,,0xA05B460,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 13:30:35,KST-FS-01,Security,5140,cbrooks,KESTREL,,,10.10.30.73,,,,,,,,,,\\*\Engineering,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 13:31:02,KST-FS-01,Security,4624,hpark,KESTREL,,3,10.10.40.33,KST-IT-WS-006,Kerberos,Kerberos,,,0x6B617F6,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 13:31:02,KST-FS-01,Security,5140,hpark,KESTREL,,,10.10.40.33,,,,,,,,,,\\*\IT,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 13:31:21,KST-DC-02,Security,4769,rpatel@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.30.88,,,,,,,0x0,,,,KST-ERP-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 13:31:25,KST-FS-01,Security,4624,mreyes,KESTREL,,3,10.10.20.64,KST-PUR-WS-004,Kerberos,Kerberos,,,0x333B996,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 13:31:25,KST-FS-01,Security,5140,mreyes,KESTREL,,,10.10.20.64,,,,,,,,,,\\*\Purchasing,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 13:31:36,KST-FS-01,Security,4624,swu,KESTREL,,3,10.10.50.77,KST-LT-0577,Kerberos,Kerberos,,,0xCB8C9A2,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 13:31:36,KST-FS-01,Security,5140,swu,KESTREL,,,10.10.50.77,,,,,,,,,,\\*\Engineering,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 13:31:39,KST-DC-01,Security,4768,ewalsh,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.30.66,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 13:31:47,KST-DC-01,Security,4769,kpatel@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.20.71,,,,,,,0x0,,,,KST-SQL-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 13:31:52,KST-FS-01,Security,4624,mortiz,KESTREL,,3,10.10.20.95,KST-FIN-WS-016,Kerberos,Kerberos,,,0xB51EB09,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 13:31:52,KST-FS-01,Security,5140,mortiz,KESTREL,,,10.10.20.95,,,,,,,,,,\\*\Finance,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 13:31:53,KST-FS-01,Security,4624,mortiz,KESTREL,,3,10.10.20.95,KST-FIN-WS-016,Kerberos,Kerberos,,,0x7276BCD,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 13:31:53,KST-FS-01,Security,5140,mortiz,KESTREL,,,10.10.20.95,,,,,,,,,,\\*\Finance,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 13:31:53,KST-FS-01,Security,4624,kmorgan,KESTREL,,3,10.10.50.14,KST-HR-WS-004,Kerberos,Kerberos,,,0x38DE16A,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 13:31:53,KST-FS-01,Security,5140,kmorgan,KESTREL,,,10.10.50.14,,,,,,,,,,\\*\HR,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 13:32:01,KST-FS-01,Security,4624,KST-BKP-01$,KESTREL,,3,10.20.6.10,KST-BKP-01,Kerberos,Kerberos,,,0x5FDE36A,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 13:32:01,KST-FS-01,Security,5140,KST-BKP-01$,KESTREL,,,10.20.6.10,,,,,,,,,,\\*\IPC$,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 13:32:27,KST-DC-01,Security,4768,dlang,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.20.15,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 13:32:51,KST-DC-02,Security,4768,kmorgan,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.50.14,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 13:33:32,KST-DC-01,Security,4769,tgarcia@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.20.88,,,,,,,0x0,,,,krbtgt,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 13:34:29,KST-DC-02,Security,4768,tgarcia,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.20.88,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 13:34:40,KST-DC-01,Security,4769,hpark@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.40.33,,,,,,,0x0,,,,KST-ERP-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 13:35:32,KST-DC-01,Security,4776,svc_scan,,,,,KST-VSCAN-01,,,,,,,,,,,,,,,,,,,,,MICROSOFT_AUTHENTICATION_PACKAGE_V1_0,0x0,The computer attempted to validate the credentials for an account.
+2027-04-06 13:35:50,KST-FS-01,Security,4624,jsmith,KESTREL,,3,10.10.40.12,KST-IT-WS-002,Kerberos,Kerberos,,,0x1C0076A,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 13:35:50,KST-FS-01,Security,5140,jsmith,KESTREL,,,10.10.40.12,,,,,,,,,,\\*\IT,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 13:36:30,KST-DC-01,Security,4769,swu@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.50.77,,,,,,,0x0,,,,KST-EXCH-HYB-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 13:36:40,KST-FS-01,Security,4634,mortiz,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 13:37:14,KST-DC-02,Security,4769,tgarcia@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.20.88,,,,,,,0x0,,,,KST-FS-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 13:37:16,KST-BKP-01,Security,4624,svc_backup,KESTREL,,5,-,-,Advapi,Negotiate,,,0x80F3F84,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 13:38:16,KST-DC-02,Security,4769,kpatel@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.20.71,,,,,,,0x0,,,,KST-EXCH-HYB-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 13:38:33,KST-FS-01,Security,4624,hpark,KESTREL,,3,10.10.40.33,KST-IT-WS-006,Kerberos,Kerberos,,,0x9FADE2E,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 13:38:33,KST-FS-01,Security,5140,hpark,KESTREL,,,10.10.40.33,,,,,,,,,,\\*\IT,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 13:38:43,KST-FS-01,Security,4624,tgarcia,KESTREL,,3,10.10.20.88,KST-LT-0388,Kerberos,Kerberos,,,0xF3E7F8C,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 13:38:43,KST-FS-01,Security,5140,tgarcia,KESTREL,,,10.10.20.88,,,,,,,,,,\\*\Engineering,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 13:38:47,KST-FS-01,Security,4624,dlang,KESTREL,,3,10.10.20.15,KST-FIN-WS-014,Kerberos,Kerberos,,,0x7ED30CE,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 13:38:47,KST-FS-01,Security,5140,dlang,KESTREL,,,10.10.20.15,,,,,,,,,,\\*\Finance,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 13:38:54,KST-FS-01,Security,4624,mortiz,KESTREL,,3,10.10.20.95,KST-FIN-WS-016,Kerberos,Kerberos,,,0x62ED7ED,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 13:38:54,KST-FS-01,Security,5140,mortiz,KESTREL,,,10.10.20.95,,,,,,,,,,\\*\Finance,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 13:39:17,KST-BKP-01,Security,4624,jsmith,KESTREL,,3,10.10.40.12,KST-IT-WS-002,Kerberos,Kerberos,,,0x751D9AA,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 13:39:54,KST-FS-01,Security,4624,bcole,KESTREL,,3,10.10.20.39,KST-FIN-WS-009,Kerberos,Kerberos,,,0xC54197B,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 13:39:55,KST-FS-01,Security,5140,bcole,KESTREL,,,10.10.20.39,,,,,,,,,,\\*\Finance,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 13:40:02,KST-DC-01,Security,4768,mreyes,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.20.64,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 13:40:22,KST-DC-01,Security,4769,mortiz@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.20.95,,,,,,,0x0,,,,KST-FS-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 13:40:38,KST-FS-01,Security,4624,jsmith,KESTREL,,3,10.10.40.12,KST-IT-WS-002,Kerberos,Kerberos,,,0x73CC046,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 13:40:38,KST-FS-01,Security,5140,jsmith,KESTREL,,,10.10.40.12,,,,,,,,,,\\*\IT,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 13:42:05,KST-DC-02,Security,4769,swu@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.50.77,,,,,,,0x0,,,,KST-EXCH-HYB-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 13:42:47,KST-DC-01,Security,4769,mortiz@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.20.95,,,,,,,0x0,,,,KST-EXCH-HYB-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 13:42:51,KST-FS-01,Security,4624,lmorris,KESTREL,,3,10.10.50.29,KST-HR-WS-009,Kerberos,Kerberos,,,0x9616253,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 13:42:51,KST-FS-01,Security,5140,lmorris,KESTREL,,,10.10.50.29,,,,,,,,,,\\*\HR,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 13:43:31,KST-DC-02,Security,4769,dlang@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.20.15,,,,,,,0x0,,,,KST-ERP-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 13:43:39,KST-DC-01,Security,4769,dkim@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.30.61,,,,,,,0x0,,,,KST-FS-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 13:43:45,KST-BKP-01,Security,4624,svc_backup,KESTREL,,5,-,-,Advapi,Negotiate,,,0x381BCB8,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 13:44:16,KST-FS-01,Security,4634,tgarcia,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 13:44:18,KST-DC-01,Security,4769,rdiaz@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.30.24,,,,,,,0x0,,,,KST-ERP-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 13:44:21,KST-FS-01,Security,4634,kmorgan,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 13:44:59,KST-DC-02,Security,4768,kpatel,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.20.71,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 13:46:02,KST-FS-01,Security,4634,kmorgan,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 13:46:03,KST-DC-01,Security,4768,bnguyen,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.20.52,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 13:46:10,KST-DC-01,Security,4769,cbrooks@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.30.73,,,,,,,0x0,,,,KST-SQL-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 13:46:32,KST-FS-01,Security,4624,mortiz,KESTREL,,3,10.10.20.95,KST-FIN-WS-016,Kerberos,Kerberos,,,0xD8C9C04,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 13:46:32,KST-FS-01,Security,5140,mortiz,KESTREL,,,10.10.20.95,,,,,,,,,,\\*\Finance,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 13:47:27,KST-DC-01,Security,4768,jsmith,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.40.12,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 13:47:49,KST-DC-01,Security,4769,swu@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.50.77,,,,,,,0x0,,,,KST-SQL-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 13:48:17,KST-DC-01,Security,4768,cbrooks,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.30.73,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 13:48:29,KST-FS-01,Security,4634,dlang,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 13:48:52,KST-FS-01,Security,4634,bnguyen,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 13:49:28,KST-DC-01,Security,4776,scanner_mfp,,,,,KST-MFP-02,,,,,,,,,,,,,,,,,,,,,MICROSOFT_AUTHENTICATION_PACKAGE_V1_0,0x0,The computer attempted to validate the credentials for an account.
+2027-04-06 13:50:16,KST-FS-01,Security,4634,tgarcia,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 13:50:36,KST-FS-01,Security,4624,afoster,KESTREL,,3,10.10.50.41,KST-HR-WS-012,Kerberos,Kerberos,,,0x3724B6C,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 13:50:36,KST-FS-01,Security,5140,afoster,KESTREL,,,10.10.50.41,,,,,,,,,,\\*\HR,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 13:50:57,KST-DC-01,Security,4769,dkim@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.30.61,,,,,,,0x0,,,,KST-FS-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 13:51:04,KST-DC-02,Security,4769,kpatel@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.20.71,,,,,,,0x0,,,,krbtgt,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 13:51:50,KST-DC-01,Security,4769,kmorgan@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.50.14,,,,,,,0x0,,,,KST-EXCH-HYB-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 13:52:13,KST-DC-01,Security,4769,cbrooks@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.30.73,,,,,,,0x0,,,,KST-ERP-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 13:52:15,KST-BKP-01,Security,4624,svc_backup,KESTREL,,5,-,-,Advapi,Negotiate,,,0x92AB20E,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 13:52:28,KST-BKP-01,Security,4625,jsmith,KESTREL,,3,10.10.40.12,KST-IT-WS-002,,Kerberos,,,,0xC000006D,0xC000006A,Unknown user name or bad password.,,,,,,,,,,,,,,,An account failed to log on.
+2027-04-06 13:53:17,KST-FS-01,Security,4624,rdiaz,KESTREL,,3,10.10.30.24,KST-ENG-WS-014,Kerberos,Kerberos,,,0x2C9C8C9,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 13:53:17,KST-FS-01,Security,5140,rdiaz,KESTREL,,,10.10.30.24,,,,,,,,,,\\*\Engineering,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 13:53:20,KST-FS-01,Security,4624,bcole,KESTREL,,3,10.10.20.39,KST-FIN-WS-009,Kerberos,Kerberos,,,0x2D87486,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 13:53:20,KST-FS-01,Security,5140,bcole,KESTREL,,,10.10.20.39,,,,,,,,,,\\*\Finance,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 13:53:29,KST-FS-01,Security,4634,mortiz,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 13:53:42,KST-FS-01,Security,4624,dlang,KESTREL,,3,10.10.20.15,KST-FIN-WS-014,Kerberos,Kerberos,,,0x40E014E,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 13:53:42,KST-FS-01,Security,5140,dlang,KESTREL,,,10.10.20.15,,,,,,,,,,\\*\Finance,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 13:53:51,KST-DC-02,Security,4769,rpatel@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.30.88,,,,,,,0x0,,,,KST-EXCH-HYB-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 13:53:52,KST-FS-01,Security,4624,bcole,KESTREL,,3,10.10.20.39,KST-FIN-WS-009,Kerberos,Kerberos,,,0xE9DB33A,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 13:53:52,KST-FS-01,Security,5140,bcole,KESTREL,,,10.10.20.39,,,,,,,,,,\\*\Finance,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 13:54:20,KST-FS-01,Security,4634,mortiz,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 13:54:52,KST-DC-01,Security,4769,hpark@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.40.33,,,,,,,0x0,,,,krbtgt,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 13:55:25,KST-FS-01,Security,4624,dlang,KESTREL,,3,10.10.20.15,KST-FIN-WS-014,Kerberos,Kerberos,,,0xE8A1519,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 13:55:25,KST-FS-01,Security,5140,dlang,KESTREL,,,10.10.20.15,,,,,,,,,,\\*\Finance,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 13:55:34,KST-DC-01,Security,4769,mreyes@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.20.64,,,,,,,0x0,,,,krbtgt,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 13:56:24,KST-FS-01,Security,4634,tgarcia,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 13:57:03,KST-DC-01,Security,4769,dkim@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.30.61,,,,,,,0x0,,,,KST-SQL-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 13:57:24,KST-FS-01,Security,4634,rdiaz,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 13:58:01,KST-DC-01,Security,4768,kpatel,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.20.71,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 13:59:03,KST-FS-01,Security,4634,swu,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 13:59:43,KST-DC-01,Security,4768,dlang,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.20.15,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 13:59:43,KST-FS-01,Security,4624,tgarcia,KESTREL,,3,10.10.20.88,KST-LT-0388,Kerberos,Kerberos,,,0xBE9A7AB,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 13:59:43,KST-FS-01,Security,5140,tgarcia,KESTREL,,,10.10.20.88,,,,,,,,,,\\*\Engineering,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 13:59:47,KST-FS-01,Security,4624,rpatel,KESTREL,,3,10.10.30.88,KST-LT-0118,Kerberos,Kerberos,,,0x147A41D,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 13:59:47,KST-FS-01,Security,5140,rpatel,KESTREL,,,10.10.30.88,,,,,,,,,,\\*\Engineering,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 13:59:47,KST-DC-02,Security,4769,dlang@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.20.15,,,,,,,0x0,,,,KST-EXCH-HYB-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 14:00:09,KST-DC-01,Security,4769,jsmith@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.40.12,,,,,,,0x0,,,,KST-EXCH-HYB-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 14:01:28,KST-DC-01,Security,4768,lmorris,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.50.29,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 14:01:42,KST-FS-01,Security,4634,tgarcia,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 14:02:23,KST-FS-01,Security,4634,dlang,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 14:02:46,KST-FS-01,Security,4624,mortiz,KESTREL,,3,10.10.20.95,KST-FIN-WS-016,Kerberos,Kerberos,,,0x8452AF4,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 14:02:46,KST-FS-01,Security,5140,mortiz,KESTREL,,,10.10.20.95,,,,,,,,,,\\*\Finance,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 14:03:04,KST-DC-02,Security,4769,afoster@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.50.41,,,,,,,0x0,,,,KST-EXCH-HYB-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 14:03:20,KST-FS-01,Security,4634,hpark,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 14:03:38,KST-BKP-01,Security,4624,svc_backup,KESTREL,,5,-,-,Advapi,Negotiate,,,0xA9C7042,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 14:03:47,KST-DC-01,Security,4769,lmorris@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.50.29,,,,,,,0x0,,,,krbtgt,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 14:04:14,KST-DC-01,Security,4769,swu@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.50.77,,,,,,,0x0,,,,KST-ERP-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 14:04:30,KST-DC-01,Security,4768,cbrooks,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.30.73,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 14:04:46,KST-FS-01,Security,4634,rpatel,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 14:06:01,KST-DC-01,Security,4768,ewalsh,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.30.66,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 14:06:27,KST-FS-01,Security,4634,bcole,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 14:06:53,KST-DC-02,Security,4769,rpatel@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.30.88,,,,,,,0x0,,,,KST-ERP-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 14:07:56,KST-FS-01,Security,4624,mreyes,KESTREL,,3,10.10.20.64,KST-PUR-WS-004,Kerberos,Kerberos,,,0x8AA47B7,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 14:07:56,KST-FS-01,Security,5140,mreyes,KESTREL,,,10.10.20.64,,,,,,,,,,\\*\Purchasing,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 14:08:03,KST-FS-01,Security,4634,mortiz,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 14:08:08,KST-FS-01,Security,4634,jsmith,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 14:09:16,KST-FS-01,Security,4634,hpark,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 14:09:18,KST-FS-01,Security,4624,kmorgan,KESTREL,,3,10.10.50.14,KST-HR-WS-004,Kerberos,Kerberos,,,0xCB1EF30,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 14:09:18,KST-FS-01,Security,5140,kmorgan,KESTREL,,,10.10.50.14,,,,,,,,,,\\*\HR,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 14:09:48,KST-FS-01,Security,4634,bnguyen,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 14:10:01,KST-FS-01,Security,4624,lmorris,KESTREL,,3,10.10.50.29,KST-HR-WS-009,Kerberos,Kerberos,,,0x88A1194,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 14:10:01,KST-FS-01,Security,5140,lmorris,KESTREL,,,10.10.50.29,,,,,,,,,,\\*\HR,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 14:10:12,KST-BKP-01,Security,4624,svc_backup,KESTREL,,5,-,-,Advapi,Negotiate,,,0x534CD3C,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 14:10:48,KST-DC-02,Security,4769,afoster@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.50.41,,,,,,,0x0,,,,krbtgt,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 14:10:59,KST-FS-01,Security,4634,mortiz,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 14:11:02,KST-DC-02,Security,4769,mreyes@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.20.64,,,,,,,0x0,,,,KST-SQL-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 14:12:02,KST-DC-01,Security,4769,dlang@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.20.15,,,,,,,0x0,,,,KST-EXCH-HYB-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 14:12:19,KST-FS-01,Security,4624,swu,KESTREL,,3,10.10.50.77,KST-LT-0577,Kerberos,Kerberos,,,0x10D6CCB,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 14:12:19,KST-FS-01,Security,5140,swu,KESTREL,,,10.10.50.77,,,,,,,,,,\\*\Engineering,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 14:13:29,KST-FS-01,Security,4624,hpark,KESTREL,,3,10.10.40.33,KST-IT-WS-006,Kerberos,Kerberos,,,0x555ACF0,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 14:13:29,KST-FS-01,Security,5140,hpark,KESTREL,,,10.10.40.33,,,,,,,,,,\\*\IT,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 14:13:46,KST-DC-01,Security,4768,hpark,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.40.33,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 14:13:58,KST-DC-01,Security,4769,mreyes@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.20.64,,,,,,,0x0,,,,KST-ERP-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 14:14:19,KST-FS-01,Security,4624,afoster,KESTREL,,3,10.10.50.41,KST-HR-WS-012,Kerberos,Kerberos,,,0xEADAFAE,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 14:14:19,KST-FS-01,Security,5140,afoster,KESTREL,,,10.10.50.41,,,,,,,,,,\\*\HR,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 14:15:34,KST-FS-01,Security,4634,tgarcia,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 14:15:35,KST-DC-01,Security,4769,afoster@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.50.41,,,,,,,0x0,,,,krbtgt,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 14:15:42,KST-FS-01,Security,4624,rpatel,KESTREL,,3,10.10.30.88,KST-LT-0118,Kerberos,Kerberos,,,0x13D1399,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 14:15:42,KST-FS-01,Security,5140,rpatel,KESTREL,,,10.10.30.88,,,,,,,,,,\\*\Engineering,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 14:16:09,KST-FS-01,Security,4634,jsmith,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 14:16:14,KST-DC-01,Security,4768,lmorris,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.50.29,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 14:16:54,KST-FS-01,Security,4634,afoster,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 14:17:57,KST-FS-01,System,7036,,,,,,,,,,,,,,,,Windows Modules Installer,,,,,,,,,,,,,The service entered the stopped state.
+2027-04-06 14:18:50,KST-FS-01,Security,4634,afoster,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 14:18:53,KST-DC-01,Security,4768,kmorgan,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.50.14,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 14:19:15,KST-DC-01,Security,4769,tgarcia@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.20.88,,,,,,,0x0,,,,KST-ERP-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 14:20:02,KST-FS-01,Security,4634,mortiz,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 14:21:06,KST-FS-01,Security,4634,lmorris,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 14:21:36,KST-FS-01,Security,4624,bnguyen,KESTREL,,3,10.10.20.52,KST-FIN-WS-005,Kerberos,Kerberos,,,0xE5BFDEF,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 14:21:36,KST-FS-01,Security,5140,bnguyen,KESTREL,,,10.10.20.52,,,,,,,,,,\\*\Finance,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 14:22:16,KST-DC-02,Security,4768,rpatel,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.30.88,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 14:22:47,KST-DC-01,Security,4776,svc_erp,,,,,KST-ERP-01,,,,,,,,,,,,,,,,,,,,,MICROSOFT_AUTHENTICATION_PACKAGE_V1_0,0x0,The computer attempted to validate the credentials for an account.
+2027-04-06 14:23:21,KST-FS-01,Security,4634,cbrooks,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 14:23:38,KST-DC-02,Security,4769,rpatel@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.30.88,,,,,,,0x0,,,,KST-ERP-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 14:24:35,KST-FS-01,Security,4624,KST-BKP-01$,KESTREL,,3,10.20.6.10,KST-BKP-01,Kerberos,Kerberos,,,0x1BACDEA,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 14:24:35,KST-FS-01,Security,5140,KST-BKP-01$,KESTREL,,,10.20.6.10,,,,,,,,,,\\*\IPC$,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 14:25:19,KST-FS-01,Security,4624,ewalsh,KESTREL,,3,10.10.30.66,KST-ENG-WS-018,Kerberos,Kerberos,,,0x78C7428,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 14:25:19,KST-FS-01,Security,5140,ewalsh,KESTREL,,,10.10.30.66,,,,,,,,,,\\*\Engineering,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 14:25:25,KST-DC-01,Security,4769,dlang@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.20.15,,,,,,,0x0,,,,KST-FS-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 14:25:25,KST-DC-01,Security,4768,lmorris,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.50.29,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 14:26:17,KST-FS-01,Security,4634,bcole,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 14:26:59,KST-FS-01,Security,4624,mreyes,KESTREL,,3,10.10.20.64,KST-PUR-WS-004,Kerberos,Kerberos,,,0xBE6D918,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 14:26:59,KST-FS-01,Security,5140,mreyes,KESTREL,,,10.10.20.64,,,,,,,,,,\\*\Purchasing,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 14:27:04,KST-FS-01,Security,4624,mreyes,KESTREL,,3,10.10.20.64,KST-PUR-WS-004,Kerberos,Kerberos,,,0x1300250,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 14:27:04,KST-FS-01,Security,5140,mreyes,KESTREL,,,10.10.20.64,,,,,,,,,,\\*\Purchasing,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 14:27:16,KST-BKP-01,Security,4624,jsmith,KESTREL,,3,10.10.40.12,KST-IT-WS-002,Kerberos,Kerberos,,,0xC9644CD,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 14:27:23,KST-FS-01,Security,4634,mreyes,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 14:27:23,KST-FS-01,Security,4624,bcole,KESTREL,,3,10.10.20.39,KST-FIN-WS-009,Kerberos,Kerberos,,,0xE1E5F67,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 14:27:23,KST-FS-01,Security,5140,bcole,KESTREL,,,10.10.20.39,,,,,,,,,,\\*\Finance,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 14:27:47,KST-FS-01,Security,4634,mortiz,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 14:28:04,KST-DC-02,Security,4769,mortiz@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.20.95,,,,,,,0x0,,,,KST-ERP-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 14:28:06,KST-DC-02,Security,4768,kpatel,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.20.71,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 14:30:30,KST-DC-02,Security,4769,cbrooks@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.30.73,,,,,,,0x0,,,,krbtgt,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 14:30:38,KST-FS-01,Security,4634,rpatel,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 14:31:17,KST-DC-02,Security,4769,tgarcia@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.20.88,,,,,,,0x0,,,,KST-FS-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 14:31:24,KST-FS-01,Security,4634,bnguyen,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 14:31:36,KST-FS-01,Security,4634,bcole,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 14:31:47,KST-DC-01,Security,4769,afoster@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.50.41,,,,,,,0x0,,,,KST-ERP-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 14:31:51,KST-DC-02,Security,4769,mortiz@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.20.95,,,,,,,0x0,,,,KST-EXCH-HYB-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 14:31:55,KST-FS-01,Security,4624,svc_scan,KESTREL,,3,10.20.5.40,KST-VSCAN-01,Kerberos,Kerberos,,,0x4D822E2,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 14:32:00,KST-FS-01,Security,4624,bcole,KESTREL,,3,10.10.20.39,KST-FIN-WS-009,Kerberos,Kerberos,,,0x8180001,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 14:32:00,KST-FS-01,Security,5140,bcole,KESTREL,,,10.10.20.39,,,,,,,,,,\\*\Finance,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 14:32:03,KST-FS-01,Security,4624,cbrooks,KESTREL,,3,10.10.30.73,KST-LT-0263,Kerberos,Kerberos,,,0xFCDF7C2,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 14:32:03,KST-FS-01,Security,5140,cbrooks,KESTREL,,,10.10.30.73,,,,,,,,,,\\*\Engineering,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 14:32:41,KST-DC-01,Security,4769,swu@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.50.77,,,,,,,0x0,,,,krbtgt,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 14:33:02,KST-FS-01,Security,4634,dlang,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 14:33:03,KST-DC-02,Security,4769,lmorris@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.50.29,,,,,,,0x0,,,,krbtgt,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 14:33:19,KST-FS-01,Security,4634,cbrooks,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 14:33:57,KST-DC-01,Security,4776,scanner_mfp,,,,,KST-MFP-05,,,,,,,,,,,,,,,,,,,,,MICROSOFT_AUTHENTICATION_PACKAGE_V1_0,0x0,The computer attempted to validate the credentials for an account.
+2027-04-06 14:33:59,KST-DC-01,Security,4768,dlang,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.20.15,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 14:34:44,KST-DC-01,Security,4769,bcole@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.20.39,,,,,,,0x0,,,,krbtgt,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 14:35:27,KST-FS-01,Security,4634,rpatel,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 14:36:53,KST-DC-02,Security,4768,cbrooks,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.30.73,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 14:37:31,KST-FS-01,Security,4624,hpark,KESTREL,,3,10.10.40.33,KST-IT-WS-006,Kerberos,Kerberos,,,0xDECFEEC,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 14:37:31,KST-FS-01,Security,5140,hpark,KESTREL,,,10.10.40.33,,,,,,,,,,\\*\IT,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 14:38:06,KST-FS-01,Security,4624,svc_scan,KESTREL,,3,10.20.5.40,KST-VSCAN-01,Kerberos,Kerberos,,,0xAA7BBF3,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 14:38:52,KST-FS-01,Security,4624,dlang,KESTREL,,3,10.10.20.15,KST-FIN-WS-014,Kerberos,Kerberos,,,0x7F6980E,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 14:38:52,KST-FS-01,Security,5140,dlang,KESTREL,,,10.10.20.15,,,,,,,,,,\\*\Finance,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 14:40:23,KST-DC-01,Security,4768,rdiaz,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.30.24,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 14:42:21,KST-FS-01,Security,4634,dlang,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 14:43:03,KST-DC-02,Security,4768,ewalsh,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.30.66,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 14:43:05,KST-FS-01,Security,4634,bcole,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 14:43:13,KST-FS-01,Security,4624,svc_scan,KESTREL,,3,10.20.5.40,KST-VSCAN-01,Kerberos,Kerberos,,,0xDCCA53F,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 14:43:13,KST-FS-01,Security,4624,ewalsh,KESTREL,,3,10.10.30.66,KST-ENG-WS-018,Kerberos,Kerberos,,,0x7FD53AF,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 14:43:13,KST-FS-01,Security,5140,ewalsh,KESTREL,,,10.10.30.66,,,,,,,,,,\\*\Engineering,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 14:43:47,KST-FS-01,Security,4624,bnguyen,KESTREL,,3,10.10.20.52,KST-FIN-WS-005,Kerberos,Kerberos,,,0x686B46A,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 14:43:47,KST-FS-01,Security,5140,bnguyen,KESTREL,,,10.10.20.52,,,,,,,,,,\\*\Finance,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 14:44:29,KST-FS-01,Security,4624,rdiaz,KESTREL,,3,10.10.30.24,KST-ENG-WS-014,Kerberos,Kerberos,,,0xA51C05E,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 14:44:29,KST-FS-01,Security,5140,rdiaz,KESTREL,,,10.10.30.24,,,,,,,,,,\\*\Engineering,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 14:44:45,KST-DC-01,Security,4769,rdiaz@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.30.24,,,,,,,0x0,,,,KST-SQL-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 14:44:55,KST-DC-02,Security,4769,bcole@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.20.39,,,,,,,0x0,,,,krbtgt,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 14:45:13,KST-FS-01,Security,4634,lmorris,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 14:45:22,KST-FS-01,Security,4634,mreyes,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 14:45:35,KST-FS-01,Security,4624,ewalsh,KESTREL,,3,10.10.30.66,KST-ENG-WS-018,Kerberos,Kerberos,,,0x3001827,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 14:45:35,KST-FS-01,Security,5140,ewalsh,KESTREL,,,10.10.30.66,,,,,,,,,,\\*\Engineering,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 14:46:03,KST-FS-01,Security,4634,bnguyen,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 14:46:44,KST-FS-01,Security,4624,rpatel,KESTREL,,3,10.10.30.88,KST-LT-0118,Kerberos,Kerberos,,,0x2CA0545,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 14:46:44,KST-FS-01,Security,5140,rpatel,KESTREL,,,10.10.30.88,,,,,,,,,,\\*\Engineering,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 14:46:46,KST-DC-01,Security,4768,mreyes,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.20.64,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 14:46:54,KST-DC-01,Security,4769,ewalsh@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.30.66,,,,,,,0x0,,,,KST-FS-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 14:49:11,KST-DC-01,Security,4769,mreyes@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.20.64,,,,,,,0x0,,,,KST-ERP-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 14:49:22,KST-FS-01,Security,4634,swu,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 14:49:33,KST-FS-01,Security,4624,ewalsh,KESTREL,,3,10.10.30.66,KST-ENG-WS-018,Kerberos,Kerberos,,,0x676CAF5,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 14:49:33,KST-FS-01,Security,5140,ewalsh,KESTREL,,,10.10.30.66,,,,,,,,,,\\*\Engineering,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 14:49:58,KST-FS-01,Security,4624,jsmith,KESTREL,,3,10.10.40.12,KST-IT-WS-002,Kerberos,Kerberos,,,0x942913C,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 14:49:58,KST-FS-01,Security,5140,jsmith,KESTREL,,,10.10.40.12,,,,,,,,,,\\*\IT,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 14:50:37,KST-BKP-01,Security,4624,svc_backup,KESTREL,,5,-,-,Advapi,Negotiate,,,0x4B05A66,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 14:51:08,KST-DC-02,Security,4768,ewalsh,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.30.66,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 14:51:24,KST-FS-01,Security,4634,kmorgan,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 14:51:56,KST-FS-01,Security,4624,ewalsh,KESTREL,,3,10.10.30.66,KST-ENG-WS-018,Kerberos,Kerberos,,,0xF1DCD9B,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 14:51:56,KST-FS-01,Security,5140,ewalsh,KESTREL,,,10.10.30.66,,,,,,,,,,\\*\Engineering,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 14:54:13,KST-DC-01,Security,4768,afoster,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.50.41,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 14:56:15,KST-DC-01,Security,4776,scanner_mfp,,,,,KST-MFP-02,,,,,,,,,,,,,,,,,,,,,MICROSOFT_AUTHENTICATION_PACKAGE_V1_0,0x0,The computer attempted to validate the credentials for an account.
+2027-04-06 14:56:20,KST-DC-02,Security,4769,dkim@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.30.61,,,,,,,0x0,,,,KST-SQL-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 14:57:39,KST-FS-01,Security,4634,tgarcia,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 14:58:13,KST-BKP-01,Security,4625,jsmith,KESTREL,,3,10.10.40.12,KST-IT-WS-002,,Kerberos,,,,0xC000006D,0xC000006A,Unknown user name or bad password.,,,,,,,,,,,,,,,An account failed to log on.
+2027-04-06 14:59:49,KST-FS-01,Security,4624,rdiaz,KESTREL,,3,10.10.30.24,KST-ENG-WS-014,Kerberos,Kerberos,,,0x1A12877,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 14:59:49,KST-FS-01,Security,5140,rdiaz,KESTREL,,,10.10.30.24,,,,,,,,,,\\*\Engineering,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 15:00:06,KST-DC-02,Security,4769,dlang@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.20.15,,,,,,,0x0,,,,KST-SQL-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 15:00:16,KST-BKP-01,Security,4624,svc_backup,KESTREL,,5,-,-,Advapi,Negotiate,,,0xED096BA,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 15:00:54,KST-FS-01,Security,4634,mreyes,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 15:01:01,KST-BKP-01,Security,4624,svc_backup,KESTREL,,5,-,-,Advapi,Negotiate,,,0x7AABB93,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 15:01:35,KST-DC-02,Security,4769,kpatel@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.20.71,,,,,,,0x0,,,,KST-EXCH-HYB-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 15:01:37,KST-DC-01,Security,4768,rdiaz,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.30.24,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 15:02:13,KST-FS-01,Security,4634,hpark,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 15:02:27,KST-FS-01,Security,4624,lmorris,KESTREL,,3,10.10.50.29,KST-HR-WS-009,Kerberos,Kerberos,,,0x6669768,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 15:02:27,KST-FS-01,Security,5140,lmorris,KESTREL,,,10.10.50.29,,,,,,,,,,\\*\HR,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 15:03:01,KST-DC-01,Security,4769,rdiaz@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.30.24,,,,,,,0x0,,,,KST-EXCH-HYB-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 15:03:13,KST-FS-01,Security,4624,bnguyen,KESTREL,,3,10.10.20.52,KST-FIN-WS-005,Kerberos,Kerberos,,,0x24A6929,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 15:03:14,KST-FS-01,Security,5140,bnguyen,KESTREL,,,10.10.20.52,,,,,,,,,,\\*\Finance,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 15:03:35,KST-FS-01,Security,4624,lmorris,KESTREL,,3,10.10.50.29,KST-HR-WS-009,Kerberos,Kerberos,,,0x4BA7CE1,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 15:03:35,KST-FS-01,Security,5140,lmorris,KESTREL,,,10.10.50.29,,,,,,,,,,\\*\HR,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 15:03:54,KST-DC-01,Security,4776,scanner_mfp,,,,,KST-MFP-05,,,,,,,,,,,,,,,,,,,,,MICROSOFT_AUTHENTICATION_PACKAGE_V1_0,0x0,The computer attempted to validate the credentials for an account.
+2027-04-06 15:03:59,KST-BKP-01,Security,4624,jsmith,KESTREL,,3,10.10.40.12,KST-IT-WS-002,Kerberos,Kerberos,,,0xDD85C0F,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 15:04:24,KST-FS-01,Security,4634,bcole,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 15:04:58,KST-FS-01,Security,4634,lmorris,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 15:04:59,KST-FS-01,Security,4624,mreyes,KESTREL,,3,10.10.20.64,KST-PUR-WS-004,Kerberos,Kerberos,,,0xEB815B8,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 15:04:59,KST-FS-01,Security,5140,mreyes,KESTREL,,,10.10.20.64,,,,,,,,,,\\*\Purchasing,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 15:05:47,KST-FS-01,Security,4624,jsmith,KESTREL,,3,10.10.40.12,KST-IT-WS-002,Kerberos,Kerberos,,,0x6795E0F,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 15:05:47,KST-FS-01,Security,5140,jsmith,KESTREL,,,10.10.40.12,,,,,,,,,,\\*\IT,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 15:05:58,KST-DC-02,Security,4768,dlang,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.20.15,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 15:05:58,KST-DC-02,Security,4769,rdiaz@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.30.24,,,,,,,0x0,,,,KST-SQL-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 15:06:28,KST-DC-02,Security,4769,lmorris@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.50.29,,,,,,,0x0,,,,KST-EXCH-HYB-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 15:06:33,KST-FS-01,Security,4634,mreyes,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 15:06:48,KST-FS-01,Security,4634,lmorris,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 15:07:56,KST-FS-01,Security,4624,hpark,KESTREL,,3,10.10.40.33,KST-IT-WS-006,Kerberos,Kerberos,,,0x6A11FD7,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 15:07:56,KST-FS-01,Security,5140,hpark,KESTREL,,,10.10.40.33,,,,,,,,,,\\*\IT,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 15:08:07,KST-FS-01,Security,4624,KST-BKP-01$,KESTREL,,3,10.20.6.10,KST-BKP-01,Kerberos,Kerberos,,,0x8C993A5,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 15:08:07,KST-FS-01,Security,5140,KST-BKP-01$,KESTREL,,,10.20.6.10,,,,,,,,,,\\*\IPC$,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 15:08:54,KST-DC-02,Security,4769,kpatel@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.20.71,,,,,,,0x0,,,,KST-ERP-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 15:09:29,KST-FS-01,Security,4634,rpatel,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 15:09:44,KST-DC-01,Security,4776,scanner_mfp,,,,,KST-MFP-05,,,,,,,,,,,,,,,,,,,,,MICROSOFT_AUTHENTICATION_PACKAGE_V1_0,0x0,The computer attempted to validate the credentials for an account.
+2027-04-06 15:11:11,KST-FS-01,Security,4624,KST-BKP-01$,KESTREL,,3,10.20.6.10,KST-BKP-01,Kerberos,Kerberos,,,0xA841853,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 15:11:11,KST-FS-01,Security,5140,KST-BKP-01$,KESTREL,,,10.20.6.10,,,,,,,,,,\\*\IPC$,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 15:13:18,KST-DC-02,Security,4769,swu@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.50.77,,,,,,,0x0,,,,KST-SQL-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 15:14:44,KST-DC-02,Security,4768,bcole,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.20.39,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 15:14:57,KST-FS-01,Security,4634,ewalsh,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 15:14:59,KST-DC-02,Security,4768,mortiz,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.20.95,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 15:15:07,KST-FS-01,Security,4624,afoster,KESTREL,,3,10.10.50.41,KST-HR-WS-012,Kerberos,Kerberos,,,0xE3F3B6E,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 15:15:07,KST-FS-01,Security,5140,afoster,KESTREL,,,10.10.50.41,,,,,,,,,,\\*\HR,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 15:15:14,KST-FS-01,Security,4624,lmorris,KESTREL,,3,10.10.50.29,KST-HR-WS-009,Kerberos,Kerberos,,,0xBDD8AD2,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 15:15:14,KST-FS-01,Security,5140,lmorris,KESTREL,,,10.10.50.29,,,,,,,,,,\\*\HR,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 15:15:31,KST-FS-01,Security,4624,hpark,KESTREL,,3,10.10.40.33,KST-IT-WS-006,Kerberos,Kerberos,,,0x277186F,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 15:15:31,KST-FS-01,Security,5140,hpark,KESTREL,,,10.10.40.33,,,,,,,,,,\\*\IT,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 15:15:36,KST-FS-01,Security,4624,KST-BKP-01$,KESTREL,,3,10.20.6.10,KST-BKP-01,Kerberos,Kerberos,,,0x26E1941,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 15:15:36,KST-FS-01,Security,5140,KST-BKP-01$,KESTREL,,,10.20.6.10,,,,,,,,,,\\*\IPC$,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 15:16:16,KST-DC-01,Security,4769,rdiaz@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.30.24,,,,,,,0x0,,,,KST-EXCH-HYB-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 15:16:29,KST-FS-01,Security,4634,hpark,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 15:16:39,KST-BKP-01,Security,4624,svc_backup,KESTREL,,5,-,-,Advapi,Negotiate,,,0xE235337,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 15:17:09,KST-DC-02,Security,4769,rdiaz@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.30.24,,,,,,,0x0,,,,KST-EXCH-HYB-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 15:17:17,KST-FS-01,Security,4624,rdiaz,KESTREL,,3,10.10.30.24,KST-ENG-WS-014,Kerberos,Kerberos,,,0x14D2F93,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 15:17:17,KST-FS-01,Security,5140,rdiaz,KESTREL,,,10.10.30.24,,,,,,,,,,\\*\Engineering,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 15:17:32,KST-DC-02,Security,4768,jsmith,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.40.12,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 15:17:52,KST-DC-02,Security,4768,kpatel,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.20.71,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 15:18:03,KST-FS-01,Security,4634,ewalsh,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 15:19:07,KST-DC-01,Security,4768,jsmith,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.40.12,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 15:20:31,KST-FS-01,Security,4624,dlang,KESTREL,,3,10.10.20.15,KST-FIN-WS-014,Kerberos,Kerberos,,,0x8AD7A89,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 15:20:31,KST-FS-01,Security,5140,dlang,KESTREL,,,10.10.20.15,,,,,,,,,,\\*\Finance,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 15:20:48,KST-DC-02,Security,4769,ewalsh@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.30.66,,,,,,,0x0,,,,KST-ERP-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 15:21:32,KST-FS-01,Security,4634,jsmith,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 15:21:36,KST-FS-01,Security,4624,mortiz,KESTREL,,3,10.10.20.95,KST-FIN-WS-016,Kerberos,Kerberos,,,0xC2C82D7,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 15:21:36,KST-FS-01,Security,5140,mortiz,KESTREL,,,10.10.20.95,,,,,,,,,,\\*\Finance,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 15:21:43,KST-DC-02,Security,4769,rpatel@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.30.88,,,,,,,0x0,,,,KST-SQL-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 15:21:56,KST-FS-01,Security,4624,dkim,KESTREL,,3,10.10.30.61,KST-ENG-WS-011,Kerberos,Kerberos,,,0x4ECB62E,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 15:21:56,KST-FS-01,Security,5140,dkim,KESTREL,,,10.10.30.61,,,,,,,,,,\\*\Engineering,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 15:22:01,KST-FS-01,Security,4634,ewalsh,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 15:22:17,KST-BKP-01,Security,4624,jsmith,KESTREL,,3,10.10.40.12,KST-IT-WS-002,Kerberos,Kerberos,,,0x1DFEBD9,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 15:22:21,KST-FS-01,Security,4624,jsmith,KESTREL,,3,10.10.40.12,KST-IT-WS-002,Kerberos,Kerberos,,,0xFDB9413,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 15:22:21,KST-FS-01,Security,5140,jsmith,KESTREL,,,10.10.40.12,,,,,,,,,,\\*\IT,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 15:23:30,KST-DC-01,Security,4768,rpatel,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.30.88,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 15:23:36,KST-FS-01,Security,4634,ewalsh,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 15:23:41,KST-FS-01,Security,4634,bnguyen,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 15:23:53,KST-DC-01,Security,4768,mortiz,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.20.95,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 15:24:53,KST-DC-02,Security,4769,mortiz@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.20.95,,,,,,,0x0,,,,KST-SQL-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 15:25:35,KST-DC-01,Security,4769,hpark@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.40.33,,,,,,,0x0,,,,krbtgt,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 15:27:45,KST-FS-01,Security,4624,kmorgan,KESTREL,,3,10.10.50.14,KST-HR-WS-004,Kerberos,Kerberos,,,0xB2FD130,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 15:27:45,KST-FS-01,Security,5140,kmorgan,KESTREL,,,10.10.50.14,,,,,,,,,,\\*\HR,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 15:27:48,KST-FS-01,Security,4624,cbrooks,KESTREL,,3,10.10.30.73,KST-LT-0263,Kerberos,Kerberos,,,0x2F50F02,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 15:27:48,KST-FS-01,Security,5140,cbrooks,KESTREL,,,10.10.30.73,,,,,,,,,,\\*\Engineering,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 15:28:05,KST-BKP-01,Security,4624,svc_backup,KESTREL,,5,-,-,Advapi,Negotiate,,,0x99490AF,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 15:28:20,KST-BKP-01,Security,4624,svc_backup,KESTREL,,5,-,-,Advapi,Negotiate,,,0x4E49C4B,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 15:28:44,KST-FS-01,Security,4624,svc_scan,KESTREL,,3,10.20.5.40,KST-VSCAN-01,Kerberos,Kerberos,,,0x6B0DF35,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 15:29:44,KST-FS-01,Security,4624,kmorgan,KESTREL,,3,10.10.50.14,KST-HR-WS-004,Kerberos,Kerberos,,,0x8722859,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 15:29:44,KST-FS-01,Security,5140,kmorgan,KESTREL,,,10.10.50.14,,,,,,,,,,\\*\HR,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 15:30:18,KST-FS-01,Security,4624,jsmith,KESTREL,,3,10.10.40.12,KST-IT-WS-002,Kerberos,Kerberos,,,0xA85710E,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 15:30:18,KST-FS-01,Security,5140,jsmith,KESTREL,,,10.10.40.12,,,,,,,,,,\\*\IT,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 15:30:41,KST-DC-02,Security,4768,tgarcia,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.20.88,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 15:31:28,KST-DC-02,Security,4769,mortiz@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.20.95,,,,,,,0x0,,,,krbtgt,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 15:31:33,KST-DC-01,Security,4768,afoster,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.50.41,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 15:31:44,KST-DC-02,Security,4769,rdiaz@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.30.24,,,,,,,0x0,,,,KST-FS-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 15:32:17,KST-FS-01,Security,4624,KST-BKP-01$,KESTREL,,3,10.20.6.10,KST-BKP-01,Kerberos,Kerberos,,,0xAF73DC7,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 15:32:17,KST-FS-01,Security,5140,KST-BKP-01$,KESTREL,,,10.20.6.10,,,,,,,,,,\\*\IPC$,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 15:32:21,KST-FS-01,Security,4634,dlang,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 15:32:27,KST-FS-01,Security,4634,dkim,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 15:32:33,KST-FS-01,Security,4624,afoster,KESTREL,,3,10.10.50.41,KST-HR-WS-012,Kerberos,Kerberos,,,0x706BA2D,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 15:32:33,KST-FS-01,Security,5140,afoster,KESTREL,,,10.10.50.41,,,,,,,,,,\\*\HR,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 15:32:58,KST-DC-01,Security,4768,swu,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.50.77,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 15:33:14,KST-FS-01,System,7036,,,,,,,,,,,,,,,,Background Intelligent Transfer Service,,,,,,,,,,,,,The service entered the stopped state.
+2027-04-06 15:33:19,KST-DC-02,Security,4769,hpark@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.40.33,,,,,,,0x0,,,,KST-EXCH-HYB-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 15:35:08,KST-FS-01,Security,4634,mortiz,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 15:35:23,KST-FS-01,Security,4634,rdiaz,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 15:35:33,KST-DC-01,Security,4776,scanner_mfp,,,,,KST-MFP-05,,,,,,,,,,,,,,,,,,,,,MICROSOFT_AUTHENTICATION_PACKAGE_V1_0,0x0,The computer attempted to validate the credentials for an account.
+2027-04-06 15:35:47,KST-DC-01,Security,4768,hpark,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.40.33,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 15:36:19,KST-FS-01,Security,4624,kpatel,KESTREL,,3,10.10.20.71,KST-PUR-WS-007,Kerberos,Kerberos,,,0xF07E544,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 15:36:19,KST-FS-01,Security,5140,kpatel,KESTREL,,,10.10.20.71,,,,,,,,,,\\*\Purchasing,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 15:37:12,KST-FS-01,Security,4624,hpark,KESTREL,,3,10.10.40.33,KST-IT-WS-006,Kerberos,Kerberos,,,0x4679206,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 15:37:12,KST-FS-01,Security,5140,hpark,KESTREL,,,10.10.40.33,,,,,,,,,,\\*\IT,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 15:37:29,KST-DC-02,Security,4769,bcole@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.20.39,,,,,,,0x0,,,,KST-ERP-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 15:37:33,KST-DC-02,Security,4768,rdiaz,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.30.24,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 15:37:37,KST-DC-01,Security,4768,bcole,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.20.39,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 15:37:44,KST-DC-01,Security,4776,scanner_mfp,,,,,KST-MFP-05,,,,,,,,,,,,,,,,,,,,,MICROSOFT_AUTHENTICATION_PACKAGE_V1_0,0x0,The computer attempted to validate the credentials for an account.
+2027-04-06 15:37:49,KST-DC-02,Security,4769,bnguyen@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.20.52,,,,,,,0x0,,,,krbtgt,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 15:38:19,KST-FS-01,System,7036,,,,,,,,,,,,,,,,Kestrel EDR Agent Updater,,,,,,,,,,,,,The service entered the stopped state.
+2027-04-06 15:38:30,KST-DC-01,Security,4776,svc_erp,,,,,KST-ERP-01,,,,,,,,,,,,,,,,,,,,,MICROSOFT_AUTHENTICATION_PACKAGE_V1_0,0x0,The computer attempted to validate the credentials for an account.
+2027-04-06 15:39:26,KST-DC-01,Security,4768,bcole,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.20.39,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 15:39:42,KST-FS-01,Security,4624,hpark,KESTREL,,3,10.10.40.33,KST-IT-WS-006,Kerberos,Kerberos,,,0x32DA840,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 15:39:42,KST-FS-01,Security,5140,hpark,KESTREL,,,10.10.40.33,,,,,,,,,,\\*\IT,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 15:39:57,KST-FS-01,Security,4624,rpatel,KESTREL,,3,10.10.30.88,KST-LT-0118,Kerberos,Kerberos,,,0x8B00DBB,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 15:39:57,KST-FS-01,Security,5140,rpatel,KESTREL,,,10.10.30.88,,,,,,,,,,\\*\Engineering,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 15:40:01,KST-FS-01,Security,4624,anovak,KESTREL,,3,10.10.30.42,KST-ENG-WS-012,Kerberos,Kerberos,,,0x83ECBEA,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 15:40:01,KST-FS-01,Security,5140,anovak,KESTREL,,,10.10.30.42,,,,,,,,,,\\*\Engineering,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 15:40:29,KST-DC-01,Security,4769,mortiz@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.20.95,,,,,,,0x0,,,,KST-ERP-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 15:41:25,KST-DC-01,Security,4768,dlang,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.20.15,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 15:41:26,KST-FS-01,Security,4624,mortiz,KESTREL,,3,10.10.20.95,KST-FIN-WS-016,Kerberos,Kerberos,,,0xEC30A99,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 15:41:26,KST-FS-01,Security,5140,mortiz,KESTREL,,,10.10.20.95,,,,,,,,,,\\*\Finance,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 15:41:30,KST-DC-02,Security,4769,cbrooks@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.30.73,,,,,,,0x0,,,,KST-ERP-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 15:41:49,KST-DC-01,Security,4769,hpark@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.40.33,,,,,,,0x0,,,,KST-EXCH-HYB-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 15:42:20,KST-FS-01,Security,4634,jsmith,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 15:43:02,KST-DC-01,Security,4769,swu@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.50.77,,,,,,,0x0,,,,krbtgt,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 15:43:11,KST-FS-01,Security,4624,dlang,KESTREL,,3,10.10.20.15,KST-FIN-WS-014,Kerberos,Kerberos,,,0x7983673,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 15:43:11,KST-FS-01,Security,5140,dlang,KESTREL,,,10.10.20.15,,,,,,,,,,\\*\Finance,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 15:43:18,KST-FS-01,Security,4624,swu,KESTREL,,3,10.10.50.77,KST-LT-0577,Kerberos,Kerberos,,,0xCB3A2EC,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 15:43:18,KST-FS-01,Security,5140,swu,KESTREL,,,10.10.50.77,,,,,,,,,,\\*\Engineering,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 15:43:25,KST-FS-01,Security,4634,jsmith,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 15:43:53,KST-DC-01,Security,4776,svc_erp,,,,,KST-ERP-01,,,,,,,,,,,,,,,,,,,,,MICROSOFT_AUTHENTICATION_PACKAGE_V1_0,0x0,The computer attempted to validate the credentials for an account.
+2027-04-06 15:44:02,KST-BKP-01,Security,4624,svc_backup,KESTREL,,5,-,-,Advapi,Negotiate,,,0x6485F02,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 15:45:38,KST-FS-01,Security,4624,rdiaz,KESTREL,,3,10.10.30.24,KST-ENG-WS-014,Kerberos,Kerberos,,,0xAD23227,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 15:45:38,KST-FS-01,Security,5140,rdiaz,KESTREL,,,10.10.30.24,,,,,,,,,,\\*\Engineering,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 15:45:53,KST-FS-01,Security,4634,mreyes,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 15:45:58,KST-DC-02,Security,4769,hpark@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.40.33,,,,,,,0x0,,,,KST-SQL-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 15:46:04,KST-FS-01,Security,4624,mreyes,KESTREL,,3,10.10.20.64,KST-PUR-WS-004,Kerberos,Kerberos,,,0x70338C0,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 15:46:04,KST-FS-01,Security,5140,mreyes,KESTREL,,,10.10.20.64,,,,,,,,,,\\*\Purchasing,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 15:46:05,KST-FS-01,Security,4624,kmorgan,KESTREL,,3,10.10.50.14,KST-HR-WS-004,Kerberos,Kerberos,,,0xE9EC4AA,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 15:46:05,KST-FS-01,Security,5140,kmorgan,KESTREL,,,10.10.50.14,,,,,,,,,,\\*\HR,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 15:46:38,KST-DC-01,Security,4768,afoster,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.50.41,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 15:47:50,KST-DC-02,Security,4769,dkim@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.30.61,,,,,,,0x0,,,,KST-EXCH-HYB-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 15:48:05,KST-FS-01,Security,4634,ewalsh,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 15:48:25,KST-FS-01,Security,4624,kmorgan,KESTREL,,3,10.10.50.14,KST-HR-WS-004,Kerberos,Kerberos,,,0x934E670,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 15:48:25,KST-FS-01,Security,5140,kmorgan,KESTREL,,,10.10.50.14,,,,,,,,,,\\*\HR,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 15:48:31,KST-DC-01,Security,4769,tgarcia@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.20.88,,,,,,,0x0,,,,KST-SQL-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 15:48:48,KST-BKP-01,Security,4624,svc_backup,KESTREL,,5,-,-,Advapi,Negotiate,,,0x4039F9B,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 15:48:51,KST-BKP-01,Security,4624,svc_backup,KESTREL,,5,-,-,Advapi,Negotiate,,,0x4D28362,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 15:49:24,KST-DC-01,Security,4769,ewalsh@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.30.66,,,,,,,0x0,,,,KST-SQL-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 15:49:42,KST-FS-01,Security,4624,kpatel,KESTREL,,3,10.10.20.71,KST-PUR-WS-007,Kerberos,Kerberos,,,0xA1AFB37,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 15:49:42,KST-FS-01,Security,5140,kpatel,KESTREL,,,10.10.20.71,,,,,,,,,,\\*\Purchasing,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 15:50:25,KST-DC-01,Security,4769,mreyes@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.20.64,,,,,,,0x0,,,,KST-ERP-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 15:50:44,KST-DC-01,Security,4769,dkim@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.30.61,,,,,,,0x0,,,,KST-ERP-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 15:50:52,KST-DC-02,Security,4768,hpark,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.40.33,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 15:51:07,KST-FS-01,Security,4634,mreyes,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 15:51:33,KST-FS-01,Security,4624,hpark,KESTREL,,3,10.10.40.33,KST-IT-WS-006,Kerberos,Kerberos,,,0x7DA2F3F,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 15:51:33,KST-FS-01,Security,5140,hpark,KESTREL,,,10.10.40.33,,,,,,,,,,\\*\IT,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 15:51:35,KST-DC-01,Security,4769,kpatel@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.20.71,,,,,,,0x0,,,,KST-EXCH-HYB-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 15:51:56,KST-FS-01,Security,4634,cbrooks,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 15:52:05,KST-FS-01,Security,4624,mreyes,KESTREL,,3,10.10.20.64,KST-PUR-WS-004,Kerberos,Kerberos,,,0xA3305D5,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 15:52:05,KST-FS-01,Security,5140,mreyes,KESTREL,,,10.10.20.64,,,,,,,,,,\\*\Purchasing,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 15:52:39,KST-FS-01,Security,4624,ewalsh,KESTREL,,3,10.10.30.66,KST-ENG-WS-018,Kerberos,Kerberos,,,0xB5CB246,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 15:52:39,KST-FS-01,Security,5140,ewalsh,KESTREL,,,10.10.30.66,,,,,,,,,,\\*\Engineering,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 15:53:16,KST-FS-01,Security,4634,rdiaz,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 15:53:33,KST-DC-01,Security,4769,bnguyen@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.20.52,,,,,,,0x0,,,,krbtgt,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 15:53:56,KST-FS-01,Security,4624,jsmith,KESTREL,,3,10.10.40.12,KST-IT-WS-002,Kerberos,Kerberos,,,0x5664EBB,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 15:53:56,KST-FS-01,Security,5140,jsmith,KESTREL,,,10.10.40.12,,,,,,,,,,\\*\IT,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 15:54:17,KST-DC-01,Security,4769,tgarcia@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.20.88,,,,,,,0x0,,,,KST-ERP-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 15:54:22,KST-DC-02,Security,4769,swu@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.50.77,,,,,,,0x0,,,,krbtgt,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 15:54:51,KST-DC-01,Security,4769,jsmith@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.40.12,,,,,,,0x0,,,,krbtgt,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 15:55:24,KST-DC-01,Security,4769,hpark@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.40.33,,,,,,,0x0,,,,KST-FS-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 15:55:45,KST-FS-01,Security,4634,afoster,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 15:55:47,KST-FS-01,Security,4624,rdiaz,KESTREL,,3,10.10.30.24,KST-ENG-WS-014,Kerberos,Kerberos,,,0x8CBA52E,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 15:55:47,KST-FS-01,Security,5140,rdiaz,KESTREL,,,10.10.30.24,,,,,,,,,,\\*\Engineering,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 15:56:23,KST-DC-02,Security,4768,rpatel,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.30.88,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 15:56:44,KST-FS-01,Security,4624,tgarcia,KESTREL,,3,10.10.20.88,KST-LT-0388,Kerberos,Kerberos,,,0xEC50083,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 15:56:44,KST-FS-01,Security,5140,tgarcia,KESTREL,,,10.10.20.88,,,,,,,,,,\\*\Engineering,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 15:56:58,KST-FS-01,Security,4624,bnguyen,KESTREL,,3,10.10.20.52,KST-FIN-WS-005,Kerberos,Kerberos,,,0xAAEEB2F,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 15:56:58,KST-FS-01,Security,5140,bnguyen,KESTREL,,,10.10.20.52,,,,,,,,,,\\*\Finance,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 15:58:00,KST-FS-01,Security,4624,kpatel,KESTREL,,3,10.10.20.71,KST-PUR-WS-007,Kerberos,Kerberos,,,0x779212C,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 15:58:00,KST-FS-01,Security,5140,kpatel,KESTREL,,,10.10.20.71,,,,,,,,,,\\*\Purchasing,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 15:58:23,KST-DC-02,Security,4769,bnguyen@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.20.52,,,,,,,0x0,,,,KST-SQL-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 15:58:34,KST-BKP-01,Security,4624,svc_backup,KESTREL,,5,-,-,Advapi,Negotiate,,,0xE746B3B,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 15:58:37,KST-DC-01,Security,4769,kpatel@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.20.71,,,,,,,0x0,,,,KST-FS-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 15:58:40,KST-FS-01,Security,4634,hpark,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 15:58:43,KST-DC-02,Security,4768,rpatel,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.30.88,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 15:59:00,KST-FS-01,Security,4634,kmorgan,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 15:59:07,KST-FS-01,Security,4634,hpark,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 15:59:38,KST-DC-01,Security,4769,tgarcia@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.20.88,,,,,,,0x0,,,,KST-SQL-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 15:59:47,KST-FS-01,Security,4624,hpark,KESTREL,,3,10.10.40.33,KST-IT-WS-006,Kerberos,Kerberos,,,0x8B64AD9,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 15:59:47,KST-FS-01,Security,5140,hpark,KESTREL,,,10.10.40.33,,,,,,,,,,\\*\IT,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 16:00:04,KST-FS-01,Security,4624,bnguyen,KESTREL,,3,10.10.20.52,KST-FIN-WS-005,Kerberos,Kerberos,,,0xFA3426B,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 16:00:04,KST-FS-01,Security,5140,bnguyen,KESTREL,,,10.10.20.52,,,,,,,,,,\\*\Finance,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 16:00:08,KST-BKP-01,Security,4624,svc_backup,KESTREL,,5,-,-,Advapi,Negotiate,,,0x5A8518F,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 16:00:11,KST-DC-02,Security,4768,mreyes,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.20.64,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 16:00:27,KST-FS-01,Security,4634,hpark,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 16:00:30,KST-FS-01,Security,4624,kmorgan,KESTREL,,3,10.10.50.14,KST-HR-WS-004,Kerberos,Kerberos,,,0x6E7B2AA,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 16:00:30,KST-FS-01,Security,5140,kmorgan,KESTREL,,,10.10.50.14,,,,,,,,,,\\*\HR,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 16:01:02,KST-DC-01,Security,4769,afoster@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.50.41,,,,,,,0x0,,,,krbtgt,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 16:01:24,KST-DC-02,Security,4768,rdiaz,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.30.24,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 16:01:42,KST-FS-01,Security,4634,hpark,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 16:02:05,KST-DC-02,Security,4769,bnguyen@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.20.52,,,,,,,0x0,,,,KST-SQL-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 16:02:21,KST-FS-01,Security,4624,bcole,KESTREL,,3,10.10.20.39,KST-FIN-WS-009,Kerberos,Kerberos,,,0x7001DA5,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 16:02:21,KST-FS-01,Security,5140,bcole,KESTREL,,,10.10.20.39,,,,,,,,,,\\*\Finance,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 16:02:46,KST-BKP-01,Security,4624,jsmith,KESTREL,,3,10.10.40.12,KST-IT-WS-002,Kerberos,Kerberos,,,0xAC8D5D1,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 16:02:58,KST-DC-01,Security,4769,rpatel@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.30.88,,,,,,,0x0,,,,KST-EXCH-HYB-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 16:03:19,KST-DC-02,Security,4768,tgarcia,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.20.88,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 16:03:21,KST-DC-01,Security,4768,mortiz,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.20.95,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 16:03:57,KST-FS-01,Security,4634,mortiz,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 16:04:10,KST-FS-01,Security,4634,kmorgan,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 16:04:13,KST-DC-01,Security,4768,hpark,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.40.33,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 16:04:18,KST-BKP-01,Security,4624,svc_backup,KESTREL,,5,-,-,Advapi,Negotiate,,,0xA49E64E,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 16:04:18,KST-DC-01,Security,4776,scanner_mfp,,,,,KST-MFP-05,,,,,,,,,,,,,,,,,,,,,MICROSOFT_AUTHENTICATION_PACKAGE_V1_0,0x0,The computer attempted to validate the credentials for an account.
+2027-04-06 16:04:36,KST-DC-02,Security,4769,dlang@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.20.15,,,,,,,0x0,,,,KST-ERP-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 16:04:46,KST-FS-01,Security,4634,rdiaz,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 16:04:51,KST-BKP-01,Security,4624,svc_backup,KESTREL,,5,-,-,Advapi,Negotiate,,,0x13A8E15,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 16:04:57,KST-FS-01,Security,4624,rpatel,KESTREL,,3,10.10.30.88,KST-LT-0118,Kerberos,Kerberos,,,0x4373578,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 16:04:57,KST-FS-01,Security,5140,rpatel,KESTREL,,,10.10.30.88,,,,,,,,,,\\*\Engineering,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 16:05:06,KST-DC-01,Security,4776,svc_erp,,,,,KST-ERP-01,,,,,,,,,,,,,,,,,,,,,MICROSOFT_AUTHENTICATION_PACKAGE_V1_0,0x0,The computer attempted to validate the credentials for an account.
+2027-04-06 16:05:10,KST-FS-01,Security,4624,rdiaz,KESTREL,,3,10.10.30.24,KST-ENG-WS-014,Kerberos,Kerberos,,,0x277FAB8,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 16:05:10,KST-FS-01,Security,5140,rdiaz,KESTREL,,,10.10.30.24,,,,,,,,,,\\*\Engineering,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 16:05:56,KST-FS-01,Security,4624,hpark,KESTREL,,3,10.10.40.33,KST-IT-WS-006,Kerberos,Kerberos,,,0xB8DDED3,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 16:05:56,KST-FS-01,Security,5140,hpark,KESTREL,,,10.10.40.33,,,,,,,,,,\\*\IT,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 16:06:09,KST-FS-01,Security,4624,cbrooks,KESTREL,,3,10.10.30.73,KST-LT-0263,Kerberos,Kerberos,,,0xDB6FC4D,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 16:06:09,KST-FS-01,Security,5140,cbrooks,KESTREL,,,10.10.30.73,,,,,,,,,,\\*\Engineering,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 16:06:29,KST-FS-01,Security,4634,jsmith,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 16:07:22,KST-FS-01,Security,4624,jsmith,KESTREL,,3,10.10.40.12,KST-IT-WS-002,Kerberos,Kerberos,,,0x64F23D7,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 16:07:22,KST-FS-01,Security,5140,jsmith,KESTREL,,,10.10.40.12,,,,,,,,,,\\*\IT,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 16:07:35,KST-DC-02,Security,4768,mortiz,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.20.95,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 16:07:47,KST-DC-01,Security,4768,kpatel,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.20.71,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 16:07:49,KST-FS-01,Security,4634,rdiaz,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 16:07:55,KST-FS-01,Security,4624,bcole,KESTREL,,3,10.10.20.39,KST-FIN-WS-009,Kerberos,Kerberos,,,0xFF7DFB7,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 16:07:55,KST-FS-01,Security,5140,bcole,KESTREL,,,10.10.20.39,,,,,,,,,,\\*\Finance,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 16:08:13,KST-DC-01,Security,4768,kmorgan,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.50.14,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 16:09:25,KST-FS-01,Security,4624,mortiz,KESTREL,,3,10.10.20.95,KST-FIN-WS-016,Kerberos,Kerberos,,,0x6A99E08,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 16:09:25,KST-FS-01,Security,5140,mortiz,KESTREL,,,10.10.20.95,,,,,,,,,,\\*\Finance,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 16:09:33,KST-FS-01,Security,4634,hpark,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 16:09:33,KST-DC-02,Security,4768,swu,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.50.77,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 16:10:02,KST-DC-02,Security,4769,dkim@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.30.61,,,,,,,0x0,,,,KST-SQL-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 16:10:16,KST-DC-02,Security,4769,afoster@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.50.41,,,,,,,0x0,,,,KST-ERP-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 16:11:03,KST-FS-01,Security,4634,kpatel,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 16:11:09,KST-FS-01,Security,4634,bcole,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 16:11:42,KST-FS-01,Security,4634,hpark,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 16:11:59,KST-DC-01,Security,4769,kpatel@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.20.71,,,,,,,0x0,,,,KST-FS-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 16:12:03,KST-FS-01,Security,4634,hpark,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 16:13:01,KST-BKP-01,Security,4624,svc_backup,KESTREL,,5,-,-,Advapi,Negotiate,,,0x9E7696E,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 16:13:08,KST-FS-01,Security,4624,ewalsh,KESTREL,,3,10.10.30.66,KST-ENG-WS-018,Kerberos,Kerberos,,,0x132C19C,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 16:13:08,KST-FS-01,Security,5140,ewalsh,KESTREL,,,10.10.30.66,,,,,,,,,,\\*\Engineering,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 16:13:49,KST-DC-01,Security,4768,tgarcia,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.20.88,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 16:14:12,KST-FS-01,Security,4634,afoster,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 16:14:14,KST-DC-02,Security,4768,hpark,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.40.33,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 16:14:19,KST-FS-01,Security,4634,lmorris,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 16:14:21,KST-FS-01,Security,4624,kpatel,KESTREL,,3,10.10.20.71,KST-PUR-WS-007,Kerberos,Kerberos,,,0xDF862F9,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 16:14:21,KST-FS-01,Security,5140,kpatel,KESTREL,,,10.10.20.71,,,,,,,,,,\\*\Purchasing,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 16:14:35,KST-FS-01,Security,4624,dkim,KESTREL,,3,10.10.30.61,KST-ENG-WS-011,Kerberos,Kerberos,,,0xABA5AC3,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 16:14:35,KST-FS-01,Security,5140,dkim,KESTREL,,,10.10.30.61,,,,,,,,,,\\*\Engineering,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 16:15:01,KST-DC-02,Security,4768,bnguyen,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.20.52,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 16:15:28,KST-DC-01,Security,4776,scanner_mfp,,,,,KST-MFP-02,,,,,,,,,,,,,,,,,,,,,MICROSOFT_AUTHENTICATION_PACKAGE_V1_0,0x0,The computer attempted to validate the credentials for an account.
+2027-04-06 16:15:32,KST-FS-01,Security,4634,ewalsh,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 16:16:06,KST-DC-02,Security,4769,tgarcia@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.20.88,,,,,,,0x0,,,,KST-FS-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 16:16:26,KST-BKP-01,Security,4624,svc_backup,KESTREL,,5,-,-,Advapi,Negotiate,,,0x8B6412D,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 16:16:33,KST-FS-01,Security,4624,kpatel,KESTREL,,3,10.10.20.71,KST-PUR-WS-007,Kerberos,Kerberos,,,0x2B84A14,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 16:16:33,KST-FS-01,Security,5140,kpatel,KESTREL,,,10.10.20.71,,,,,,,,,,\\*\Purchasing,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 16:16:51,KST-FS-01,Security,4624,hpark,KESTREL,,3,10.10.40.33,KST-IT-WS-006,Kerberos,Kerberos,,,0xA116B0E,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 16:16:51,KST-FS-01,Security,5140,hpark,KESTREL,,,10.10.40.33,,,,,,,,,,\\*\IT,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 16:17:18,KST-BKP-01,Security,4624,svc_backup,KESTREL,,5,-,-,Advapi,Negotiate,,,0xF8ABC58,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 16:17:29,KST-DC-01,Security,4769,jsmith@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.40.12,,,,,,,0x0,,,,KST-SQL-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 16:17:34,KST-FS-01,Security,4634,rpatel,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 16:18:40,KST-FS-01,Security,4634,ewalsh,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 16:19:07,KST-FS-01,Security,4634,kmorgan,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 16:19:50,KST-DC-02,Security,4768,afoster,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.50.41,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 16:20:14,KST-DC-01,Security,4776,adm_jsmith,,,,,KST-ENG-WS-012,,,,,,,,,,,,,,,,,,,,,MICROSOFT_AUTHENTICATION_PACKAGE_V1_0,0x0,The computer attempted to validate the credentials for an account.
+2027-04-06 16:20:14,KST-FS-01,Security,4624,adm_jsmith,KESTREL,,3,10.10.30.42,KST-ENG-WS-012,NtLmSsp,NTLM,NTLM V2,128,0x70390FC,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 16:20:14,KST-FS-01,Security,4672,adm_jsmith,KESTREL,,,,,,,,,,,,,,,,,,SeSecurityPrivilege SeBackupPrivilege SeRestorePrivilege SeTakeOwnershipPrivilege SeDebugPrivilege SeSystemEnvironmentPrivilege SeLoadDriverPrivilege SeImpersonatePrivilege,,,,,,,,,Special privileges assigned to new logon.
+2027-04-06 16:20:44,KST-FS-01,Security,4634,kmorgan,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 16:23:27,KST-FS-01,Security,4624,afoster,KESTREL,,3,10.10.50.41,KST-HR-WS-012,Kerberos,Kerberos,,,0x4E47899,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 16:23:27,KST-FS-01,Security,5140,afoster,KESTREL,,,10.10.50.41,,,,,,,,,,\\*\HR,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 16:23:53,KST-FS-01,Security,4634,jsmith,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 16:24:10,KST-BKP-01,Security,4625,adm_jsmith,KESTREL,,3,10.10.30.42,KST-ENG-WS-012,NtLmSsp,NTLM,,,,0xC000015B,0x0,The user has not been granted the requested logon type at this machine.,,,,,,,,,,,,,,,An account failed to log on.
+2027-04-06 16:24:10,KST-DC-01,Security,4776,adm_jsmith,,,,,KST-ENG-WS-012,,,,,,,,,,,,,,,,,,,,,MICROSOFT_AUTHENTICATION_PACKAGE_V1_0,0x0,The computer attempted to validate the credentials for an account.
+2027-04-06 16:24:12,KST-BKP-01,Security,4625,adm_jsmith,KESTREL,,3,10.10.30.42,KST-ENG-WS-012,NtLmSsp,NTLM,,,,0xC000015B,0x0,The user has not been granted the requested logon type at this machine.,,,,,,,,,,,,,,,An account failed to log on.
+2027-04-06 16:24:15,KST-BKP-01,Security,4625,adm_jsmith,KESTREL,,3,10.10.30.42,KST-ENG-WS-012,NtLmSsp,NTLM,,,,0xC000015B,0x0,The user has not been granted the requested logon type at this machine.,,,,,,,,,,,,,,,An account failed to log on.
+2027-04-06 16:24:37,KST-FS-01,Security,4634,cbrooks,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 16:26:35,KST-FS-01,Security,4634,rdiaz,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 16:27:05,KST-DC-02,Security,4769,lmorris@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.50.29,,,,,,,0x0,,,,KST-EXCH-HYB-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 16:27:16,KST-FS-01,Security,4634,swu,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 16:27:17,KST-FS-01,Security,4634,mortiz,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 16:27:25,KST-BKP-01,Security,4624,svc_backup,KESTREL,,5,-,-,Advapi,Negotiate,,,0xA8AF506,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 16:27:50,KST-DC-01,Security,4768,hpark,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.40.33,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 16:28:10,KST-FS-01,Security,4634,rpatel,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 16:29:09,KST-FS-01,Security,4634,mreyes,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 16:29:24,KST-FS-01,Security,4634,kpatel,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 16:29:40,KST-FS-01,Security,4634,afoster,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 16:29:59,KST-FS-01,Security,4634,hpark,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 16:30:37,KST-FS-01,Security,4624,bcole,KESTREL,,3,10.10.20.39,KST-FIN-WS-009,Kerberos,Kerberos,,,0x2A53315,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 16:30:37,KST-FS-01,Security,5140,bcole,KESTREL,,,10.10.20.39,,,,,,,,,,\\*\Finance,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 16:31:23,KST-FS-01,Security,4634,kpatel,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 16:31:34,KST-DC-02,Security,4769,cbrooks@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.30.73,,,,,,,0x0,,,,KST-FS-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 16:31:57,KST-FS-01,Security,4634,jsmith,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 16:32:19,KST-FS-01,Security,4634,bnguyen,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 16:32:25,KST-BKP-01,Security,4624,jsmith,KESTREL,,3,10.10.40.12,KST-IT-WS-002,Kerberos,Kerberos,,,0xD0EF0FF,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 16:32:27,KST-FS-01,Security,4634,dlang,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 16:33:03,KST-DC-01,Security,4769,bcole@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.20.39,,,,,,,0x0,,,,KST-SQL-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 16:33:20,KST-DC-02,Security,4769,jsmith@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.40.12,,,,,,,0x0,,,,KST-EXCH-HYB-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 16:34:08,KST-BKP-01,Security,4624,svc_backup,KESTREL,,5,-,-,Advapi,Negotiate,,,0xC3D847D,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 16:35:53,KST-FS-01,Security,4634,kmorgan,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 16:36:01,KST-FS-01,Security,5140,adm_jsmith,KESTREL,,,10.10.30.42,,,,,,,,,,\\*\C$,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 16:36:02,KST-FS-01,Microsoft-Windows-Sysmon/Operational,11,,,,,,,,,,,,,,,,,,,,,System,4,,,,C:\Windows\Temp\kx.exe,,,File created.
+2027-04-06 16:36:56,KST-FS-01,Security,4624,swu,KESTREL,,3,10.10.50.77,KST-LT-0577,Kerberos,Kerberos,,,0x6DFAA2F,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 16:36:56,KST-FS-01,Security,5140,swu,KESTREL,,,10.10.50.77,,,,,,,,,,\\*\Engineering,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 16:37:47,KST-BKP-01,Security,4624,svc_backup,KESTREL,,5,-,-,Advapi,Negotiate,,,0x143719F,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 16:37:55,KST-FS-01,Security,4624,svc_scan,KESTREL,,3,10.20.5.40,KST-VSCAN-01,Kerberos,Kerberos,,,0xE48DE6A,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 16:37:56,KST-FS-01,Security,4624,afoster,KESTREL,,3,10.10.50.41,KST-HR-WS-012,Kerberos,Kerberos,,,0x914FF33,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 16:37:56,KST-FS-01,Security,5140,afoster,KESTREL,,,10.10.50.41,,,,,,,,,,\\*\HR,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 16:38:19,KST-FS-01,Security,4624,mreyes,KESTREL,,3,10.10.20.64,KST-PUR-WS-004,Kerberos,Kerberos,,,0x14868C8,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 16:38:19,KST-FS-01,Security,5140,mreyes,KESTREL,,,10.10.20.64,,,,,,,,,,\\*\Purchasing,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 16:38:27,KST-DC-02,Security,4768,swu,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.50.77,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 16:38:29,KST-FS-01,Security,4624,swu,KESTREL,,3,10.10.50.77,KST-LT-0577,Kerberos,Kerberos,,,0xE901A08,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 16:38:29,KST-FS-01,Security,5140,swu,KESTREL,,,10.10.50.77,,,,,,,,,,\\*\Engineering,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 16:40:01,KST-FS-01,Security,4634,mreyes,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 16:40:32,KST-DC-01,Security,4776,scanner_mfp,,,,,KST-MFP-05,,,,,,,,,,,,,,,,,,,,,MICROSOFT_AUTHENTICATION_PACKAGE_V1_0,0x0,The computer attempted to validate the credentials for an account.
+2027-04-06 16:40:51,KST-FS-01,Security,4697,adm_jsmith,KESTREL,,,,,,,,,,,,,,KxSvc,C:\Windows\System32\cmd.exe /c vssadmin.exe delete shadows /all /quiet && C:\Windows\Temp\kx.exe --encrypt D:\Shares,demand start,LocalSystem,,,,,,,,,,A service was installed in the system.
+2027-04-06 16:40:51,KST-FS-01,System,7045,,,,,,,,,,,,,,,,KxSvc,C:\Windows\System32\cmd.exe /c vssadmin.exe delete shadows /all /quiet && C:\Windows\Temp\kx.exe --encrypt D:\Shares,demand start,LocalSystem,,,,,,,,,,A service was installed in the system.
+2027-04-06 16:40:57,KST-DC-01,Security,4776,scanner_mfp,,,,,KST-MFP-02,,,,,,,,,,,,,,,,,,,,,MICROSOFT_AUTHENTICATION_PACKAGE_V1_0,0x0,The computer attempted to validate the credentials for an account.
+2027-04-06 16:40:58,KST-FS-01,Microsoft-Windows-Sysmon/Operational,1,SYSTEM,,,,,,,,,,,,,,,,,,,,C:\Windows\System32\cmd.exe,5528,C:\Windows\System32\services.exe,712,C:\Windows\System32\cmd.exe /c vssadmin.exe delete shadows /all /quiet && C:\Windows\Temp\kx.exe --encrypt D:\Shares,,,,Process Create.
+2027-04-06 16:40:58,KST-FS-01,Microsoft-Windows-Sysmon/Operational,1,SYSTEM,,,,,,,,,,,,,,,,,,,,C:\Windows\System32\vssadmin.exe,5544,C:\Windows\System32\cmd.exe,5528,vssadmin.exe delete shadows /all /quiet,,,,Process Create.
+2027-04-06 16:41:15,KST-DC-01,Security,4769,tgarcia@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.20.88,,,,,,,0x0,,,,KST-ERP-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 16:41:19,KST-FS-01,Security,4624,lmorris,KESTREL,,3,10.10.50.29,KST-HR-WS-009,Kerberos,Kerberos,,,0x8C765EB,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 16:41:19,KST-FS-01,Security,5140,lmorris,KESTREL,,,10.10.50.29,,,,,,,,,,\\*\HR,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 16:41:42,KST-DC-01,Security,4769,jsmith@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.40.12,,,,,,,0x0,,,,KST-ERP-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 16:42:16,KST-DC-01,Security,4769,mortiz@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.20.95,,,,,,,0x0,,,,KST-ERP-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 16:42:25,KST-FS-01,Security,4634,rdiaz,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 16:42:30,KST-FS-01,Security,4624,jsmith,KESTREL,,3,10.10.40.12,KST-IT-WS-002,Kerberos,Kerberos,,,0x50557BB,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 16:42:30,KST-FS-01,Security,5140,jsmith,KESTREL,,,10.10.40.12,,,,,,,,,,\\*\IT,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 16:42:37,KST-FS-01,Security,4624,mortiz,KESTREL,,3,10.10.20.95,KST-FIN-WS-016,Kerberos,Kerberos,,,0x6C5CD9F,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 16:42:37,KST-FS-01,Security,5140,mortiz,KESTREL,,,10.10.20.95,,,,,,,,,,\\*\Finance,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 16:42:42,KST-FS-01,System,7036,,,,,,,,,,,,,,,,Windows Update,,,,,,,,,,,,,The service entered the running state.
+2027-04-06 16:43:39,KST-DC-01,Security,4776,scanner_mfp,,,,,KST-MFP-05,,,,,,,,,,,,,,,,,,,,,MICROSOFT_AUTHENTICATION_PACKAGE_V1_0,0x0,The computer attempted to validate the credentials for an account.
+2027-04-06 16:43:58,KST-FS-01,System,7036,,,,,,,,,,,,,,,,Kestrel EDR Agent Updater,,,,,,,,,,,,,The service entered the running state.
+2027-04-06 16:44:30,KST-FS-01,Security,4634,adm_jsmith,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 16:44:45,KST-DC-01,Security,4769,mortiz@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.20.95,,,,,,,0x0,,,,KST-EXCH-HYB-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 16:44:47,KST-FS-01,Security,4624,cbrooks,KESTREL,,3,10.10.30.73,KST-LT-0263,Kerberos,Kerberos,,,0x375D8B1,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 16:44:47,KST-FS-01,Security,5140,cbrooks,KESTREL,,,10.10.30.73,,,,,,,,,,\\*\Engineering,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 16:45:15,KST-DC-02,Security,4769,rpatel@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.30.88,,,,,,,0x0,,,,KST-ERP-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 16:45:21,KST-FS-01,Security,4634,kpatel,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 16:45:49,KST-FS-01,Security,4624,mreyes,KESTREL,,3,10.10.20.64,KST-PUR-WS-004,Kerberos,Kerberos,,,0xDA1516E,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 16:45:49,KST-FS-01,Security,5140,mreyes,KESTREL,,,10.10.20.64,,,,,,,,,,\\*\Purchasing,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 16:46:01,KST-DC-02,Security,4769,mreyes@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.20.64,,,,,,,0x0,,,,KST-SQL-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 16:46:07,KST-BKP-01,Security,4625,jsmith,KESTREL,,3,10.10.40.12,KST-IT-WS-002,,Kerberos,,,,0xC000006D,0xC000006A,Unknown user name or bad password.,,,,,,,,,,,,,,,An account failed to log on.
+2027-04-06 16:46:52,KST-DC-02,Security,4768,kpatel,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.20.71,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 16:47:02,KST-FS-01,Security,4634,mreyes,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 16:47:09,KST-FS-01,Security,4634,bcole,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 16:47:35,KST-DC-02,Security,4769,mreyes@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.20.64,,,,,,,0x0,,,,krbtgt,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 16:48:11,KST-DC-02,Security,4768,hpark,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.40.33,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 16:48:27,KST-DC-01,Security,4769,ewalsh@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.30.66,,,,,,,0x0,,,,krbtgt,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 16:49:05,KST-BKP-01,Security,4625,jsmith,KESTREL,,3,10.10.40.12,KST-IT-WS-002,,Kerberos,,,,0xC000006D,0xC000006A,Unknown user name or bad password.,,,,,,,,,,,,,,,An account failed to log on.
+2027-04-06 16:49:23,KST-FS-01,Security,4634,tgarcia,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 16:49:31,KST-DC-01,Security,4769,hpark@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.40.33,,,,,,,0x0,,,,KST-EXCH-HYB-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 16:49:44,KST-FS-01,Security,4634,cbrooks,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 16:49:58,KST-DC-02,Security,4769,bnguyen@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.20.52,,,,,,,0x0,,,,KST-EXCH-HYB-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 16:50:18,KST-FS-01,System,7036,,,,,,,,,,,,,,,,Background Intelligent Transfer Service,,,,,,,,,,,,,The service entered the running state.
+2027-04-06 16:50:28,KST-FS-01,Security,4624,lmorris,KESTREL,,3,10.10.50.29,KST-HR-WS-009,Kerberos,Kerberos,,,0x84BE7B6,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 16:50:28,KST-FS-01,Security,5140,lmorris,KESTREL,,,10.10.50.29,,,,,,,,,,\\*\HR,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 16:50:40,KST-FS-01,Security,4634,kpatel,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 16:50:58,KST-DC-01,Security,4769,kpatel@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.20.71,,,,,,,0x0,,,,KST-SQL-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 16:52:07,KST-FS-01,Security,4634,bnguyen,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 16:52:16,KST-DC-02,Security,4769,dlang@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.20.15,,,,,,,0x0,,,,krbtgt,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 16:53:10,KST-DC-02,Security,4768,rpatel,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.30.88,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 16:53:15,KST-BKP-01,Security,4624,jsmith,KESTREL,,3,10.10.40.12,KST-IT-WS-002,Kerberos,Kerberos,,,0x6E47EC4,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 16:53:22,KST-BKP-01,Security,4624,svc_backup,KESTREL,,5,-,-,Advapi,Negotiate,,,0xF2C9D8F,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 16:54:24,KST-DC-02,Security,4768,afoster,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.50.41,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 16:55:36,KST-FS-01,Security,4634,jsmith,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 16:56:32,KST-DC-01,Security,4768,bnguyen,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.20.52,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 16:56:33,KST-BKP-01,Security,4624,jsmith,KESTREL,,3,10.10.40.12,KST-IT-WS-002,Kerberos,Kerberos,,,0x628DAC8,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 16:56:42,KST-FS-01,Security,4634,swu,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 16:56:59,KST-FS-01,Security,4624,kmorgan,KESTREL,,3,10.10.50.14,KST-HR-WS-004,Kerberos,Kerberos,,,0xA0F9B14,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 16:56:59,KST-FS-01,Security,5140,kmorgan,KESTREL,,,10.10.50.14,,,,,,,,,,\\*\HR,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 16:57:22,KST-FS-01,Security,4624,dkim,KESTREL,,3,10.10.30.61,KST-ENG-WS-011,Kerberos,Kerberos,,,0x203F14F,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 16:57:22,KST-FS-01,Security,5140,dkim,KESTREL,,,10.10.30.61,,,,,,,,,,\\*\Engineering,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 16:57:35,KST-DC-01,Security,4769,hpark@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.40.33,,,,,,,0x0,,,,KST-FS-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 16:58:12,KST-DC-01,Security,4725,adm_jsmith,KESTREL,adm_mchen,,,,,,,,,,,,,,,,,,,,,,,,,,A user account was disabled.
+2027-04-06 16:58:12,KST-BKP-01,Security,4625,jsmith,KESTREL,,3,10.10.40.12,KST-IT-WS-002,,Kerberos,,,,0xC000006D,0xC000006A,Unknown user name or bad password.,,,,,,,,,,,,,,,An account failed to log on.
+2027-04-06 16:58:42,KST-FS-01,Security,4634,lmorris,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 16:59:43,KST-DC-02,Security,4769,jsmith@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.40.12,,,,,,,0x0,,,,KST-ERP-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 17:00:17,KST-FS-01,Security,4624,ewalsh,KESTREL,,3,10.10.30.66,KST-ENG-WS-018,Kerberos,Kerberos,,,0xC03B2B1,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 17:00:17,KST-FS-01,Security,5140,ewalsh,KESTREL,,,10.10.30.66,,,,,,,,,,\\*\Engineering,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 17:00:33,KST-DC-01,Security,4769,afoster@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.50.41,,,,,,,0x0,,,,KST-SQL-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 17:00:48,KST-FS-01,Security,4634,swu,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 17:01:30,KST-DC-01,Security,4725,anovak,KESTREL,adm_mchen,,,,,,,,,,,,,,,,,,,,,,,,,,A user account was disabled.
+2027-04-06 17:01:52,KST-DC-02,Security,4768,kpatel,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.20.71,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 17:02:03,KST-DC-01,Security,4768,mortiz,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.20.95,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 17:02:27,KST-BKP-01,Security,4624,jsmith,KESTREL,,3,10.10.40.12,KST-IT-WS-002,Kerberos,Kerberos,,,0x59E8FF5,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 17:02:32,KST-FS-01,Security,4624,rdiaz,KESTREL,,3,10.10.30.24,KST-ENG-WS-014,Kerberos,Kerberos,,,0xBAC7817,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 17:02:32,KST-FS-01,Security,5140,rdiaz,KESTREL,,,10.10.30.24,,,,,,,,,,\\*\Engineering,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 17:02:51,KST-DC-02,Security,4769,ewalsh@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.30.66,,,,,,,0x0,,,,KST-SQL-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 17:02:52,KST-FS-01,Security,4634,dkim,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 17:03:34,KST-DC-02,Security,4769,hpark@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.40.33,,,,,,,0x0,,,,KST-EXCH-HYB-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 17:03:34,KST-DC-01,Security,4769,kpatel@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.20.71,,,,,,,0x0,,,,KST-EXCH-HYB-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 17:03:54,KST-DC-01,Security,4776,svc_scan,,,,,KST-VSCAN-01,,,,,,,,,,,,,,,,,,,,,MICROSOFT_AUTHENTICATION_PACKAGE_V1_0,0x0,The computer attempted to validate the credentials for an account.
+2027-04-06 17:04:30,KST-DC-02,Security,4769,dkim@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.30.61,,,,,,,0x0,,,,krbtgt,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 17:04:39,KST-FS-01,Security,4624,cbrooks,KESTREL,,3,10.10.30.73,KST-LT-0263,Kerberos,Kerberos,,,0x5B527BF,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 17:04:39,KST-FS-01,Security,5140,cbrooks,KESTREL,,,10.10.30.73,,,,,,,,,,\\*\Engineering,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 17:04:47,KST-DC-01,Security,4769,kmorgan@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.50.14,,,,,,,0x0,,,,KST-SQL-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 17:04:59,KST-BKP-01,Security,4624,svc_backup,KESTREL,,5,-,-,Advapi,Negotiate,,,0xF370241,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 17:05:01,KST-FS-01,Security,4624,kpatel,KESTREL,,3,10.10.20.71,KST-PUR-WS-007,Kerberos,Kerberos,,,0xDC75811,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 17:05:01,KST-FS-01,Security,5140,kpatel,KESTREL,,,10.10.20.71,,,,,,,,,,\\*\Purchasing,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 17:05:08,KST-DC-01,Security,4769,dlang@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.20.15,,,,,,,0x0,,,,KST-FS-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 17:05:21,KST-DC-02,Security,4769,bcole@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.20.39,,,,,,,0x0,,,,KST-EXCH-HYB-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 17:05:32,KST-FS-01,Security,4624,tgarcia,KESTREL,,3,10.10.20.88,KST-LT-0388,Kerberos,Kerberos,,,0xD6217F8,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 17:05:32,KST-FS-01,Security,5140,tgarcia,KESTREL,,,10.10.20.88,,,,,,,,,,\\*\Engineering,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 17:05:45,KST-BKP-01,Security,4624,svc_backup,KESTREL,,5,-,-,Advapi,Negotiate,,,0x9E8EB12,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 17:06:16,KST-DC-01,Security,4769,dkim@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.30.61,,,,,,,0x0,,,,KST-ERP-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 17:06:19,KST-DC-01,Security,4768,mortiz,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.20.95,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 17:06:24,KST-DC-01,Security,4776,svc_erp,,,,,KST-ERP-01,,,,,,,,,,,,,,,,,,,,,MICROSOFT_AUTHENTICATION_PACKAGE_V1_0,0x0,The computer attempted to validate the credentials for an account.
+2027-04-06 17:06:27,KST-FS-01,Security,4624,KST-BKP-01$,KESTREL,,3,10.20.6.10,KST-BKP-01,Kerberos,Kerberos,,,0x8C7A437,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 17:06:27,KST-FS-01,Security,5140,KST-BKP-01$,KESTREL,,,10.20.6.10,,,,,,,,,,\\*\IPC$,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 17:06:35,KST-FS-01,Security,4624,bcole,KESTREL,,3,10.10.20.39,KST-FIN-WS-009,Kerberos,Kerberos,,,0xD27957D,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 17:06:35,KST-FS-01,Security,5140,bcole,KESTREL,,,10.10.20.39,,,,,,,,,,\\*\Finance,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 17:07:14,KST-DC-01,Security,4769,bcole@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.20.39,,,,,,,0x0,,,,KST-FS-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 17:07:21,KST-DC-02,Security,4769,mreyes@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.20.64,,,,,,,0x0,,,,KST-ERP-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 17:07:31,KST-FS-01,Security,4624,rdiaz,KESTREL,,3,10.10.30.24,KST-ENG-WS-014,Kerberos,Kerberos,,,0x5E26130,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 17:07:31,KST-FS-01,Security,5140,rdiaz,KESTREL,,,10.10.30.24,,,,,,,,,,\\*\Engineering,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 17:07:36,KST-DC-01,Security,4776,svc_erp,,,,,KST-ERP-01,,,,,,,,,,,,,,,,,,,,,MICROSOFT_AUTHENTICATION_PACKAGE_V1_0,0x0,The computer attempted to validate the credentials for an account.
+2027-04-06 17:07:57,KST-FS-01,Security,4624,KST-BKP-01$,KESTREL,,3,10.20.6.10,KST-BKP-01,Kerberos,Kerberos,,,0xB80168B,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 17:07:57,KST-FS-01,Security,5140,KST-BKP-01$,KESTREL,,,10.20.6.10,,,,,,,,,,\\*\IPC$,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 17:08:41,KST-DC-01,Security,4768,mreyes,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.20.64,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 17:09:05,KST-FS-01,Security,4624,dlang,KESTREL,,3,10.10.20.15,KST-FIN-WS-014,Kerberos,Kerberos,,,0xCF079C7,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 17:09:05,KST-FS-01,Security,5140,dlang,KESTREL,,,10.10.20.15,,,,,,,,,,\\*\Finance,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 17:09:14,KST-FS-01,Security,4634,mortiz,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 17:09:22,KST-FS-01,Security,4624,swu,KESTREL,,3,10.10.50.77,KST-LT-0577,Kerberos,Kerberos,,,0x47C9534,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 17:09:22,KST-FS-01,Security,5140,swu,KESTREL,,,10.10.50.77,,,,,,,,,,\\*\Engineering,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 17:09:26,KST-FS-01,Security,4624,rdiaz,KESTREL,,3,10.10.30.24,KST-ENG-WS-014,Kerberos,Kerberos,,,0xA82860E,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 17:09:26,KST-FS-01,Security,5140,rdiaz,KESTREL,,,10.10.30.24,,,,,,,,,,\\*\Engineering,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 17:10:15,KST-DC-02,Security,4769,bcole@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.20.39,,,,,,,0x0,,,,KST-ERP-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 17:10:25,KST-DC-02,Security,4769,mreyes@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.20.64,,,,,,,0x0,,,,KST-EXCH-HYB-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 17:10:55,KST-BKP-01,Security,4624,svc_backup,KESTREL,,5,-,-,Advapi,Negotiate,,,0x4A4E26E,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 17:11:16,KST-FS-01,Security,4624,mortiz,KESTREL,,3,10.10.20.95,KST-FIN-WS-016,Kerberos,Kerberos,,,0x353BC61,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 17:11:16,KST-FS-01,Security,5140,mortiz,KESTREL,,,10.10.20.95,,,,,,,,,,\\*\Finance,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 17:12:08,KST-FS-01,Security,4624,dlang,KESTREL,,3,10.10.20.15,KST-FIN-WS-014,Kerberos,Kerberos,,,0x6ECE656,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 17:12:08,KST-FS-01,Security,5140,dlang,KESTREL,,,10.10.20.15,,,,,,,,,,\\*\Finance,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 17:12:22,KST-DC-02,Security,4769,bnguyen@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.20.52,,,,,,,0x0,,,,krbtgt,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 17:12:30,KST-DC-01,Security,4769,lmorris@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.50.29,,,,,,,0x0,,,,krbtgt,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 17:13:30,KST-FS-01,Security,4624,cbrooks,KESTREL,,3,10.10.30.73,KST-LT-0263,Kerberos,Kerberos,,,0x5D3FF60,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 17:13:30,KST-FS-01,Security,5140,cbrooks,KESTREL,,,10.10.30.73,,,,,,,,,,\\*\Engineering,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 17:13:50,KST-FS-01,Security,4634,lmorris,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 17:13:55,KST-DC-01,Security,4776,scanner_mfp,,,,,KST-MFP-02,,,,,,,,,,,,,,,,,,,,,MICROSOFT_AUTHENTICATION_PACKAGE_V1_0,0x0,The computer attempted to validate the credentials for an account.
+2027-04-06 17:14:48,KST-BKP-01,Security,4624,svc_backup,KESTREL,,5,-,-,Advapi,Negotiate,,,0xBAC70A0,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 17:15:18,KST-DC-01,Security,4769,cbrooks@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.30.73,,,,,,,0x0,,,,KST-SQL-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 17:15:56,KST-FS-01,Security,4624,dkim,KESTREL,,3,10.10.30.61,KST-ENG-WS-011,Kerberos,Kerberos,,,0xF3A4993,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 17:15:56,KST-FS-01,Security,5140,dkim,KESTREL,,,10.10.30.61,,,,,,,,,,\\*\Engineering,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 17:16:17,KST-FS-01,Security,4634,rdiaz,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 17:16:31,KST-DC-02,Security,4769,dkim@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.30.61,,,,,,,0x0,,,,KST-ERP-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 17:19:32,KST-FS-01,Security,4624,kmorgan,KESTREL,,3,10.10.50.14,KST-HR-WS-004,Kerberos,Kerberos,,,0xC38C53A,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 17:19:32,KST-FS-01,Security,5140,kmorgan,KESTREL,,,10.10.50.14,,,,,,,,,,\\*\HR,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 17:22:22,KST-FS-01,Security,4634,dlang,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 17:23:38,KST-DC-01,Security,4769,bnguyen@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.20.52,,,,,,,0x0,,,,KST-SQL-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 17:25:02,KST-DC-02,Security,4769,cbrooks@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.30.73,,,,,,,0x0,,,,KST-FS-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 17:25:12,KST-FS-01,Security,4634,bcole,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 17:25:15,KST-FS-01,Security,4624,kmorgan,KESTREL,,3,10.10.50.14,KST-HR-WS-004,Kerberos,Kerberos,,,0xB281AE1,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 17:25:15,KST-FS-01,Security,5140,kmorgan,KESTREL,,,10.10.50.14,,,,,,,,,,\\*\HR,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 17:25:56,KST-DC-01,Security,4769,jsmith@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.40.12,,,,,,,0x0,,,,KST-ERP-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 17:26:43,KST-FS-01,Security,4634,kmorgan,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 17:27:00,KST-DC-02,Security,4769,rdiaz@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.30.24,,,,,,,0x0,,,,KST-FS-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 17:27:13,KST-FS-01,Security,4624,kmorgan,KESTREL,,3,10.10.50.14,KST-HR-WS-004,Kerberos,Kerberos,,,0xBACE384,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 17:27:13,KST-FS-01,Security,5140,kmorgan,KESTREL,,,10.10.50.14,,,,,,,,,,\\*\HR,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 17:27:34,KST-DC-01,Security,4776,scanner_mfp,,,,,KST-MFP-02,,,,,,,,,,,,,,,,,,,,,MICROSOFT_AUTHENTICATION_PACKAGE_V1_0,0x0,The computer attempted to validate the credentials for an account.
+2027-04-06 17:27:40,KST-BKP-01,Security,4624,jsmith,KESTREL,,3,10.10.40.12,KST-IT-WS-002,Kerberos,Kerberos,,,0x9CEE0FE,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 17:27:41,KST-DC-01,Security,4768,cbrooks,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.30.73,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 17:28:11,KST-DC-01,Security,4769,dkim@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.30.61,,,,,,,0x0,,,,krbtgt,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 17:28:36,KST-DC-02,Security,4769,kpatel@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.20.71,,,,,,,0x0,,,,KST-SQL-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 17:28:37,KST-FS-01,Security,4634,rdiaz,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 17:28:38,KST-BKP-01,Security,4624,svc_backup,KESTREL,,5,-,-,Advapi,Negotiate,,,0xE402903,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 17:28:41,KST-FS-01,Security,4624,lmorris,KESTREL,,3,10.10.50.29,KST-HR-WS-009,Kerberos,Kerberos,,,0xF243B89,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 17:28:41,KST-FS-01,Security,5140,lmorris,KESTREL,,,10.10.50.29,,,,,,,,,,\\*\HR,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 17:28:51,KST-DC-02,Security,4769,hpark@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.40.33,,,,,,,0x0,,,,krbtgt,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 17:30:01,KST-BKP-01,Security,4624,svc_backup,KESTREL,,5,-,-,Advapi,Negotiate,,,0x2566E9C,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 17:30:34,KST-FS-01,Security,4634,kmorgan,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 17:30:36,KST-FS-01,Security,4634,afoster,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 17:31:13,KST-DC-01,Security,4769,rpatel@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.30.88,,,,,,,0x0,,,,KST-SQL-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 17:31:30,KST-FS-01,Security,4624,afoster,KESTREL,,3,10.10.50.41,KST-HR-WS-012,Kerberos,Kerberos,,,0x175DDFC,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 17:31:30,KST-FS-01,Security,5140,afoster,KESTREL,,,10.10.50.41,,,,,,,,,,\\*\HR,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 17:31:33,KST-FS-01,Security,4624,jsmith,KESTREL,,3,10.10.40.12,KST-IT-WS-002,Kerberos,Kerberos,,,0xF59939E,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 17:31:33,KST-FS-01,Security,5140,jsmith,KESTREL,,,10.10.40.12,,,,,,,,,,\\*\IT,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 17:31:36,KST-BKP-01,Security,4624,jsmith,KESTREL,,3,10.10.40.12,KST-IT-WS-002,Kerberos,Kerberos,,,0xBFC4534,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 17:32:12,KST-DC-02,Security,4768,lmorris,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.50.29,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 17:32:45,KST-DC-02,Security,4769,cbrooks@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.30.73,,,,,,,0x0,,,,KST-ERP-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 17:33:58,KST-DC-01,Security,4769,bcole@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.20.39,,,,,,,0x0,,,,KST-ERP-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 17:34:33,KST-FS-01,Security,4624,cbrooks,KESTREL,,3,10.10.30.73,KST-LT-0263,Kerberos,Kerberos,,,0xE3FE0B0,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 17:34:33,KST-FS-01,Security,5140,cbrooks,KESTREL,,,10.10.30.73,,,,,,,,,,\\*\Engineering,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 17:34:54,KST-FS-01,Security,4624,cbrooks,KESTREL,,3,10.10.30.73,KST-LT-0263,Kerberos,Kerberos,,,0xF1D167B,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 17:34:54,KST-FS-01,Security,5140,cbrooks,KESTREL,,,10.10.30.73,,,,,,,,,,\\*\Engineering,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 17:35:02,KST-FS-01,Security,4624,jsmith,KESTREL,,3,10.10.40.12,KST-IT-WS-002,Kerberos,Kerberos,,,0x97246DA,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 17:35:02,KST-FS-01,Security,5140,jsmith,KESTREL,,,10.10.40.12,,,,,,,,,,\\*\IT,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 17:35:23,KST-DC-01,Security,4768,kmorgan,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.50.14,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 17:35:46,KST-FS-01,Security,4634,bcole,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 17:35:59,KST-DC-01,Security,4769,bnguyen@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.20.52,,,,,,,0x0,,,,KST-FS-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 17:36:19,KST-FS-01,Security,4624,tgarcia,KESTREL,,3,10.10.20.88,KST-LT-0388,Kerberos,Kerberos,,,0x2F4E7E4,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 17:36:19,KST-FS-01,Security,5140,tgarcia,KESTREL,,,10.10.20.88,,,,,,,,,,\\*\Engineering,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 17:37:06,KST-DC-01,Security,4769,swu@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.50.77,,,,,,,0x0,,,,KST-ERP-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 17:37:51,KST-FS-01,Security,4624,bcole,KESTREL,,3,10.10.20.39,KST-FIN-WS-009,Kerberos,Kerberos,,,0x62CCDB2,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 17:37:51,KST-FS-01,Security,5140,bcole,KESTREL,,,10.10.20.39,,,,,,,,,,\\*\Finance,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 17:38:19,KST-BKP-01,Security,4624,jsmith,KESTREL,,3,10.10.40.12,KST-IT-WS-002,Kerberos,Kerberos,,,0x84FF7F1,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 17:38:28,KST-DC-01,Security,4768,kmorgan,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.50.14,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 17:38:51,KST-BKP-01,Security,4624,jsmith,KESTREL,,3,10.10.40.12,KST-IT-WS-002,Kerberos,Kerberos,,,0x3E5C284,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 17:39:53,KST-BKP-01,Security,4624,svc_backup,KESTREL,,5,-,-,Advapi,Negotiate,,,0x603EFD2,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 17:40:58,KST-BKP-01,Security,4624,jsmith,KESTREL,,3,10.10.40.12,KST-IT-WS-002,Kerberos,Kerberos,,,0x5BB52BA,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 17:40:58,KST-DC-01,Security,4769,mortiz@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.20.95,,,,,,,0x0,,,,KST-EXCH-HYB-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 17:41:10,KST-DC-02,Security,4768,ewalsh,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.30.66,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 17:41:23,KST-FS-01,Security,4624,bnguyen,KESTREL,,3,10.10.20.52,KST-FIN-WS-005,Kerberos,Kerberos,,,0x8068A6F,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 17:41:23,KST-FS-01,Security,5140,bnguyen,KESTREL,,,10.10.20.52,,,,,,,,,,\\*\Finance,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 17:41:24,KST-FS-01,Security,4634,ewalsh,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 17:41:53,KST-FS-01,Security,4624,swu,KESTREL,,3,10.10.50.77,KST-LT-0577,Kerberos,Kerberos,,,0x79A256D,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 17:41:53,KST-FS-01,Security,5140,swu,KESTREL,,,10.10.50.77,,,,,,,,,,\\*\Engineering,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 17:42:04,KST-FS-01,System,7036,,,,,,,,,,,,,,,,Windows Update,,,,,,,,,,,,,The service entered the stopped state.
+2027-04-06 17:42:06,KST-DC-02,Security,4768,hpark,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.40.33,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 17:42:31,KST-DC-01,Security,4769,bnguyen@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.20.52,,,,,,,0x0,,,,krbtgt,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 17:42:55,KST-FS-01,Security,4624,mortiz,KESTREL,,3,10.10.20.95,KST-FIN-WS-016,Kerberos,Kerberos,,,0xB0FBAA8,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 17:42:55,KST-FS-01,Security,5140,mortiz,KESTREL,,,10.10.20.95,,,,,,,,,,\\*\Finance,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 17:43:20,KST-DC-01,Security,4769,hpark@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.40.33,,,,,,,0x0,,,,KST-SQL-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 17:43:38,KST-FS-01,Security,4624,dkim,KESTREL,,3,10.10.30.61,KST-ENG-WS-011,Kerberos,Kerberos,,,0x1D50BF1,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 17:43:38,KST-FS-01,Security,5140,dkim,KESTREL,,,10.10.30.61,,,,,,,,,,\\*\Engineering,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 17:43:58,KST-DC-02,Security,4769,dlang@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.20.15,,,,,,,0x0,,,,KST-ERP-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 17:44:30,KST-DC-02,Security,4768,dkim,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.30.61,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 17:44:31,KST-FS-01,Security,4634,dkim,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 17:45:05,KST-FS-01,Security,4634,kmorgan,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 17:45:08,KST-FS-01,Security,4634,tgarcia,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 17:46:01,KST-FS-01,Security,4624,rdiaz,KESTREL,,3,10.10.30.24,KST-ENG-WS-014,Kerberos,Kerberos,,,0x1FE24D6,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 17:46:01,KST-FS-01,Security,5140,rdiaz,KESTREL,,,10.10.30.24,,,,,,,,,,\\*\Engineering,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 17:46:28,KST-DC-01,Security,4769,swu@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.50.77,,,,,,,0x0,,,,KST-SQL-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 17:47:48,KST-FS-01,Security,4624,lmorris,KESTREL,,3,10.10.50.29,KST-HR-WS-009,Kerberos,Kerberos,,,0x921E0BB,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 17:47:48,KST-FS-01,Security,5140,lmorris,KESTREL,,,10.10.50.29,,,,,,,,,,\\*\HR,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 17:47:57,KST-DC-01,Security,4769,bcole@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.20.39,,,,,,,0x0,,,,KST-ERP-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 17:48:10,KST-DC-01,Security,4769,rpatel@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.30.88,,,,,,,0x0,,,,KST-ERP-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 17:48:33,KST-DC-01,Security,4769,bcole@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.20.39,,,,,,,0x0,,,,KST-ERP-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 17:49:32,KST-DC-01,Security,4776,svc_erp,,,,,KST-ERP-01,,,,,,,,,,,,,,,,,,,,,MICROSOFT_AUTHENTICATION_PACKAGE_V1_0,0x0,The computer attempted to validate the credentials for an account.
+2027-04-06 17:49:48,KST-FS-01,Security,4634,kmorgan,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 17:50:12,KST-BKP-01,Security,4624,svc_backup,KESTREL,,5,-,-,Advapi,Negotiate,,,0xB97DD2D,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 17:51:33,KST-DC-01,Security,4768,swu,CORP.KESTRELMFG.EXAMPLE,,,::ffff:10.10.50.77,,,,,,,0x0,,,,,,,,,,,,,,,,,A Kerberos authentication ticket (TGT) was requested.
+2027-04-06 17:52:01,KST-FS-01,Security,4624,rpatel,KESTREL,,3,10.10.30.88,KST-LT-0118,Kerberos,Kerberos,,,0x4D6D87E,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 17:52:01,KST-FS-01,Security,5140,rpatel,KESTREL,,,10.10.30.88,,,,,,,,,,\\*\Engineering,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 17:52:38,KST-DC-02,Security,4769,cbrooks@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.30.73,,,,,,,0x0,,,,KST-ERP-01$,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 17:53:09,KST-BKP-01,Security,4624,svc_backup,KESTREL,,5,-,-,Advapi,Negotiate,,,0xF1D0278,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 17:55:16,KST-FS-01,System,7036,,,,,,,,,,,,,,,,Background Intelligent Transfer Service,,,,,,,,,,,,,The service entered the running state.
+2027-04-06 17:55:18,KST-FS-01,Security,4634,mortiz,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 17:55:26,KST-DC-02,Security,4769,swu@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.50.77,,,,,,,0x0,,,,krbtgt,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 17:55:35,KST-FS-01,Security,4624,jsmith,KESTREL,,3,10.10.40.12,KST-IT-WS-002,Kerberos,Kerberos,,,0x3B6FEA4,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 17:55:35,KST-FS-01,Security,5140,jsmith,KESTREL,,,10.10.40.12,,,,,,,,,,\\*\IT,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 17:55:47,KST-BKP-01,Security,4625,jsmith,KESTREL,,3,10.10.40.12,KST-IT-WS-002,,Kerberos,,,,0xC000006D,0xC000006A,Unknown user name or bad password.,,,,,,,,,,,,,,,An account failed to log on.
+2027-04-06 17:55:58,KST-FS-01,Security,4624,bnguyen,KESTREL,,3,10.10.20.52,KST-FIN-WS-005,Kerberos,Kerberos,,,0xAEDC821,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 17:55:58,KST-FS-01,Security,5140,bnguyen,KESTREL,,,10.10.20.52,,,,,,,,,,\\*\Finance,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 17:56:00,KST-FS-01,Security,4624,swu,KESTREL,,3,10.10.50.77,KST-LT-0577,Kerberos,Kerberos,,,0x2D9BB0E,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 17:56:00,KST-FS-01,Security,5140,swu,KESTREL,,,10.10.50.77,,,,,,,,,,\\*\Engineering,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 17:56:00,KST-FS-01,Security,4634,dlang,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 17:56:31,KST-FS-01,Security,4634,cbrooks,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 17:56:32,KST-FS-01,Security,4624,KST-BKP-01$,KESTREL,,3,10.20.6.10,KST-BKP-01,Kerberos,Kerberos,,,0x9F92B39,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 17:56:32,KST-FS-01,Security,5140,KST-BKP-01$,KESTREL,,,10.20.6.10,,,,,,,,,,\\*\IPC$,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 17:56:50,KST-FS-01,Security,4634,kpatel,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 17:57:00,KST-FS-01,Security,4634,jsmith,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 17:57:00,KST-DC-01,Security,4769,kpatel@CORP.KESTRELMFG.EXAMPLE,,,,::ffff:10.10.20.71,,,,,,,0x0,,,,krbtgt,,,,,,,,,,,,,A Kerberos service ticket was requested.
+2027-04-06 17:57:49,KST-FS-01,Security,4634,afoster,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 17:57:59,KST-FS-01,Security,4624,mortiz,KESTREL,,3,10.10.20.95,KST-FIN-WS-016,Kerberos,Kerberos,,,0xD43B1B7,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 17:57:59,KST-FS-01,Security,5140,mortiz,KESTREL,,,10.10.20.95,,,,,,,,,,\\*\Finance,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 17:59:23,KST-FS-01,Security,4634,bnguyen,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 17:59:28,KST-FS-01,Security,4634,lmorris,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 17:59:58,KST-FS-01,Security,4624,cbrooks,KESTREL,,3,10.10.30.73,KST-LT-0263,Kerberos,Kerberos,,,0xABCCBE1,,,,,,,,,,,,,,,,,,An account was successfully logged on.
+2027-04-06 17:59:58,KST-FS-01,Security,5140,cbrooks,KESTREL,,,10.10.30.73,,,,,,,,,,\\*\Engineering,,,,,,,,,,,,,,A network share object was accessed.
+2027-04-06 18:00:11,KST-FS-01,Security,4634,dkim,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 18:04:09,KST-FS-01,Security,4634,swu,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 18:04:32,KST-FS-01,Security,4634,cbrooks,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 18:05:54,KST-FS-01,Security,4634,rdiaz,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 18:07:56,KST-FS-01,Security,4634,cbrooks,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 18:08:26,KST-FS-01,Security,4634,mortiz,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 18:11:48,KST-FS-01,Security,4634,cbrooks,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 18:12:44,KST-FS-01,Security,4634,swu,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 18:14:44,KST-FS-01,Security,4634,jsmith,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 18:16:47,KST-FS-01,Security,4634,swu,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 18:19:55,KST-FS-01,Security,4634,tgarcia,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 18:22:01,KST-FS-01,Security,4634,bcole,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 18:23:01,KST-FS-01,Security,4634,bnguyen,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 18:29:53,KST-FS-01,Security,4634,dkim,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 18:31:03,KST-FS-01,Security,4634,rpatel,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 18:31:44,KST-FS-01,Security,4634,lmorris,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 18:33:12,KST-FS-01,Security,4634,cbrooks,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 18:34:49,KST-FS-01,Security,4634,rdiaz,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 18:37:05,KST-FS-01,Security,4634,mortiz,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.
+2027-04-06 18:51:49,KST-FS-01,Security,4634,jsmith,KESTREL,,3,,,,,,,,,,,,,,,,,,,,,,,,,An account was logged off.

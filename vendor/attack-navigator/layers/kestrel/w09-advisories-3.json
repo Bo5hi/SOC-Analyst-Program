@@ -1,0 +1,243 @@
+{
+ "name": "Kestrel hunt data",
+ "versions": {
+  "attack": "20",
+  "navigator": "5.3.2",
+  "layer": "4.5"
+ },
+ "domain": "enterprise-attack",
+ "description": "Advisory techniques Kestrel can hunt with data it already collects (March 2027). Scored = data exists. Comment only = visibility gap.",
+ "sorting": 0,
+ "layout": {
+  "layout": "side",
+  "aggregateFunction": "average",
+  "showID": false,
+  "showName": true,
+  "showAggregateScores": false,
+  "countUnscored": false,
+  "expandedSubtechniques": "annotated"
+ },
+ "hideDisabled": false,
+ "techniques": [
+  {
+   "techniqueID": "T1190",
+   "color": "",
+   "comment": "Gap: KST-VPN-01 system and exploit logs are not forwarded to Splunk, and Suricata has no signatures for this appliance",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false
+  },
+  {
+   "techniqueID": "T1133",
+   "color": "",
+   "comment": "KST-VPN-01 session log (index=vpn)",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1078.002",
+   "color": "",
+   "comment": "VPN log plus Windows Security 4624 on servers and workstations",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1021.001",
+   "color": "",
+   "comment": "4624 logon type 10 and EDR network events on port 3389",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1053.005",
+   "color": "",
+   "comment": "Scheduled task inventory, Task Scheduler 106, Security 4698, EDR persistence view",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1036.004",
+   "color": "",
+   "comment": "Task inventory compared with the gold image",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1003.001",
+   "color": "",
+   "comment": "Sysmon event 10 on servers and Engineering; EDR access events elsewhere",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1218.011",
+   "color": "",
+   "comment": "EDR and Sysmon process creation with command lines",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1071.001",
+   "color": "",
+   "comment": "Proxy summary (user agent, user, requests per day) and DNS",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1560.001",
+   "color": "",
+   "comment": "EDR new-executable events and command lines",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1567.002",
+   "color": "",
+   "comment": "Proxy bytes_out per host and destination",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1566.002",
+   "color": "",
+   "comment": "Email gateway logs and proxy",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1553.005",
+   "color": "",
+   "comment": "Gap: no telemetry records Mark-of-the-Web (Zone.Identifier) on files",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false
+  },
+  {
+   "techniqueID": "T1204.002",
+   "color": "",
+   "comment": "EDR process tree (explorer.exe launching the payload)",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1059.001",
+   "color": "",
+   "comment": "EDR command lines; PowerShell script block logging on servers",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1105",
+   "color": "",
+   "comment": "Proxy and EDR file events",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1021.002",
+   "color": "",
+   "comment": "Security 5140 and 7045, EDR network events on port 445",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1569.002",
+   "color": "",
+   "comment": "System 7045 service installs and EDR",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1490",
+   "color": "",
+   "comment": "EDR command lines (vssadmin, wmic shadowcopy)",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1486",
+   "color": "",
+   "comment": "EDR file events (mass rename and write)",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  }
+ ],
+ "gradient": {
+  "colors": [
+   "#ffffffff",
+   "#a5d6a7ff",
+   "#2e7d32ff"
+  ],
+  "minValue": 0,
+  "maxValue": 1
+ },
+ "legendItems": [
+  {
+   "label": "Kestrel has data to hunt this",
+   "color": "#2e7d32"
+  }
+ ],
+ "metadata": [],
+ "links": [],
+ "showTacticRowBackground": false,
+ "tacticRowBackground": "#dddddd",
+ "selectTechniquesAcrossTactics": true,
+ "selectSubtechniquesWithParent": false,
+ "selectVisibleTechniques": false
+}

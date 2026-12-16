@@ -1,0 +1,145 @@
+{
+ "name": "AA27-048A SLAG RIVER",
+ "versions": {
+  "attack": "20",
+  "navigator": "5.3.2",
+  "layer": "4.5"
+ },
+ "domain": "enterprise-attack",
+ "description": "Ransomware-as-a-service affiliates targeting manufacturing and logistics (fictional advisory, released 17 February 2027).",
+ "sorting": 0,
+ "layout": {
+  "layout": "side",
+  "aggregateFunction": "average",
+  "showID": false,
+  "showName": true,
+  "showAggregateScores": false,
+  "countUnscored": false,
+  "expandedSubtechniques": "annotated"
+ },
+ "hideDisabled": false,
+ "techniques": [
+  {
+   "techniqueID": "T1566.002",
+   "color": "",
+   "comment": "Remittance-themed email with a link to an .iso",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1553.005",
+   "color": "",
+   "comment": "Files inside the .iso lack MOTW",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1204.002",
+   "color": "",
+   "comment": "User opens the .lnk",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1059.001",
+   "color": "",
+   "comment": "Download cradle for the loader",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1105",
+   "color": "",
+   "comment": "Loader and tools downloaded from actor servers",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1021.002",
+   "color": "",
+   "comment": "PsExec copies itself over ADMIN$",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1569.002",
+   "color": "",
+   "comment": "PsExec runs commands as a service",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1567.002",
+   "color": "",
+   "comment": "rclone uploads before encryption",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1490",
+   "color": "",
+   "comment": "vssadmin deletes shadow copies",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1486",
+   "color": "",
+   "comment": "Encryptor run across servers",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  }
+ ],
+ "gradient": {
+  "colors": [
+   "#ffffffff",
+   "#ffab91ff",
+   "#d84315ff"
+  ],
+  "minValue": 0,
+  "maxValue": 1
+ },
+ "legendItems": [
+  {
+   "label": "Used by SLAG RIVER affiliates",
+   "color": "#d84315"
+  }
+ ],
+ "metadata": [],
+ "links": [],
+ "showTacticRowBackground": false,
+ "tacticRowBackground": "#dddddd",
+ "selectTechniquesAcrossTactics": true,
+ "selectSubtechniquesWithParent": false,
+ "selectVisibleTechniques": false
+}

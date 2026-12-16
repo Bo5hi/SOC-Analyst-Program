@@ -1,0 +1,609 @@
+host,task,command,run_as,author,registered
+KST-FIN-WS-001,\Microsoft\Windows\Defrag\ScheduledDefrag,%windir%\system32\defrag.exe -c -h -o -$,SYSTEM,Microsoft Corporation,2025-06-23T17:59:26
+KST-FIN-WS-001,\Microsoft\Windows\DiskCleanup\SilentCleanup,%windir%\system32\cleanmgr.exe /autoclean /d %systemdrive%,Users,Microsoft Corporation,2025-06-23T17:59:26
+KST-FIN-WS-001,\Microsoft\Windows\Time Synchronization\SynchronizeTime,%windir%\system32\sc.exe start w32time task_started,LOCAL SERVICE,Microsoft Corporation,2025-06-23T17:59:26
+KST-FIN-WS-001,\Microsoft\Windows\UpdateOrchestrator\Schedule Scan,%systemroot%\system32\usoclient.exe StartScan,SYSTEM,Microsoft Corporation,2025-06-23T17:59:26
+KST-FIN-WS-001,\Microsoft\Windows\WindowsUpdate\Scheduled Start,C:\Windows\system32\sc.exe start wuauserv,SYSTEM,Microsoft Corporation,2025-06-23T17:59:26
+KST-FIN-WS-001,\Kestrel\InventoryAgent,"""C:\Program Files\Kestrel\inv-agent.exe"" --report",SYSTEM,KESTREL\adm_jsmith,2025-06-23T17:59:26
+KST-FIN-WS-001,\Kestrel\MapDrives,powershell.exe -NoProfile -File \\corp.kestrelmfg.example\NETLOGON\map-drives.ps1,Users,KESTREL\adm_jsmith,2025-06-23T17:59:26
+KST-FIN-WS-001,\PDFSuite Update Task,"""C:\Program Files (x86)\PDFSuite\Update\updater.exe"" /silent",SYSTEM,PDFSuite Software Inc.,2025-06-23T17:59:26
+KST-FIN-WS-001,\BrowserUpdateTaskMachineCore,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /c",SYSTEM,BrowserCo LLC,2025-06-23T17:59:26
+KST-FIN-WS-002,\Microsoft\Windows\Defrag\ScheduledDefrag,%windir%\system32\defrag.exe -c -h -o -$,SYSTEM,Microsoft Corporation,2025-10-11T16:40:10
+KST-FIN-WS-002,\Microsoft\Windows\DiskCleanup\SilentCleanup,%windir%\system32\cleanmgr.exe /autoclean /d %systemdrive%,Users,Microsoft Corporation,2025-10-11T16:40:10
+KST-FIN-WS-002,\Microsoft\Windows\Time Synchronization\SynchronizeTime,%windir%\system32\sc.exe start w32time task_started,LOCAL SERVICE,Microsoft Corporation,2025-10-11T16:40:10
+KST-FIN-WS-002,\Microsoft\Windows\UpdateOrchestrator\Schedule Scan,%systemroot%\system32\usoclient.exe StartScan,SYSTEM,Microsoft Corporation,2025-10-11T16:40:10
+KST-FIN-WS-002,\Microsoft\Windows\WindowsUpdate\Scheduled Start,C:\Windows\system32\sc.exe start wuauserv,SYSTEM,Microsoft Corporation,2025-10-11T16:40:10
+KST-FIN-WS-002,\Kestrel\InventoryAgent,"""C:\Program Files\Kestrel\inv-agent.exe"" --report",SYSTEM,KESTREL\adm_jsmith,2025-10-11T16:40:10
+KST-FIN-WS-002,\Kestrel\MapDrives,powershell.exe -NoProfile -File \\corp.kestrelmfg.example\NETLOGON\map-drives.ps1,Users,KESTREL\adm_jsmith,2025-10-11T16:40:10
+KST-FIN-WS-002,\PDFSuite Update Task,"""C:\Program Files (x86)\PDFSuite\Update\updater.exe"" /silent",SYSTEM,PDFSuite Software Inc.,2025-10-11T16:40:10
+KST-FIN-WS-002,\BrowserUpdateTaskMachineCore,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /c",SYSTEM,BrowserCo LLC,2025-10-11T16:40:10
+KST-FIN-WS-002,\BrowserUpdateTaskMachineUA,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /ua /installsource scheduler",SYSTEM,BrowserCo LLC,2025-10-11T16:40:10
+KST-FIN-WS-003,\Microsoft\Windows\Defrag\ScheduledDefrag,%windir%\system32\defrag.exe -c -h -o -$,SYSTEM,Microsoft Corporation,2025-09-08T14:57:15
+KST-FIN-WS-003,\Microsoft\Windows\DiskCleanup\SilentCleanup,%windir%\system32\cleanmgr.exe /autoclean /d %systemdrive%,Users,Microsoft Corporation,2025-09-08T14:57:15
+KST-FIN-WS-003,\Microsoft\Windows\Time Synchronization\SynchronizeTime,%windir%\system32\sc.exe start w32time task_started,LOCAL SERVICE,Microsoft Corporation,2025-09-08T14:57:15
+KST-FIN-WS-003,\Microsoft\Windows\UpdateOrchestrator\Schedule Scan,%systemroot%\system32\usoclient.exe StartScan,SYSTEM,Microsoft Corporation,2025-09-08T14:57:15
+KST-FIN-WS-003,\Microsoft\Windows\WindowsUpdate\Scheduled Start,C:\Windows\system32\sc.exe start wuauserv,SYSTEM,Microsoft Corporation,2025-09-08T14:57:15
+KST-FIN-WS-003,\Kestrel\InventoryAgent,"""C:\Program Files\Kestrel\inv-agent.exe"" --report",SYSTEM,KESTREL\adm_jsmith,2025-09-08T14:57:15
+KST-FIN-WS-003,\Kestrel\MapDrives,powershell.exe -NoProfile -File \\corp.kestrelmfg.example\NETLOGON\map-drives.ps1,Users,KESTREL\adm_jsmith,2025-09-08T14:57:15
+KST-FIN-WS-003,\PDFSuite Update Task,"""C:\Program Files (x86)\PDFSuite\Update\updater.exe"" /silent",SYSTEM,PDFSuite Software Inc.,2025-09-08T14:57:15
+KST-FIN-WS-003,\BrowserUpdateTaskMachineCore,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /c",SYSTEM,BrowserCo LLC,2025-09-08T14:57:15
+KST-FIN-WS-004,\Microsoft\Windows\Defrag\ScheduledDefrag,%windir%\system32\defrag.exe -c -h -o -$,SYSTEM,Microsoft Corporation,2025-07-27T15:23:34
+KST-FIN-WS-004,\Microsoft\Windows\DiskCleanup\SilentCleanup,%windir%\system32\cleanmgr.exe /autoclean /d %systemdrive%,Users,Microsoft Corporation,2025-07-27T15:23:34
+KST-FIN-WS-004,\Microsoft\Windows\Time Synchronization\SynchronizeTime,%windir%\system32\sc.exe start w32time task_started,LOCAL SERVICE,Microsoft Corporation,2025-07-27T15:23:34
+KST-FIN-WS-004,\Microsoft\Windows\UpdateOrchestrator\Schedule Scan,%systemroot%\system32\usoclient.exe StartScan,SYSTEM,Microsoft Corporation,2025-07-27T15:23:34
+KST-FIN-WS-004,\Microsoft\Windows\WindowsUpdate\Scheduled Start,C:\Windows\system32\sc.exe start wuauserv,SYSTEM,Microsoft Corporation,2025-07-27T15:23:34
+KST-FIN-WS-004,\Kestrel\InventoryAgent,"""C:\Program Files\Kestrel\inv-agent.exe"" --report",SYSTEM,KESTREL\adm_jsmith,2025-07-27T15:23:34
+KST-FIN-WS-004,\Kestrel\MapDrives,powershell.exe -NoProfile -File \\corp.kestrelmfg.example\NETLOGON\map-drives.ps1,Users,KESTREL\adm_jsmith,2025-07-27T15:23:34
+KST-FIN-WS-004,\PDFSuite Update Task,"""C:\Program Files (x86)\PDFSuite\Update\updater.exe"" /silent",SYSTEM,PDFSuite Software Inc.,2025-07-27T15:23:34
+KST-FIN-WS-004,\BrowserUpdateTaskMachineCore,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /c",SYSTEM,BrowserCo LLC,2025-07-27T15:23:34
+KST-FIN-WS-005,\Microsoft\Windows\Defrag\ScheduledDefrag,%windir%\system32\defrag.exe -c -h -o -$,SYSTEM,Microsoft Corporation,2025-10-17T18:11:39
+KST-FIN-WS-005,\Microsoft\Windows\DiskCleanup\SilentCleanup,%windir%\system32\cleanmgr.exe /autoclean /d %systemdrive%,Users,Microsoft Corporation,2025-10-17T18:11:39
+KST-FIN-WS-005,\Microsoft\Windows\Time Synchronization\SynchronizeTime,%windir%\system32\sc.exe start w32time task_started,LOCAL SERVICE,Microsoft Corporation,2025-10-17T18:11:39
+KST-FIN-WS-005,\Microsoft\Windows\UpdateOrchestrator\Schedule Scan,%systemroot%\system32\usoclient.exe StartScan,SYSTEM,Microsoft Corporation,2025-10-17T18:11:39
+KST-FIN-WS-005,\Microsoft\Windows\WindowsUpdate\Scheduled Start,C:\Windows\system32\sc.exe start wuauserv,SYSTEM,Microsoft Corporation,2025-10-17T18:11:39
+KST-FIN-WS-005,\Kestrel\InventoryAgent,"""C:\Program Files\Kestrel\inv-agent.exe"" --report",SYSTEM,KESTREL\adm_jsmith,2025-10-17T18:11:39
+KST-FIN-WS-005,\Kestrel\MapDrives,powershell.exe -NoProfile -File \\corp.kestrelmfg.example\NETLOGON\map-drives.ps1,Users,KESTREL\adm_jsmith,2025-10-17T18:11:39
+KST-FIN-WS-005,\PDFSuite Update Task,"""C:\Program Files (x86)\PDFSuite\Update\updater.exe"" /silent",SYSTEM,PDFSuite Software Inc.,2025-10-17T18:11:39
+KST-FIN-WS-005,\BrowserUpdateTaskMachineCore,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /c",SYSTEM,BrowserCo LLC,2025-10-17T18:11:39
+KST-FIN-WS-006,\Microsoft\Windows\Defrag\ScheduledDefrag,%windir%\system32\defrag.exe -c -h -o -$,SYSTEM,Microsoft Corporation,2025-10-15T17:59:55
+KST-FIN-WS-006,\Microsoft\Windows\DiskCleanup\SilentCleanup,%windir%\system32\cleanmgr.exe /autoclean /d %systemdrive%,Users,Microsoft Corporation,2025-10-15T17:59:55
+KST-FIN-WS-006,\Microsoft\Windows\Time Synchronization\SynchronizeTime,%windir%\system32\sc.exe start w32time task_started,LOCAL SERVICE,Microsoft Corporation,2025-10-15T17:59:55
+KST-FIN-WS-006,\Microsoft\Windows\UpdateOrchestrator\Schedule Scan,%systemroot%\system32\usoclient.exe StartScan,SYSTEM,Microsoft Corporation,2025-10-15T17:59:55
+KST-FIN-WS-006,\Microsoft\Windows\WindowsUpdate\Scheduled Start,C:\Windows\system32\sc.exe start wuauserv,SYSTEM,Microsoft Corporation,2025-10-15T17:59:55
+KST-FIN-WS-006,\Kestrel\InventoryAgent,"""C:\Program Files\Kestrel\inv-agent.exe"" --report",SYSTEM,KESTREL\adm_jsmith,2025-10-15T17:59:55
+KST-FIN-WS-006,\Kestrel\MapDrives,powershell.exe -NoProfile -File \\corp.kestrelmfg.example\NETLOGON\map-drives.ps1,Users,KESTREL\adm_jsmith,2025-10-15T17:59:55
+KST-FIN-WS-006,\PDFSuite Update Task,"""C:\Program Files (x86)\PDFSuite\Update\updater.exe"" /silent",SYSTEM,PDFSuite Software Inc.,2025-10-15T17:59:55
+KST-FIN-WS-006,\BrowserUpdateTaskMachineCore,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /c",SYSTEM,BrowserCo LLC,2025-10-15T17:59:55
+KST-FIN-WS-006,\BrowserUpdateTaskMachineUA,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /ua /installsource scheduler",SYSTEM,BrowserCo LLC,2025-10-15T17:59:55
+KST-FIN-WS-007,\Microsoft\Windows\Defrag\ScheduledDefrag,%windir%\system32\defrag.exe -c -h -o -$,SYSTEM,Microsoft Corporation,2025-06-16T18:43:09
+KST-FIN-WS-007,\Microsoft\Windows\DiskCleanup\SilentCleanup,%windir%\system32\cleanmgr.exe /autoclean /d %systemdrive%,Users,Microsoft Corporation,2025-06-16T18:43:09
+KST-FIN-WS-007,\Microsoft\Windows\Time Synchronization\SynchronizeTime,%windir%\system32\sc.exe start w32time task_started,LOCAL SERVICE,Microsoft Corporation,2025-06-16T18:43:09
+KST-FIN-WS-007,\Microsoft\Windows\UpdateOrchestrator\Schedule Scan,%systemroot%\system32\usoclient.exe StartScan,SYSTEM,Microsoft Corporation,2025-06-16T18:43:09
+KST-FIN-WS-007,\Microsoft\Windows\WindowsUpdate\Scheduled Start,C:\Windows\system32\sc.exe start wuauserv,SYSTEM,Microsoft Corporation,2025-06-16T18:43:09
+KST-FIN-WS-007,\Kestrel\InventoryAgent,"""C:\Program Files\Kestrel\inv-agent.exe"" --report",SYSTEM,KESTREL\adm_jsmith,2025-06-16T18:43:09
+KST-FIN-WS-007,\Kestrel\MapDrives,powershell.exe -NoProfile -File \\corp.kestrelmfg.example\NETLOGON\map-drives.ps1,Users,KESTREL\adm_jsmith,2025-06-16T18:43:09
+KST-FIN-WS-007,\PDFSuite Update Task,"""C:\Program Files (x86)\PDFSuite\Update\updater.exe"" /silent",SYSTEM,PDFSuite Software Inc.,2025-06-16T18:43:09
+KST-FIN-WS-007,\BrowserUpdateTaskMachineCore,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /c",SYSTEM,BrowserCo LLC,2025-06-16T18:43:09
+KST-FIN-WS-008,\Microsoft\Windows\Defrag\ScheduledDefrag,%windir%\system32\defrag.exe -c -h -o -$,SYSTEM,Microsoft Corporation,2025-08-11T20:09:34
+KST-FIN-WS-008,\Microsoft\Windows\DiskCleanup\SilentCleanup,%windir%\system32\cleanmgr.exe /autoclean /d %systemdrive%,Users,Microsoft Corporation,2025-08-11T20:09:34
+KST-FIN-WS-008,\Microsoft\Windows\Time Synchronization\SynchronizeTime,%windir%\system32\sc.exe start w32time task_started,LOCAL SERVICE,Microsoft Corporation,2025-08-11T20:09:34
+KST-FIN-WS-008,\Microsoft\Windows\UpdateOrchestrator\Schedule Scan,%systemroot%\system32\usoclient.exe StartScan,SYSTEM,Microsoft Corporation,2025-08-11T20:09:34
+KST-FIN-WS-008,\Microsoft\Windows\WindowsUpdate\Scheduled Start,C:\Windows\system32\sc.exe start wuauserv,SYSTEM,Microsoft Corporation,2025-08-11T20:09:34
+KST-FIN-WS-008,\Kestrel\InventoryAgent,"""C:\Program Files\Kestrel\inv-agent.exe"" --report",SYSTEM,KESTREL\adm_jsmith,2025-08-11T20:09:34
+KST-FIN-WS-008,\Kestrel\MapDrives,powershell.exe -NoProfile -File \\corp.kestrelmfg.example\NETLOGON\map-drives.ps1,Users,KESTREL\adm_jsmith,2025-08-11T20:09:34
+KST-FIN-WS-008,\PDFSuite Update Task,"""C:\Program Files (x86)\PDFSuite\Update\updater.exe"" /silent",SYSTEM,PDFSuite Software Inc.,2025-08-11T20:09:34
+KST-FIN-WS-008,\BrowserUpdateTaskMachineCore,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /c",SYSTEM,BrowserCo LLC,2025-08-11T20:09:34
+KST-FIN-WS-008,\BrowserUpdateTaskMachineUA,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /ua /installsource scheduler",SYSTEM,BrowserCo LLC,2025-08-11T20:09:34
+KST-FIN-WS-009,\Microsoft\Windows\Defrag\ScheduledDefrag,%windir%\system32\defrag.exe -c -h -o -$,SYSTEM,Microsoft Corporation,2025-11-23T14:03:19
+KST-FIN-WS-009,\Microsoft\Windows\DiskCleanup\SilentCleanup,%windir%\system32\cleanmgr.exe /autoclean /d %systemdrive%,Users,Microsoft Corporation,2025-11-23T14:03:19
+KST-FIN-WS-009,\Microsoft\Windows\Time Synchronization\SynchronizeTime,%windir%\system32\sc.exe start w32time task_started,LOCAL SERVICE,Microsoft Corporation,2025-11-23T14:03:19
+KST-FIN-WS-009,\Microsoft\Windows\UpdateOrchestrator\Schedule Scan,%systemroot%\system32\usoclient.exe StartScan,SYSTEM,Microsoft Corporation,2025-11-23T14:03:19
+KST-FIN-WS-009,\Microsoft\Windows\WindowsUpdate\Scheduled Start,C:\Windows\system32\sc.exe start wuauserv,SYSTEM,Microsoft Corporation,2025-11-23T14:03:19
+KST-FIN-WS-009,\Kestrel\InventoryAgent,"""C:\Program Files\Kestrel\inv-agent.exe"" --report",SYSTEM,KESTREL\adm_jsmith,2025-11-23T14:03:19
+KST-FIN-WS-009,\Kestrel\MapDrives,powershell.exe -NoProfile -File \\corp.kestrelmfg.example\NETLOGON\map-drives.ps1,Users,KESTREL\adm_jsmith,2025-11-23T14:03:19
+KST-FIN-WS-009,\PDFSuite Update Task,"""C:\Program Files (x86)\PDFSuite\Update\updater.exe"" /silent",SYSTEM,PDFSuite Software Inc.,2025-11-23T14:03:19
+KST-FIN-WS-009,\BrowserUpdateTaskMachineCore,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /c",SYSTEM,BrowserCo LLC,2025-11-23T14:03:19
+KST-FIN-WS-009,\BrowserUpdateTaskMachineUA,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /ua /installsource scheduler",SYSTEM,BrowserCo LLC,2025-11-23T14:03:19
+KST-FIN-WS-010,\Microsoft\Windows\Defrag\ScheduledDefrag,%windir%\system32\defrag.exe -c -h -o -$,SYSTEM,Microsoft Corporation,2025-06-10T14:50:40
+KST-FIN-WS-010,\Microsoft\Windows\DiskCleanup\SilentCleanup,%windir%\system32\cleanmgr.exe /autoclean /d %systemdrive%,Users,Microsoft Corporation,2025-06-10T14:50:40
+KST-FIN-WS-010,\Microsoft\Windows\Time Synchronization\SynchronizeTime,%windir%\system32\sc.exe start w32time task_started,LOCAL SERVICE,Microsoft Corporation,2025-06-10T14:50:40
+KST-FIN-WS-010,\Microsoft\Windows\UpdateOrchestrator\Schedule Scan,%systemroot%\system32\usoclient.exe StartScan,SYSTEM,Microsoft Corporation,2025-06-10T14:50:40
+KST-FIN-WS-010,\Microsoft\Windows\WindowsUpdate\Scheduled Start,C:\Windows\system32\sc.exe start wuauserv,SYSTEM,Microsoft Corporation,2025-06-10T14:50:40
+KST-FIN-WS-010,\Kestrel\InventoryAgent,"""C:\Program Files\Kestrel\inv-agent.exe"" --report",SYSTEM,KESTREL\adm_jsmith,2025-06-10T14:50:40
+KST-FIN-WS-010,\Kestrel\MapDrives,powershell.exe -NoProfile -File \\corp.kestrelmfg.example\NETLOGON\map-drives.ps1,Users,KESTREL\adm_jsmith,2025-06-10T14:50:40
+KST-FIN-WS-010,\PDFSuite Update Task,"""C:\Program Files (x86)\PDFSuite\Update\updater.exe"" /silent",SYSTEM,PDFSuite Software Inc.,2025-06-10T14:50:40
+KST-FIN-WS-010,\BrowserUpdateTaskMachineCore,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /c",SYSTEM,BrowserCo LLC,2025-06-10T14:50:40
+KST-FIN-WS-010,\BrowserUpdateTaskMachineUA,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /ua /installsource scheduler",SYSTEM,BrowserCo LLC,2025-06-10T14:50:40
+KST-FIN-WS-011,\Microsoft\Windows\Defrag\ScheduledDefrag,%windir%\system32\defrag.exe -c -h -o -$,SYSTEM,Microsoft Corporation,2025-11-02T14:25:46
+KST-FIN-WS-011,\Microsoft\Windows\DiskCleanup\SilentCleanup,%windir%\system32\cleanmgr.exe /autoclean /d %systemdrive%,Users,Microsoft Corporation,2025-11-02T14:25:46
+KST-FIN-WS-011,\Microsoft\Windows\Time Synchronization\SynchronizeTime,%windir%\system32\sc.exe start w32time task_started,LOCAL SERVICE,Microsoft Corporation,2025-11-02T14:25:46
+KST-FIN-WS-011,\Microsoft\Windows\UpdateOrchestrator\Schedule Scan,%systemroot%\system32\usoclient.exe StartScan,SYSTEM,Microsoft Corporation,2025-11-02T14:25:46
+KST-FIN-WS-011,\Microsoft\Windows\WindowsUpdate\Scheduled Start,C:\Windows\system32\sc.exe start wuauserv,SYSTEM,Microsoft Corporation,2025-11-02T14:25:46
+KST-FIN-WS-011,\Kestrel\InventoryAgent,"""C:\Program Files\Kestrel\inv-agent.exe"" --report",SYSTEM,KESTREL\adm_jsmith,2025-11-02T14:25:46
+KST-FIN-WS-011,\Kestrel\MapDrives,powershell.exe -NoProfile -File \\corp.kestrelmfg.example\NETLOGON\map-drives.ps1,Users,KESTREL\adm_jsmith,2025-11-02T14:25:46
+KST-FIN-WS-011,\PDFSuite Update Task,"""C:\Program Files (x86)\PDFSuite\Update\updater.exe"" /silent",SYSTEM,PDFSuite Software Inc.,2025-11-02T14:25:46
+KST-FIN-WS-011,\BrowserUpdateTaskMachineCore,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /c",SYSTEM,BrowserCo LLC,2025-11-02T14:25:46
+KST-FIN-WS-012,\Microsoft\Windows\Defrag\ScheduledDefrag,%windir%\system32\defrag.exe -c -h -o -$,SYSTEM,Microsoft Corporation,2025-11-17T16:16:51
+KST-FIN-WS-012,\Microsoft\Windows\DiskCleanup\SilentCleanup,%windir%\system32\cleanmgr.exe /autoclean /d %systemdrive%,Users,Microsoft Corporation,2025-11-17T16:16:51
+KST-FIN-WS-012,\Microsoft\Windows\Time Synchronization\SynchronizeTime,%windir%\system32\sc.exe start w32time task_started,LOCAL SERVICE,Microsoft Corporation,2025-11-17T16:16:51
+KST-FIN-WS-012,\Microsoft\Windows\UpdateOrchestrator\Schedule Scan,%systemroot%\system32\usoclient.exe StartScan,SYSTEM,Microsoft Corporation,2025-11-17T16:16:51
+KST-FIN-WS-012,\Microsoft\Windows\WindowsUpdate\Scheduled Start,C:\Windows\system32\sc.exe start wuauserv,SYSTEM,Microsoft Corporation,2025-11-17T16:16:51
+KST-FIN-WS-012,\Kestrel\InventoryAgent,"""C:\Program Files\Kestrel\inv-agent.exe"" --report",SYSTEM,KESTREL\adm_jsmith,2025-11-17T16:16:51
+KST-FIN-WS-012,\Kestrel\MapDrives,powershell.exe -NoProfile -File \\corp.kestrelmfg.example\NETLOGON\map-drives.ps1,Users,KESTREL\adm_jsmith,2025-11-17T16:16:51
+KST-FIN-WS-012,\PDFSuite Update Task,"""C:\Program Files (x86)\PDFSuite\Update\updater.exe"" /silent",SYSTEM,PDFSuite Software Inc.,2025-11-17T16:16:51
+KST-FIN-WS-012,\BrowserUpdateTaskMachineCore,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /c",SYSTEM,BrowserCo LLC,2025-11-17T16:16:51
+KST-FIN-WS-012,\BrowserUpdateTaskMachineUA,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /ua /installsource scheduler",SYSTEM,BrowserCo LLC,2025-11-17T16:16:51
+KST-FIN-WS-013,\Microsoft\Windows\Defrag\ScheduledDefrag,%windir%\system32\defrag.exe -c -h -o -$,SYSTEM,Microsoft Corporation,2025-10-01T21:49:29
+KST-FIN-WS-013,\Microsoft\Windows\DiskCleanup\SilentCleanup,%windir%\system32\cleanmgr.exe /autoclean /d %systemdrive%,Users,Microsoft Corporation,2025-10-01T21:49:29
+KST-FIN-WS-013,\Microsoft\Windows\Time Synchronization\SynchronizeTime,%windir%\system32\sc.exe start w32time task_started,LOCAL SERVICE,Microsoft Corporation,2025-10-01T21:49:29
+KST-FIN-WS-013,\Microsoft\Windows\UpdateOrchestrator\Schedule Scan,%systemroot%\system32\usoclient.exe StartScan,SYSTEM,Microsoft Corporation,2025-10-01T21:49:29
+KST-FIN-WS-013,\Microsoft\Windows\WindowsUpdate\Scheduled Start,C:\Windows\system32\sc.exe start wuauserv,SYSTEM,Microsoft Corporation,2025-10-01T21:49:29
+KST-FIN-WS-013,\Kestrel\InventoryAgent,"""C:\Program Files\Kestrel\inv-agent.exe"" --report",SYSTEM,KESTREL\adm_jsmith,2025-10-01T21:49:29
+KST-FIN-WS-013,\Kestrel\MapDrives,powershell.exe -NoProfile -File \\corp.kestrelmfg.example\NETLOGON\map-drives.ps1,Users,KESTREL\adm_jsmith,2025-10-01T21:49:29
+KST-FIN-WS-013,\PDFSuite Update Task,"""C:\Program Files (x86)\PDFSuite\Update\updater.exe"" /silent",SYSTEM,PDFSuite Software Inc.,2025-10-01T21:49:29
+KST-FIN-WS-013,\BrowserUpdateTaskMachineCore,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /c",SYSTEM,BrowserCo LLC,2025-10-01T21:49:29
+KST-FIN-WS-013,\BrowserUpdateTaskMachineUA,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /ua /installsource scheduler",SYSTEM,BrowserCo LLC,2025-10-01T21:49:29
+KST-FIN-WS-014,\Microsoft\Windows\Defrag\ScheduledDefrag,%windir%\system32\defrag.exe -c -h -o -$,SYSTEM,Microsoft Corporation,2025-12-27T21:02:24
+KST-FIN-WS-014,\Microsoft\Windows\DiskCleanup\SilentCleanup,%windir%\system32\cleanmgr.exe /autoclean /d %systemdrive%,Users,Microsoft Corporation,2025-12-27T21:02:24
+KST-FIN-WS-014,\Microsoft\Windows\Time Synchronization\SynchronizeTime,%windir%\system32\sc.exe start w32time task_started,LOCAL SERVICE,Microsoft Corporation,2025-12-27T21:02:24
+KST-FIN-WS-014,\Microsoft\Windows\UpdateOrchestrator\Schedule Scan,%systemroot%\system32\usoclient.exe StartScan,SYSTEM,Microsoft Corporation,2025-12-27T21:02:24
+KST-FIN-WS-014,\Microsoft\Windows\WindowsUpdate\Scheduled Start,C:\Windows\system32\sc.exe start wuauserv,SYSTEM,Microsoft Corporation,2025-12-27T21:02:24
+KST-FIN-WS-014,\Kestrel\InventoryAgent,"""C:\Program Files\Kestrel\inv-agent.exe"" --report",SYSTEM,KESTREL\adm_jsmith,2025-12-27T21:02:24
+KST-FIN-WS-014,\Kestrel\MapDrives,powershell.exe -NoProfile -File \\corp.kestrelmfg.example\NETLOGON\map-drives.ps1,Users,KESTREL\adm_jsmith,2025-12-27T21:02:24
+KST-FIN-WS-014,\PDFSuite Update Task,"""C:\Program Files (x86)\PDFSuite\Update\updater.exe"" /silent",SYSTEM,PDFSuite Software Inc.,2025-12-27T21:02:24
+KST-FIN-WS-014,\BrowserUpdateTaskMachineCore,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /c",SYSTEM,BrowserCo LLC,2025-12-27T21:02:24
+KST-FIN-WS-014,\BrowserUpdateTaskMachineUA,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /ua /installsource scheduler",SYSTEM,BrowserCo LLC,2025-12-27T21:02:24
+KST-FIN-WS-015,\Microsoft\Windows\Defrag\ScheduledDefrag,%windir%\system32\defrag.exe -c -h -o -$,SYSTEM,Microsoft Corporation,2025-11-10T17:21:44
+KST-FIN-WS-015,\Microsoft\Windows\DiskCleanup\SilentCleanup,%windir%\system32\cleanmgr.exe /autoclean /d %systemdrive%,Users,Microsoft Corporation,2025-11-10T17:21:44
+KST-FIN-WS-015,\Microsoft\Windows\Time Synchronization\SynchronizeTime,%windir%\system32\sc.exe start w32time task_started,LOCAL SERVICE,Microsoft Corporation,2025-11-10T17:21:44
+KST-FIN-WS-015,\Microsoft\Windows\UpdateOrchestrator\Schedule Scan,%systemroot%\system32\usoclient.exe StartScan,SYSTEM,Microsoft Corporation,2025-11-10T17:21:44
+KST-FIN-WS-015,\Microsoft\Windows\WindowsUpdate\Scheduled Start,C:\Windows\system32\sc.exe start wuauserv,SYSTEM,Microsoft Corporation,2025-11-10T17:21:44
+KST-FIN-WS-015,\Kestrel\InventoryAgent,"""C:\Program Files\Kestrel\inv-agent.exe"" --report",SYSTEM,KESTREL\adm_jsmith,2025-11-10T17:21:44
+KST-FIN-WS-015,\Kestrel\MapDrives,powershell.exe -NoProfile -File \\corp.kestrelmfg.example\NETLOGON\map-drives.ps1,Users,KESTREL\adm_jsmith,2025-11-10T17:21:44
+KST-FIN-WS-015,\PDFSuite Update Task,"""C:\Program Files (x86)\PDFSuite\Update\updater.exe"" /silent",SYSTEM,PDFSuite Software Inc.,2025-11-10T17:21:44
+KST-FIN-WS-015,\BrowserUpdateTaskMachineCore,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /c",SYSTEM,BrowserCo LLC,2025-11-10T17:21:44
+KST-FIN-WS-016,\Microsoft\Windows\Defrag\ScheduledDefrag,%windir%\system32\defrag.exe -c -h -o -$,SYSTEM,Microsoft Corporation,2025-08-24T18:22:40
+KST-FIN-WS-016,\Microsoft\Windows\DiskCleanup\SilentCleanup,%windir%\system32\cleanmgr.exe /autoclean /d %systemdrive%,Users,Microsoft Corporation,2025-08-24T18:22:40
+KST-FIN-WS-016,\Microsoft\Windows\Time Synchronization\SynchronizeTime,%windir%\system32\sc.exe start w32time task_started,LOCAL SERVICE,Microsoft Corporation,2025-08-24T18:22:40
+KST-FIN-WS-016,\Microsoft\Windows\UpdateOrchestrator\Schedule Scan,%systemroot%\system32\usoclient.exe StartScan,SYSTEM,Microsoft Corporation,2025-08-24T18:22:40
+KST-FIN-WS-016,\Microsoft\Windows\WindowsUpdate\Scheduled Start,C:\Windows\system32\sc.exe start wuauserv,SYSTEM,Microsoft Corporation,2025-08-24T18:22:40
+KST-FIN-WS-016,\Kestrel\InventoryAgent,"""C:\Program Files\Kestrel\inv-agent.exe"" --report",SYSTEM,KESTREL\adm_jsmith,2025-08-24T18:22:40
+KST-FIN-WS-016,\Kestrel\MapDrives,powershell.exe -NoProfile -File \\corp.kestrelmfg.example\NETLOGON\map-drives.ps1,Users,KESTREL\adm_jsmith,2025-08-24T18:22:40
+KST-FIN-WS-016,\PDFSuite Update Task,"""C:\Program Files (x86)\PDFSuite\Update\updater.exe"" /silent",SYSTEM,PDFSuite Software Inc.,2025-08-24T18:22:40
+KST-FIN-WS-016,\BrowserUpdateTaskMachineCore,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /c",SYSTEM,BrowserCo LLC,2025-08-24T18:22:40
+KST-IT-WS-001,\Microsoft\Windows\Defrag\ScheduledDefrag,%windir%\system32\defrag.exe -c -h -o -$,SYSTEM,Microsoft Corporation,2025-11-17T15:15:48
+KST-IT-WS-001,\Microsoft\Windows\DiskCleanup\SilentCleanup,%windir%\system32\cleanmgr.exe /autoclean /d %systemdrive%,Users,Microsoft Corporation,2025-11-17T15:15:48
+KST-IT-WS-001,\Microsoft\Windows\Time Synchronization\SynchronizeTime,%windir%\system32\sc.exe start w32time task_started,LOCAL SERVICE,Microsoft Corporation,2025-11-17T15:15:48
+KST-IT-WS-001,\Microsoft\Windows\UpdateOrchestrator\Schedule Scan,%systemroot%\system32\usoclient.exe StartScan,SYSTEM,Microsoft Corporation,2025-11-17T15:15:48
+KST-IT-WS-001,\Microsoft\Windows\WindowsUpdate\Scheduled Start,C:\Windows\system32\sc.exe start wuauserv,SYSTEM,Microsoft Corporation,2025-11-17T15:15:48
+KST-IT-WS-001,\Kestrel\InventoryAgent,"""C:\Program Files\Kestrel\inv-agent.exe"" --report",SYSTEM,KESTREL\adm_jsmith,2025-11-17T15:15:48
+KST-IT-WS-001,\Kestrel\MapDrives,powershell.exe -NoProfile -File \\corp.kestrelmfg.example\NETLOGON\map-drives.ps1,Users,KESTREL\adm_jsmith,2025-11-17T15:15:48
+KST-IT-WS-001,\PDFSuite Update Task,"""C:\Program Files (x86)\PDFSuite\Update\updater.exe"" /silent",SYSTEM,PDFSuite Software Inc.,2025-11-17T15:15:48
+KST-IT-WS-001,\BrowserUpdateTaskMachineCore,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /c",SYSTEM,BrowserCo LLC,2025-11-17T15:15:48
+KST-IT-WS-001,\BrowserUpdateTaskMachineUA,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /ua /installsource scheduler",SYSTEM,BrowserCo LLC,2025-11-17T15:15:48
+KST-IT-WS-002,\Microsoft\Windows\Defrag\ScheduledDefrag,%windir%\system32\defrag.exe -c -h -o -$,SYSTEM,Microsoft Corporation,2025-06-11T20:42:21
+KST-IT-WS-002,\Microsoft\Windows\DiskCleanup\SilentCleanup,%windir%\system32\cleanmgr.exe /autoclean /d %systemdrive%,Users,Microsoft Corporation,2025-06-11T20:42:21
+KST-IT-WS-002,\Microsoft\Windows\Time Synchronization\SynchronizeTime,%windir%\system32\sc.exe start w32time task_started,LOCAL SERVICE,Microsoft Corporation,2025-06-11T20:42:21
+KST-IT-WS-002,\Microsoft\Windows\UpdateOrchestrator\Schedule Scan,%systemroot%\system32\usoclient.exe StartScan,SYSTEM,Microsoft Corporation,2025-06-11T20:42:21
+KST-IT-WS-002,\Microsoft\Windows\WindowsUpdate\Scheduled Start,C:\Windows\system32\sc.exe start wuauserv,SYSTEM,Microsoft Corporation,2025-06-11T20:42:21
+KST-IT-WS-002,\Kestrel\InventoryAgent,"""C:\Program Files\Kestrel\inv-agent.exe"" --report",SYSTEM,KESTREL\adm_jsmith,2025-06-11T20:42:21
+KST-IT-WS-002,\Kestrel\MapDrives,powershell.exe -NoProfile -File \\corp.kestrelmfg.example\NETLOGON\map-drives.ps1,Users,KESTREL\adm_jsmith,2025-06-11T20:42:21
+KST-IT-WS-002,\PDFSuite Update Task,"""C:\Program Files (x86)\PDFSuite\Update\updater.exe"" /silent",SYSTEM,PDFSuite Software Inc.,2025-06-11T20:42:21
+KST-IT-WS-002,\BrowserUpdateTaskMachineCore,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /c",SYSTEM,BrowserCo LLC,2025-06-11T20:42:21
+KST-IT-WS-002,\BrowserUpdateTaskMachineUA,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /ua /installsource scheduler",SYSTEM,BrowserCo LLC,2025-06-11T20:42:21
+KST-IT-WS-003,\Microsoft\Windows\Defrag\ScheduledDefrag,%windir%\system32\defrag.exe -c -h -o -$,SYSTEM,Microsoft Corporation,2025-10-04T16:54:06
+KST-IT-WS-003,\Microsoft\Windows\DiskCleanup\SilentCleanup,%windir%\system32\cleanmgr.exe /autoclean /d %systemdrive%,Users,Microsoft Corporation,2025-10-04T16:54:06
+KST-IT-WS-003,\Microsoft\Windows\Time Synchronization\SynchronizeTime,%windir%\system32\sc.exe start w32time task_started,LOCAL SERVICE,Microsoft Corporation,2025-10-04T16:54:06
+KST-IT-WS-003,\Microsoft\Windows\UpdateOrchestrator\Schedule Scan,%systemroot%\system32\usoclient.exe StartScan,SYSTEM,Microsoft Corporation,2025-10-04T16:54:06
+KST-IT-WS-003,\Microsoft\Windows\WindowsUpdate\Scheduled Start,C:\Windows\system32\sc.exe start wuauserv,SYSTEM,Microsoft Corporation,2025-10-04T16:54:06
+KST-IT-WS-003,\Kestrel\InventoryAgent,"""C:\Program Files\Kestrel\inv-agent.exe"" --report",SYSTEM,KESTREL\adm_jsmith,2025-10-04T16:54:06
+KST-IT-WS-003,\Kestrel\MapDrives,powershell.exe -NoProfile -File \\corp.kestrelmfg.example\NETLOGON\map-drives.ps1,Users,KESTREL\adm_jsmith,2025-10-04T16:54:06
+KST-IT-WS-003,\PDFSuite Update Task,"""C:\Program Files (x86)\PDFSuite\Update\updater.exe"" /silent",SYSTEM,PDFSuite Software Inc.,2025-10-04T16:54:06
+KST-IT-WS-003,\BrowserUpdateTaskMachineCore,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /c",SYSTEM,BrowserCo LLC,2025-10-04T16:54:06
+KST-IT-WS-003,\BrowserUpdateTaskMachineUA,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /ua /installsource scheduler",SYSTEM,BrowserCo LLC,2025-10-04T16:54:06
+KST-IT-WS-004,\Microsoft\Windows\Defrag\ScheduledDefrag,%windir%\system32\defrag.exe -c -h -o -$,SYSTEM,Microsoft Corporation,2025-07-08T14:39:54
+KST-IT-WS-004,\Microsoft\Windows\DiskCleanup\SilentCleanup,%windir%\system32\cleanmgr.exe /autoclean /d %systemdrive%,Users,Microsoft Corporation,2025-07-08T14:39:54
+KST-IT-WS-004,\Microsoft\Windows\Time Synchronization\SynchronizeTime,%windir%\system32\sc.exe start w32time task_started,LOCAL SERVICE,Microsoft Corporation,2025-07-08T14:39:54
+KST-IT-WS-004,\Microsoft\Windows\UpdateOrchestrator\Schedule Scan,%systemroot%\system32\usoclient.exe StartScan,SYSTEM,Microsoft Corporation,2025-07-08T14:39:54
+KST-IT-WS-004,\Microsoft\Windows\WindowsUpdate\Scheduled Start,C:\Windows\system32\sc.exe start wuauserv,SYSTEM,Microsoft Corporation,2025-07-08T14:39:54
+KST-IT-WS-004,\Kestrel\InventoryAgent,"""C:\Program Files\Kestrel\inv-agent.exe"" --report",SYSTEM,KESTREL\adm_jsmith,2025-07-08T14:39:54
+KST-IT-WS-004,\Kestrel\MapDrives,powershell.exe -NoProfile -File \\corp.kestrelmfg.example\NETLOGON\map-drives.ps1,Users,KESTREL\adm_jsmith,2025-07-08T14:39:54
+KST-IT-WS-004,\PDFSuite Update Task,"""C:\Program Files (x86)\PDFSuite\Update\updater.exe"" /silent",SYSTEM,PDFSuite Software Inc.,2025-07-08T14:39:54
+KST-IT-WS-004,\BrowserUpdateTaskMachineCore,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /c",SYSTEM,BrowserCo LLC,2025-07-08T14:39:54
+KST-IT-WS-004,\BrowserUpdateTaskMachineUA,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /ua /installsource scheduler",SYSTEM,BrowserCo LLC,2025-07-08T14:39:54
+KST-IT-WS-005,\Microsoft\Windows\Defrag\ScheduledDefrag,%windir%\system32\defrag.exe -c -h -o -$,SYSTEM,Microsoft Corporation,2025-12-05T16:45:09
+KST-IT-WS-005,\Microsoft\Windows\DiskCleanup\SilentCleanup,%windir%\system32\cleanmgr.exe /autoclean /d %systemdrive%,Users,Microsoft Corporation,2025-12-05T16:45:09
+KST-IT-WS-005,\Microsoft\Windows\Time Synchronization\SynchronizeTime,%windir%\system32\sc.exe start w32time task_started,LOCAL SERVICE,Microsoft Corporation,2025-12-05T16:45:09
+KST-IT-WS-005,\Microsoft\Windows\UpdateOrchestrator\Schedule Scan,%systemroot%\system32\usoclient.exe StartScan,SYSTEM,Microsoft Corporation,2025-12-05T16:45:09
+KST-IT-WS-005,\Microsoft\Windows\WindowsUpdate\Scheduled Start,C:\Windows\system32\sc.exe start wuauserv,SYSTEM,Microsoft Corporation,2025-12-05T16:45:09
+KST-IT-WS-005,\Kestrel\InventoryAgent,"""C:\Program Files\Kestrel\inv-agent.exe"" --report",SYSTEM,KESTREL\adm_jsmith,2025-12-05T16:45:09
+KST-IT-WS-005,\Kestrel\MapDrives,powershell.exe -NoProfile -File \\corp.kestrelmfg.example\NETLOGON\map-drives.ps1,Users,KESTREL\adm_jsmith,2025-12-05T16:45:09
+KST-IT-WS-005,\PDFSuite Update Task,"""C:\Program Files (x86)\PDFSuite\Update\updater.exe"" /silent",SYSTEM,PDFSuite Software Inc.,2025-12-05T16:45:09
+KST-IT-WS-005,\BrowserUpdateTaskMachineCore,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /c",SYSTEM,BrowserCo LLC,2025-12-05T16:45:09
+KST-IT-WS-006,\Microsoft\Windows\Defrag\ScheduledDefrag,%windir%\system32\defrag.exe -c -h -o -$,SYSTEM,Microsoft Corporation,2025-08-25T20:35:51
+KST-IT-WS-006,\Microsoft\Windows\DiskCleanup\SilentCleanup,%windir%\system32\cleanmgr.exe /autoclean /d %systemdrive%,Users,Microsoft Corporation,2025-08-25T20:35:51
+KST-IT-WS-006,\Microsoft\Windows\Time Synchronization\SynchronizeTime,%windir%\system32\sc.exe start w32time task_started,LOCAL SERVICE,Microsoft Corporation,2025-08-25T20:35:51
+KST-IT-WS-006,\Microsoft\Windows\UpdateOrchestrator\Schedule Scan,%systemroot%\system32\usoclient.exe StartScan,SYSTEM,Microsoft Corporation,2025-08-25T20:35:51
+KST-IT-WS-006,\Microsoft\Windows\WindowsUpdate\Scheduled Start,C:\Windows\system32\sc.exe start wuauserv,SYSTEM,Microsoft Corporation,2025-08-25T20:35:51
+KST-IT-WS-006,\Kestrel\InventoryAgent,"""C:\Program Files\Kestrel\inv-agent.exe"" --report",SYSTEM,KESTREL\adm_jsmith,2025-08-25T20:35:51
+KST-IT-WS-006,\Kestrel\MapDrives,powershell.exe -NoProfile -File \\corp.kestrelmfg.example\NETLOGON\map-drives.ps1,Users,KESTREL\adm_jsmith,2025-08-25T20:35:51
+KST-IT-WS-006,\PDFSuite Update Task,"""C:\Program Files (x86)\PDFSuite\Update\updater.exe"" /silent",SYSTEM,PDFSuite Software Inc.,2025-08-25T20:35:51
+KST-IT-WS-006,\BrowserUpdateTaskMachineCore,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /c",SYSTEM,BrowserCo LLC,2025-08-25T20:35:51
+KST-IT-WS-006,\BrowserUpdateTaskMachineUA,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /ua /installsource scheduler",SYSTEM,BrowserCo LLC,2025-08-25T20:35:51
+KST-HR-WS-001,\Microsoft\Windows\Defrag\ScheduledDefrag,%windir%\system32\defrag.exe -c -h -o -$,SYSTEM,Microsoft Corporation,2025-09-13T20:12:13
+KST-HR-WS-001,\Microsoft\Windows\DiskCleanup\SilentCleanup,%windir%\system32\cleanmgr.exe /autoclean /d %systemdrive%,Users,Microsoft Corporation,2025-09-13T20:12:13
+KST-HR-WS-001,\Microsoft\Windows\Time Synchronization\SynchronizeTime,%windir%\system32\sc.exe start w32time task_started,LOCAL SERVICE,Microsoft Corporation,2025-09-13T20:12:13
+KST-HR-WS-001,\Microsoft\Windows\UpdateOrchestrator\Schedule Scan,%systemroot%\system32\usoclient.exe StartScan,SYSTEM,Microsoft Corporation,2025-09-13T20:12:13
+KST-HR-WS-001,\Microsoft\Windows\WindowsUpdate\Scheduled Start,C:\Windows\system32\sc.exe start wuauserv,SYSTEM,Microsoft Corporation,2025-09-13T20:12:13
+KST-HR-WS-001,\Kestrel\InventoryAgent,"""C:\Program Files\Kestrel\inv-agent.exe"" --report",SYSTEM,KESTREL\adm_jsmith,2025-09-13T20:12:13
+KST-HR-WS-001,\Kestrel\MapDrives,powershell.exe -NoProfile -File \\corp.kestrelmfg.example\NETLOGON\map-drives.ps1,Users,KESTREL\adm_jsmith,2025-09-13T20:12:13
+KST-HR-WS-001,\PDFSuite Update Task,"""C:\Program Files (x86)\PDFSuite\Update\updater.exe"" /silent",SYSTEM,PDFSuite Software Inc.,2025-09-13T20:12:13
+KST-HR-WS-001,\BrowserUpdateTaskMachineCore,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /c",SYSTEM,BrowserCo LLC,2025-09-13T20:12:13
+KST-HR-WS-001,\BrowserUpdateTaskMachineUA,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /ua /installsource scheduler",SYSTEM,BrowserCo LLC,2025-09-13T20:12:13
+KST-HR-WS-002,\Microsoft\Windows\Defrag\ScheduledDefrag,%windir%\system32\defrag.exe -c -h -o -$,SYSTEM,Microsoft Corporation,2025-09-22T19:59:49
+KST-HR-WS-002,\Microsoft\Windows\DiskCleanup\SilentCleanup,%windir%\system32\cleanmgr.exe /autoclean /d %systemdrive%,Users,Microsoft Corporation,2025-09-22T19:59:49
+KST-HR-WS-002,\Microsoft\Windows\Time Synchronization\SynchronizeTime,%windir%\system32\sc.exe start w32time task_started,LOCAL SERVICE,Microsoft Corporation,2025-09-22T19:59:49
+KST-HR-WS-002,\Microsoft\Windows\UpdateOrchestrator\Schedule Scan,%systemroot%\system32\usoclient.exe StartScan,SYSTEM,Microsoft Corporation,2025-09-22T19:59:49
+KST-HR-WS-002,\Microsoft\Windows\WindowsUpdate\Scheduled Start,C:\Windows\system32\sc.exe start wuauserv,SYSTEM,Microsoft Corporation,2025-09-22T19:59:49
+KST-HR-WS-002,\Kestrel\InventoryAgent,"""C:\Program Files\Kestrel\inv-agent.exe"" --report",SYSTEM,KESTREL\adm_jsmith,2025-09-22T19:59:49
+KST-HR-WS-002,\Kestrel\MapDrives,powershell.exe -NoProfile -File \\corp.kestrelmfg.example\NETLOGON\map-drives.ps1,Users,KESTREL\adm_jsmith,2025-09-22T19:59:49
+KST-HR-WS-002,\PDFSuite Update Task,"""C:\Program Files (x86)\PDFSuite\Update\updater.exe"" /silent",SYSTEM,PDFSuite Software Inc.,2025-09-22T19:59:49
+KST-HR-WS-002,\BrowserUpdateTaskMachineCore,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /c",SYSTEM,BrowserCo LLC,2025-09-22T19:59:49
+KST-HR-WS-002,\BrowserUpdateTaskMachineUA,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /ua /installsource scheduler",SYSTEM,BrowserCo LLC,2025-09-22T19:59:49
+KST-HR-WS-003,\Microsoft\Windows\Defrag\ScheduledDefrag,%windir%\system32\defrag.exe -c -h -o -$,SYSTEM,Microsoft Corporation,2025-09-04T15:30:50
+KST-HR-WS-003,\Microsoft\Windows\DiskCleanup\SilentCleanup,%windir%\system32\cleanmgr.exe /autoclean /d %systemdrive%,Users,Microsoft Corporation,2025-09-04T15:30:50
+KST-HR-WS-003,\Microsoft\Windows\Time Synchronization\SynchronizeTime,%windir%\system32\sc.exe start w32time task_started,LOCAL SERVICE,Microsoft Corporation,2025-09-04T15:30:50
+KST-HR-WS-003,\Microsoft\Windows\UpdateOrchestrator\Schedule Scan,%systemroot%\system32\usoclient.exe StartScan,SYSTEM,Microsoft Corporation,2025-09-04T15:30:50
+KST-HR-WS-003,\Microsoft\Windows\WindowsUpdate\Scheduled Start,C:\Windows\system32\sc.exe start wuauserv,SYSTEM,Microsoft Corporation,2025-09-04T15:30:50
+KST-HR-WS-003,\Kestrel\InventoryAgent,"""C:\Program Files\Kestrel\inv-agent.exe"" --report",SYSTEM,KESTREL\adm_jsmith,2025-09-04T15:30:50
+KST-HR-WS-003,\Kestrel\MapDrives,powershell.exe -NoProfile -File \\corp.kestrelmfg.example\NETLOGON\map-drives.ps1,Users,KESTREL\adm_jsmith,2025-09-04T15:30:50
+KST-HR-WS-003,\PDFSuite Update Task,"""C:\Program Files (x86)\PDFSuite\Update\updater.exe"" /silent",SYSTEM,PDFSuite Software Inc.,2025-09-04T15:30:50
+KST-HR-WS-003,\BrowserUpdateTaskMachineCore,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /c",SYSTEM,BrowserCo LLC,2025-09-04T15:30:50
+KST-HR-WS-003,\BrowserUpdateTaskMachineUA,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /ua /installsource scheduler",SYSTEM,BrowserCo LLC,2025-09-04T15:30:50
+KST-HR-WS-003,\Kestrel\PrinterFix,C:\Windows\System32\cmd.exe /c net stop spooler && net start spooler,SYSTEM,KESTREL\adm_jsmith,2026-10-14T15:22:08
+KST-HR-WS-004,\Microsoft\Windows\Defrag\ScheduledDefrag,%windir%\system32\defrag.exe -c -h -o -$,SYSTEM,Microsoft Corporation,2025-11-22T22:30:11
+KST-HR-WS-004,\Microsoft\Windows\DiskCleanup\SilentCleanup,%windir%\system32\cleanmgr.exe /autoclean /d %systemdrive%,Users,Microsoft Corporation,2025-11-22T22:30:11
+KST-HR-WS-004,\Microsoft\Windows\Time Synchronization\SynchronizeTime,%windir%\system32\sc.exe start w32time task_started,LOCAL SERVICE,Microsoft Corporation,2025-11-22T22:30:11
+KST-HR-WS-004,\Microsoft\Windows\UpdateOrchestrator\Schedule Scan,%systemroot%\system32\usoclient.exe StartScan,SYSTEM,Microsoft Corporation,2025-11-22T22:30:11
+KST-HR-WS-004,\Microsoft\Windows\WindowsUpdate\Scheduled Start,C:\Windows\system32\sc.exe start wuauserv,SYSTEM,Microsoft Corporation,2025-11-22T22:30:11
+KST-HR-WS-004,\Kestrel\InventoryAgent,"""C:\Program Files\Kestrel\inv-agent.exe"" --report",SYSTEM,KESTREL\adm_jsmith,2025-11-22T22:30:11
+KST-HR-WS-004,\Kestrel\MapDrives,powershell.exe -NoProfile -File \\corp.kestrelmfg.example\NETLOGON\map-drives.ps1,Users,KESTREL\adm_jsmith,2025-11-22T22:30:11
+KST-HR-WS-004,\PDFSuite Update Task,"""C:\Program Files (x86)\PDFSuite\Update\updater.exe"" /silent",SYSTEM,PDFSuite Software Inc.,2025-11-22T22:30:11
+KST-HR-WS-004,\BrowserUpdateTaskMachineCore,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /c",SYSTEM,BrowserCo LLC,2025-11-22T22:30:11
+KST-HR-WS-004,\BrowserUpdateTaskMachineUA,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /ua /installsource scheduler",SYSTEM,BrowserCo LLC,2025-11-22T22:30:11
+KST-HR-WS-005,\Microsoft\Windows\Defrag\ScheduledDefrag,%windir%\system32\defrag.exe -c -h -o -$,SYSTEM,Microsoft Corporation,2025-08-23T20:34:39
+KST-HR-WS-005,\Microsoft\Windows\DiskCleanup\SilentCleanup,%windir%\system32\cleanmgr.exe /autoclean /d %systemdrive%,Users,Microsoft Corporation,2025-08-23T20:34:39
+KST-HR-WS-005,\Microsoft\Windows\Time Synchronization\SynchronizeTime,%windir%\system32\sc.exe start w32time task_started,LOCAL SERVICE,Microsoft Corporation,2025-08-23T20:34:39
+KST-HR-WS-005,\Microsoft\Windows\UpdateOrchestrator\Schedule Scan,%systemroot%\system32\usoclient.exe StartScan,SYSTEM,Microsoft Corporation,2025-08-23T20:34:39
+KST-HR-WS-005,\Microsoft\Windows\WindowsUpdate\Scheduled Start,C:\Windows\system32\sc.exe start wuauserv,SYSTEM,Microsoft Corporation,2025-08-23T20:34:39
+KST-HR-WS-005,\Kestrel\InventoryAgent,"""C:\Program Files\Kestrel\inv-agent.exe"" --report",SYSTEM,KESTREL\adm_jsmith,2025-08-23T20:34:39
+KST-HR-WS-005,\Kestrel\MapDrives,powershell.exe -NoProfile -File \\corp.kestrelmfg.example\NETLOGON\map-drives.ps1,Users,KESTREL\adm_jsmith,2025-08-23T20:34:39
+KST-HR-WS-005,\PDFSuite Update Task,"""C:\Program Files (x86)\PDFSuite\Update\updater.exe"" /silent",SYSTEM,PDFSuite Software Inc.,2025-08-23T20:34:39
+KST-HR-WS-005,\BrowserUpdateTaskMachineCore,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /c",SYSTEM,BrowserCo LLC,2025-08-23T20:34:39
+KST-HR-WS-005,\BrowserUpdateTaskMachineUA,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /ua /installsource scheduler",SYSTEM,BrowserCo LLC,2025-08-23T20:34:39
+KST-HR-WS-005,\Kestrel\PrinterFix,C:\Windows\System32\cmd.exe /c net stop spooler && net start spooler,SYSTEM,KESTREL\adm_jsmith,2026-10-14T15:22:08
+KST-HR-WS-006,\Microsoft\Windows\Defrag\ScheduledDefrag,%windir%\system32\defrag.exe -c -h -o -$,SYSTEM,Microsoft Corporation,2025-06-12T22:29:30
+KST-HR-WS-006,\Microsoft\Windows\DiskCleanup\SilentCleanup,%windir%\system32\cleanmgr.exe /autoclean /d %systemdrive%,Users,Microsoft Corporation,2025-06-12T22:29:30
+KST-HR-WS-006,\Microsoft\Windows\Time Synchronization\SynchronizeTime,%windir%\system32\sc.exe start w32time task_started,LOCAL SERVICE,Microsoft Corporation,2025-06-12T22:29:30
+KST-HR-WS-006,\Microsoft\Windows\UpdateOrchestrator\Schedule Scan,%systemroot%\system32\usoclient.exe StartScan,SYSTEM,Microsoft Corporation,2025-06-12T22:29:30
+KST-HR-WS-006,\Microsoft\Windows\WindowsUpdate\Scheduled Start,C:\Windows\system32\sc.exe start wuauserv,SYSTEM,Microsoft Corporation,2025-06-12T22:29:30
+KST-HR-WS-006,\Kestrel\InventoryAgent,"""C:\Program Files\Kestrel\inv-agent.exe"" --report",SYSTEM,KESTREL\adm_jsmith,2025-06-12T22:29:30
+KST-HR-WS-006,\Kestrel\MapDrives,powershell.exe -NoProfile -File \\corp.kestrelmfg.example\NETLOGON\map-drives.ps1,Users,KESTREL\adm_jsmith,2025-06-12T22:29:30
+KST-HR-WS-006,\PDFSuite Update Task,"""C:\Program Files (x86)\PDFSuite\Update\updater.exe"" /silent",SYSTEM,PDFSuite Software Inc.,2025-06-12T22:29:30
+KST-HR-WS-006,\BrowserUpdateTaskMachineCore,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /c",SYSTEM,BrowserCo LLC,2025-06-12T22:29:30
+KST-HR-WS-006,\BrowserUpdateTaskMachineUA,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /ua /installsource scheduler",SYSTEM,BrowserCo LLC,2025-06-12T22:29:30
+KST-LT-0431,\Microsoft\Windows\Defrag\ScheduledDefrag,%windir%\system32\defrag.exe -c -h -o -$,SYSTEM,Microsoft Corporation,2025-08-21T17:23:59
+KST-LT-0431,\Microsoft\Windows\DiskCleanup\SilentCleanup,%windir%\system32\cleanmgr.exe /autoclean /d %systemdrive%,Users,Microsoft Corporation,2025-08-21T17:23:59
+KST-LT-0431,\Microsoft\Windows\Time Synchronization\SynchronizeTime,%windir%\system32\sc.exe start w32time task_started,LOCAL SERVICE,Microsoft Corporation,2025-08-21T17:23:59
+KST-LT-0431,\Microsoft\Windows\UpdateOrchestrator\Schedule Scan,%systemroot%\system32\usoclient.exe StartScan,SYSTEM,Microsoft Corporation,2025-08-21T17:23:59
+KST-LT-0431,\Microsoft\Windows\WindowsUpdate\Scheduled Start,C:\Windows\system32\sc.exe start wuauserv,SYSTEM,Microsoft Corporation,2025-08-21T17:23:59
+KST-LT-0431,\Kestrel\InventoryAgent,"""C:\Program Files\Kestrel\inv-agent.exe"" --report",SYSTEM,KESTREL\adm_jsmith,2025-08-21T17:23:59
+KST-LT-0431,\Kestrel\MapDrives,powershell.exe -NoProfile -File \\corp.kestrelmfg.example\NETLOGON\map-drives.ps1,Users,KESTREL\adm_jsmith,2025-08-21T17:23:59
+KST-LT-0431,\PDFSuite Update Task,"""C:\Program Files (x86)\PDFSuite\Update\updater.exe"" /silent",SYSTEM,PDFSuite Software Inc.,2025-08-21T17:23:59
+KST-LT-0431,\BrowserUpdateTaskMachineCore,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /c",SYSTEM,BrowserCo LLC,2025-08-21T17:23:59
+KST-LT-0432,\Microsoft\Windows\Defrag\ScheduledDefrag,%windir%\system32\defrag.exe -c -h -o -$,SYSTEM,Microsoft Corporation,2025-09-13T16:25:53
+KST-LT-0432,\Microsoft\Windows\DiskCleanup\SilentCleanup,%windir%\system32\cleanmgr.exe /autoclean /d %systemdrive%,Users,Microsoft Corporation,2025-09-13T16:25:53
+KST-LT-0432,\Microsoft\Windows\Time Synchronization\SynchronizeTime,%windir%\system32\sc.exe start w32time task_started,LOCAL SERVICE,Microsoft Corporation,2025-09-13T16:25:53
+KST-LT-0432,\Microsoft\Windows\UpdateOrchestrator\Schedule Scan,%systemroot%\system32\usoclient.exe StartScan,SYSTEM,Microsoft Corporation,2025-09-13T16:25:53
+KST-LT-0432,\Microsoft\Windows\WindowsUpdate\Scheduled Start,C:\Windows\system32\sc.exe start wuauserv,SYSTEM,Microsoft Corporation,2025-09-13T16:25:53
+KST-LT-0432,\Kestrel\InventoryAgent,"""C:\Program Files\Kestrel\inv-agent.exe"" --report",SYSTEM,KESTREL\adm_jsmith,2025-09-13T16:25:53
+KST-LT-0432,\Kestrel\MapDrives,powershell.exe -NoProfile -File \\corp.kestrelmfg.example\NETLOGON\map-drives.ps1,Users,KESTREL\adm_jsmith,2025-09-13T16:25:53
+KST-LT-0432,\PDFSuite Update Task,"""C:\Program Files (x86)\PDFSuite\Update\updater.exe"" /silent",SYSTEM,PDFSuite Software Inc.,2025-09-13T16:25:53
+KST-LT-0432,\BrowserUpdateTaskMachineCore,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /c",SYSTEM,BrowserCo LLC,2025-09-13T16:25:53
+KST-LT-0432,\BrowserUpdateTaskMachineUA,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /ua /installsource scheduler",SYSTEM,BrowserCo LLC,2025-09-13T16:25:53
+KST-LT-0433,\Microsoft\Windows\Defrag\ScheduledDefrag,%windir%\system32\defrag.exe -c -h -o -$,SYSTEM,Microsoft Corporation,2025-09-22T22:24:51
+KST-LT-0433,\Microsoft\Windows\DiskCleanup\SilentCleanup,%windir%\system32\cleanmgr.exe /autoclean /d %systemdrive%,Users,Microsoft Corporation,2025-09-22T22:24:51
+KST-LT-0433,\Microsoft\Windows\Time Synchronization\SynchronizeTime,%windir%\system32\sc.exe start w32time task_started,LOCAL SERVICE,Microsoft Corporation,2025-09-22T22:24:51
+KST-LT-0433,\Microsoft\Windows\UpdateOrchestrator\Schedule Scan,%systemroot%\system32\usoclient.exe StartScan,SYSTEM,Microsoft Corporation,2025-09-22T22:24:51
+KST-LT-0433,\Microsoft\Windows\WindowsUpdate\Scheduled Start,C:\Windows\system32\sc.exe start wuauserv,SYSTEM,Microsoft Corporation,2025-09-22T22:24:51
+KST-LT-0433,\Kestrel\InventoryAgent,"""C:\Program Files\Kestrel\inv-agent.exe"" --report",SYSTEM,KESTREL\adm_jsmith,2025-09-22T22:24:51
+KST-LT-0433,\Kestrel\MapDrives,powershell.exe -NoProfile -File \\corp.kestrelmfg.example\NETLOGON\map-drives.ps1,Users,KESTREL\adm_jsmith,2025-09-22T22:24:51
+KST-LT-0433,\PDFSuite Update Task,"""C:\Program Files (x86)\PDFSuite\Update\updater.exe"" /silent",SYSTEM,PDFSuite Software Inc.,2025-09-22T22:24:51
+KST-LT-0433,\BrowserUpdateTaskMachineCore,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /c",SYSTEM,BrowserCo LLC,2025-09-22T22:24:51
+KST-LT-0434,\Microsoft\Windows\Defrag\ScheduledDefrag,%windir%\system32\defrag.exe -c -h -o -$,SYSTEM,Microsoft Corporation,2025-10-10T19:09:27
+KST-LT-0434,\Microsoft\Windows\DiskCleanup\SilentCleanup,%windir%\system32\cleanmgr.exe /autoclean /d %systemdrive%,Users,Microsoft Corporation,2025-10-10T19:09:27
+KST-LT-0434,\Microsoft\Windows\Time Synchronization\SynchronizeTime,%windir%\system32\sc.exe start w32time task_started,LOCAL SERVICE,Microsoft Corporation,2025-10-10T19:09:27
+KST-LT-0434,\Microsoft\Windows\UpdateOrchestrator\Schedule Scan,%systemroot%\system32\usoclient.exe StartScan,SYSTEM,Microsoft Corporation,2025-10-10T19:09:27
+KST-LT-0434,\Microsoft\Windows\WindowsUpdate\Scheduled Start,C:\Windows\system32\sc.exe start wuauserv,SYSTEM,Microsoft Corporation,2025-10-10T19:09:27
+KST-LT-0434,\Kestrel\InventoryAgent,"""C:\Program Files\Kestrel\inv-agent.exe"" --report",SYSTEM,KESTREL\adm_jsmith,2025-10-10T19:09:27
+KST-LT-0434,\Kestrel\MapDrives,powershell.exe -NoProfile -File \\corp.kestrelmfg.example\NETLOGON\map-drives.ps1,Users,KESTREL\adm_jsmith,2025-10-10T19:09:27
+KST-LT-0434,\PDFSuite Update Task,"""C:\Program Files (x86)\PDFSuite\Update\updater.exe"" /silent",SYSTEM,PDFSuite Software Inc.,2025-10-10T19:09:27
+KST-LT-0434,\BrowserUpdateTaskMachineCore,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /c",SYSTEM,BrowserCo LLC,2025-10-10T19:09:27
+KST-LT-0435,\Microsoft\Windows\Defrag\ScheduledDefrag,%windir%\system32\defrag.exe -c -h -o -$,SYSTEM,Microsoft Corporation,2025-12-25T18:42:41
+KST-LT-0435,\Microsoft\Windows\DiskCleanup\SilentCleanup,%windir%\system32\cleanmgr.exe /autoclean /d %systemdrive%,Users,Microsoft Corporation,2025-12-25T18:42:41
+KST-LT-0435,\Microsoft\Windows\Time Synchronization\SynchronizeTime,%windir%\system32\sc.exe start w32time task_started,LOCAL SERVICE,Microsoft Corporation,2025-12-25T18:42:41
+KST-LT-0435,\Microsoft\Windows\UpdateOrchestrator\Schedule Scan,%systemroot%\system32\usoclient.exe StartScan,SYSTEM,Microsoft Corporation,2025-12-25T18:42:41
+KST-LT-0435,\Microsoft\Windows\WindowsUpdate\Scheduled Start,C:\Windows\system32\sc.exe start wuauserv,SYSTEM,Microsoft Corporation,2025-12-25T18:42:41
+KST-LT-0435,\Kestrel\InventoryAgent,"""C:\Program Files\Kestrel\inv-agent.exe"" --report",SYSTEM,KESTREL\adm_jsmith,2025-12-25T18:42:41
+KST-LT-0435,\Kestrel\MapDrives,powershell.exe -NoProfile -File \\corp.kestrelmfg.example\NETLOGON\map-drives.ps1,Users,KESTREL\adm_jsmith,2025-12-25T18:42:41
+KST-LT-0435,\PDFSuite Update Task,"""C:\Program Files (x86)\PDFSuite\Update\updater.exe"" /silent",SYSTEM,PDFSuite Software Inc.,2025-12-25T18:42:41
+KST-LT-0435,\BrowserUpdateTaskMachineCore,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /c",SYSTEM,BrowserCo LLC,2025-12-25T18:42:41
+KST-LT-0436,\Microsoft\Windows\Defrag\ScheduledDefrag,%windir%\system32\defrag.exe -c -h -o -$,SYSTEM,Microsoft Corporation,2025-12-07T16:16:03
+KST-LT-0436,\Microsoft\Windows\DiskCleanup\SilentCleanup,%windir%\system32\cleanmgr.exe /autoclean /d %systemdrive%,Users,Microsoft Corporation,2025-12-07T16:16:03
+KST-LT-0436,\Microsoft\Windows\Time Synchronization\SynchronizeTime,%windir%\system32\sc.exe start w32time task_started,LOCAL SERVICE,Microsoft Corporation,2025-12-07T16:16:03
+KST-LT-0436,\Microsoft\Windows\UpdateOrchestrator\Schedule Scan,%systemroot%\system32\usoclient.exe StartScan,SYSTEM,Microsoft Corporation,2025-12-07T16:16:03
+KST-LT-0436,\Microsoft\Windows\WindowsUpdate\Scheduled Start,C:\Windows\system32\sc.exe start wuauserv,SYSTEM,Microsoft Corporation,2025-12-07T16:16:03
+KST-LT-0436,\Kestrel\InventoryAgent,"""C:\Program Files\Kestrel\inv-agent.exe"" --report",SYSTEM,KESTREL\adm_jsmith,2025-12-07T16:16:03
+KST-LT-0436,\Kestrel\MapDrives,powershell.exe -NoProfile -File \\corp.kestrelmfg.example\NETLOGON\map-drives.ps1,Users,KESTREL\adm_jsmith,2025-12-07T16:16:03
+KST-LT-0436,\PDFSuite Update Task,"""C:\Program Files (x86)\PDFSuite\Update\updater.exe"" /silent",SYSTEM,PDFSuite Software Inc.,2025-12-07T16:16:03
+KST-LT-0436,\BrowserUpdateTaskMachineCore,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /c",SYSTEM,BrowserCo LLC,2025-12-07T16:16:03
+KST-LT-0437,\Microsoft\Windows\Defrag\ScheduledDefrag,%windir%\system32\defrag.exe -c -h -o -$,SYSTEM,Microsoft Corporation,2025-12-06T18:18:14
+KST-LT-0437,\Microsoft\Windows\DiskCleanup\SilentCleanup,%windir%\system32\cleanmgr.exe /autoclean /d %systemdrive%,Users,Microsoft Corporation,2025-12-06T18:18:14
+KST-LT-0437,\Microsoft\Windows\Time Synchronization\SynchronizeTime,%windir%\system32\sc.exe start w32time task_started,LOCAL SERVICE,Microsoft Corporation,2025-12-06T18:18:14
+KST-LT-0437,\Microsoft\Windows\UpdateOrchestrator\Schedule Scan,%systemroot%\system32\usoclient.exe StartScan,SYSTEM,Microsoft Corporation,2025-12-06T18:18:14
+KST-LT-0437,\Microsoft\Windows\WindowsUpdate\Scheduled Start,C:\Windows\system32\sc.exe start wuauserv,SYSTEM,Microsoft Corporation,2025-12-06T18:18:14
+KST-LT-0437,\Kestrel\InventoryAgent,"""C:\Program Files\Kestrel\inv-agent.exe"" --report",SYSTEM,KESTREL\adm_jsmith,2025-12-06T18:18:14
+KST-LT-0437,\Kestrel\MapDrives,powershell.exe -NoProfile -File \\corp.kestrelmfg.example\NETLOGON\map-drives.ps1,Users,KESTREL\adm_jsmith,2025-12-06T18:18:14
+KST-LT-0437,\PDFSuite Update Task,"""C:\Program Files (x86)\PDFSuite\Update\updater.exe"" /silent",SYSTEM,PDFSuite Software Inc.,2025-12-06T18:18:14
+KST-LT-0437,\BrowserUpdateTaskMachineCore,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /c",SYSTEM,BrowserCo LLC,2025-12-06T18:18:14
+KST-LT-0438,\Microsoft\Windows\Defrag\ScheduledDefrag,%windir%\system32\defrag.exe -c -h -o -$,SYSTEM,Microsoft Corporation,2025-09-08T21:44:23
+KST-LT-0438,\Microsoft\Windows\DiskCleanup\SilentCleanup,%windir%\system32\cleanmgr.exe /autoclean /d %systemdrive%,Users,Microsoft Corporation,2025-09-08T21:44:23
+KST-LT-0438,\Microsoft\Windows\Time Synchronization\SynchronizeTime,%windir%\system32\sc.exe start w32time task_started,LOCAL SERVICE,Microsoft Corporation,2025-09-08T21:44:23
+KST-LT-0438,\Microsoft\Windows\UpdateOrchestrator\Schedule Scan,%systemroot%\system32\usoclient.exe StartScan,SYSTEM,Microsoft Corporation,2025-09-08T21:44:23
+KST-LT-0438,\Microsoft\Windows\WindowsUpdate\Scheduled Start,C:\Windows\system32\sc.exe start wuauserv,SYSTEM,Microsoft Corporation,2025-09-08T21:44:23
+KST-LT-0438,\Kestrel\InventoryAgent,"""C:\Program Files\Kestrel\inv-agent.exe"" --report",SYSTEM,KESTREL\adm_jsmith,2025-09-08T21:44:23
+KST-LT-0438,\Kestrel\MapDrives,powershell.exe -NoProfile -File \\corp.kestrelmfg.example\NETLOGON\map-drives.ps1,Users,KESTREL\adm_jsmith,2025-09-08T21:44:23
+KST-LT-0438,\PDFSuite Update Task,"""C:\Program Files (x86)\PDFSuite\Update\updater.exe"" /silent",SYSTEM,PDFSuite Software Inc.,2025-09-08T21:44:23
+KST-LT-0438,\BrowserUpdateTaskMachineCore,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /c",SYSTEM,BrowserCo LLC,2025-09-08T21:44:23
+KST-LT-0438,\BrowserUpdateTaskMachineUA,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /ua /installsource scheduler",SYSTEM,BrowserCo LLC,2025-09-08T21:44:23
+KST-LT-0439,\Microsoft\Windows\Defrag\ScheduledDefrag,%windir%\system32\defrag.exe -c -h -o -$,SYSTEM,Microsoft Corporation,2025-06-18T19:09:42
+KST-LT-0439,\Microsoft\Windows\DiskCleanup\SilentCleanup,%windir%\system32\cleanmgr.exe /autoclean /d %systemdrive%,Users,Microsoft Corporation,2025-06-18T19:09:42
+KST-LT-0439,\Microsoft\Windows\Time Synchronization\SynchronizeTime,%windir%\system32\sc.exe start w32time task_started,LOCAL SERVICE,Microsoft Corporation,2025-06-18T19:09:42
+KST-LT-0439,\Microsoft\Windows\UpdateOrchestrator\Schedule Scan,%systemroot%\system32\usoclient.exe StartScan,SYSTEM,Microsoft Corporation,2025-06-18T19:09:42
+KST-LT-0439,\Microsoft\Windows\WindowsUpdate\Scheduled Start,C:\Windows\system32\sc.exe start wuauserv,SYSTEM,Microsoft Corporation,2025-06-18T19:09:42
+KST-LT-0439,\Kestrel\InventoryAgent,"""C:\Program Files\Kestrel\inv-agent.exe"" --report",SYSTEM,KESTREL\adm_jsmith,2025-06-18T19:09:42
+KST-LT-0439,\Kestrel\MapDrives,powershell.exe -NoProfile -File \\corp.kestrelmfg.example\NETLOGON\map-drives.ps1,Users,KESTREL\adm_jsmith,2025-06-18T19:09:42
+KST-LT-0439,\PDFSuite Update Task,"""C:\Program Files (x86)\PDFSuite\Update\updater.exe"" /silent",SYSTEM,PDFSuite Software Inc.,2025-06-18T19:09:42
+KST-LT-0439,\BrowserUpdateTaskMachineCore,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /c",SYSTEM,BrowserCo LLC,2025-06-18T19:09:42
+KST-LT-0439,\BrowserUpdateTaskMachineUA,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /ua /installsource scheduler",SYSTEM,BrowserCo LLC,2025-06-18T19:09:42
+KST-LT-0440,\Microsoft\Windows\Defrag\ScheduledDefrag,%windir%\system32\defrag.exe -c -h -o -$,SYSTEM,Microsoft Corporation,2025-10-23T21:55:03
+KST-LT-0440,\Microsoft\Windows\DiskCleanup\SilentCleanup,%windir%\system32\cleanmgr.exe /autoclean /d %systemdrive%,Users,Microsoft Corporation,2025-10-23T21:55:03
+KST-LT-0440,\Microsoft\Windows\Time Synchronization\SynchronizeTime,%windir%\system32\sc.exe start w32time task_started,LOCAL SERVICE,Microsoft Corporation,2025-10-23T21:55:03
+KST-LT-0440,\Microsoft\Windows\UpdateOrchestrator\Schedule Scan,%systemroot%\system32\usoclient.exe StartScan,SYSTEM,Microsoft Corporation,2025-10-23T21:55:03
+KST-LT-0440,\Microsoft\Windows\WindowsUpdate\Scheduled Start,C:\Windows\system32\sc.exe start wuauserv,SYSTEM,Microsoft Corporation,2025-10-23T21:55:03
+KST-LT-0440,\Kestrel\InventoryAgent,"""C:\Program Files\Kestrel\inv-agent.exe"" --report",SYSTEM,KESTREL\adm_jsmith,2025-10-23T21:55:03
+KST-LT-0440,\Kestrel\MapDrives,powershell.exe -NoProfile -File \\corp.kestrelmfg.example\NETLOGON\map-drives.ps1,Users,KESTREL\adm_jsmith,2025-10-23T21:55:03
+KST-LT-0440,\PDFSuite Update Task,"""C:\Program Files (x86)\PDFSuite\Update\updater.exe"" /silent",SYSTEM,PDFSuite Software Inc.,2025-10-23T21:55:03
+KST-LT-0440,\BrowserUpdateTaskMachineCore,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /c",SYSTEM,BrowserCo LLC,2025-10-23T21:55:03
+KST-LT-0441,\Microsoft\Windows\Defrag\ScheduledDefrag,%windir%\system32\defrag.exe -c -h -o -$,SYSTEM,Microsoft Corporation,2025-08-22T22:49:48
+KST-LT-0441,\Microsoft\Windows\DiskCleanup\SilentCleanup,%windir%\system32\cleanmgr.exe /autoclean /d %systemdrive%,Users,Microsoft Corporation,2025-08-22T22:49:48
+KST-LT-0441,\Microsoft\Windows\Time Synchronization\SynchronizeTime,%windir%\system32\sc.exe start w32time task_started,LOCAL SERVICE,Microsoft Corporation,2025-08-22T22:49:48
+KST-LT-0441,\Microsoft\Windows\UpdateOrchestrator\Schedule Scan,%systemroot%\system32\usoclient.exe StartScan,SYSTEM,Microsoft Corporation,2025-08-22T22:49:48
+KST-LT-0441,\Microsoft\Windows\WindowsUpdate\Scheduled Start,C:\Windows\system32\sc.exe start wuauserv,SYSTEM,Microsoft Corporation,2025-08-22T22:49:48
+KST-LT-0441,\Kestrel\InventoryAgent,"""C:\Program Files\Kestrel\inv-agent.exe"" --report",SYSTEM,KESTREL\adm_jsmith,2025-08-22T22:49:48
+KST-LT-0441,\Kestrel\MapDrives,powershell.exe -NoProfile -File \\corp.kestrelmfg.example\NETLOGON\map-drives.ps1,Users,KESTREL\adm_jsmith,2025-08-22T22:49:48
+KST-LT-0441,\PDFSuite Update Task,"""C:\Program Files (x86)\PDFSuite\Update\updater.exe"" /silent",SYSTEM,PDFSuite Software Inc.,2025-08-22T22:49:48
+KST-LT-0441,\BrowserUpdateTaskMachineCore,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /c",SYSTEM,BrowserCo LLC,2025-08-22T22:49:48
+KST-LT-0442,\Microsoft\Windows\Defrag\ScheduledDefrag,%windir%\system32\defrag.exe -c -h -o -$,SYSTEM,Microsoft Corporation,2025-07-19T18:36:26
+KST-LT-0442,\Microsoft\Windows\DiskCleanup\SilentCleanup,%windir%\system32\cleanmgr.exe /autoclean /d %systemdrive%,Users,Microsoft Corporation,2025-07-19T18:36:26
+KST-LT-0442,\Microsoft\Windows\Time Synchronization\SynchronizeTime,%windir%\system32\sc.exe start w32time task_started,LOCAL SERVICE,Microsoft Corporation,2025-07-19T18:36:26
+KST-LT-0442,\Microsoft\Windows\UpdateOrchestrator\Schedule Scan,%systemroot%\system32\usoclient.exe StartScan,SYSTEM,Microsoft Corporation,2025-07-19T18:36:26
+KST-LT-0442,\Microsoft\Windows\WindowsUpdate\Scheduled Start,C:\Windows\system32\sc.exe start wuauserv,SYSTEM,Microsoft Corporation,2025-07-19T18:36:26
+KST-LT-0442,\Kestrel\InventoryAgent,"""C:\Program Files\Kestrel\inv-agent.exe"" --report",SYSTEM,KESTREL\adm_jsmith,2025-07-19T18:36:26
+KST-LT-0442,\Kestrel\MapDrives,powershell.exe -NoProfile -File \\corp.kestrelmfg.example\NETLOGON\map-drives.ps1,Users,KESTREL\adm_jsmith,2025-07-19T18:36:26
+KST-LT-0442,\PDFSuite Update Task,"""C:\Program Files (x86)\PDFSuite\Update\updater.exe"" /silent",SYSTEM,PDFSuite Software Inc.,2025-07-19T18:36:26
+KST-LT-0442,\BrowserUpdateTaskMachineCore,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /c",SYSTEM,BrowserCo LLC,2025-07-19T18:36:26
+KST-LT-0442,\BrowserUpdateTaskMachineUA,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /ua /installsource scheduler",SYSTEM,BrowserCo LLC,2025-07-19T18:36:26
+KST-LT-0443,\Microsoft\Windows\Defrag\ScheduledDefrag,%windir%\system32\defrag.exe -c -h -o -$,SYSTEM,Microsoft Corporation,2025-10-04T15:35:48
+KST-LT-0443,\Microsoft\Windows\DiskCleanup\SilentCleanup,%windir%\system32\cleanmgr.exe /autoclean /d %systemdrive%,Users,Microsoft Corporation,2025-10-04T15:35:48
+KST-LT-0443,\Microsoft\Windows\Time Synchronization\SynchronizeTime,%windir%\system32\sc.exe start w32time task_started,LOCAL SERVICE,Microsoft Corporation,2025-10-04T15:35:48
+KST-LT-0443,\Microsoft\Windows\UpdateOrchestrator\Schedule Scan,%systemroot%\system32\usoclient.exe StartScan,SYSTEM,Microsoft Corporation,2025-10-04T15:35:48
+KST-LT-0443,\Microsoft\Windows\WindowsUpdate\Scheduled Start,C:\Windows\system32\sc.exe start wuauserv,SYSTEM,Microsoft Corporation,2025-10-04T15:35:48
+KST-LT-0443,\Kestrel\InventoryAgent,"""C:\Program Files\Kestrel\inv-agent.exe"" --report",SYSTEM,KESTREL\adm_jsmith,2025-10-04T15:35:48
+KST-LT-0443,\Kestrel\MapDrives,powershell.exe -NoProfile -File \\corp.kestrelmfg.example\NETLOGON\map-drives.ps1,Users,KESTREL\adm_jsmith,2025-10-04T15:35:48
+KST-LT-0443,\PDFSuite Update Task,"""C:\Program Files (x86)\PDFSuite\Update\updater.exe"" /silent",SYSTEM,PDFSuite Software Inc.,2025-10-04T15:35:48
+KST-LT-0443,\BrowserUpdateTaskMachineCore,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /c",SYSTEM,BrowserCo LLC,2025-10-04T15:35:48
+KST-LT-0443,\BrowserUpdateTaskMachineUA,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /ua /installsource scheduler",SYSTEM,BrowserCo LLC,2025-10-04T15:35:48
+KST-LT-0444,\Microsoft\Windows\Defrag\ScheduledDefrag,%windir%\system32\defrag.exe -c -h -o -$,SYSTEM,Microsoft Corporation,2025-10-27T18:27:46
+KST-LT-0444,\Microsoft\Windows\DiskCleanup\SilentCleanup,%windir%\system32\cleanmgr.exe /autoclean /d %systemdrive%,Users,Microsoft Corporation,2025-10-27T18:27:46
+KST-LT-0444,\Microsoft\Windows\Time Synchronization\SynchronizeTime,%windir%\system32\sc.exe start w32time task_started,LOCAL SERVICE,Microsoft Corporation,2025-10-27T18:27:46
+KST-LT-0444,\Microsoft\Windows\UpdateOrchestrator\Schedule Scan,%systemroot%\system32\usoclient.exe StartScan,SYSTEM,Microsoft Corporation,2025-10-27T18:27:46
+KST-LT-0444,\Microsoft\Windows\WindowsUpdate\Scheduled Start,C:\Windows\system32\sc.exe start wuauserv,SYSTEM,Microsoft Corporation,2025-10-27T18:27:46
+KST-LT-0444,\Kestrel\InventoryAgent,"""C:\Program Files\Kestrel\inv-agent.exe"" --report",SYSTEM,KESTREL\adm_jsmith,2025-10-27T18:27:46
+KST-LT-0444,\Kestrel\MapDrives,powershell.exe -NoProfile -File \\corp.kestrelmfg.example\NETLOGON\map-drives.ps1,Users,KESTREL\adm_jsmith,2025-10-27T18:27:46
+KST-LT-0444,\PDFSuite Update Task,"""C:\Program Files (x86)\PDFSuite\Update\updater.exe"" /silent",SYSTEM,PDFSuite Software Inc.,2025-10-27T18:27:46
+KST-LT-0444,\BrowserUpdateTaskMachineCore,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /c",SYSTEM,BrowserCo LLC,2025-10-27T18:27:46
+KST-LT-0445,\Microsoft\Windows\Defrag\ScheduledDefrag,%windir%\system32\defrag.exe -c -h -o -$,SYSTEM,Microsoft Corporation,2025-09-23T17:26:33
+KST-LT-0445,\Microsoft\Windows\DiskCleanup\SilentCleanup,%windir%\system32\cleanmgr.exe /autoclean /d %systemdrive%,Users,Microsoft Corporation,2025-09-23T17:26:33
+KST-LT-0445,\Microsoft\Windows\Time Synchronization\SynchronizeTime,%windir%\system32\sc.exe start w32time task_started,LOCAL SERVICE,Microsoft Corporation,2025-09-23T17:26:33
+KST-LT-0445,\Microsoft\Windows\UpdateOrchestrator\Schedule Scan,%systemroot%\system32\usoclient.exe StartScan,SYSTEM,Microsoft Corporation,2025-09-23T17:26:33
+KST-LT-0445,\Microsoft\Windows\WindowsUpdate\Scheduled Start,C:\Windows\system32\sc.exe start wuauserv,SYSTEM,Microsoft Corporation,2025-09-23T17:26:33
+KST-LT-0445,\Kestrel\InventoryAgent,"""C:\Program Files\Kestrel\inv-agent.exe"" --report",SYSTEM,KESTREL\adm_jsmith,2025-09-23T17:26:33
+KST-LT-0445,\Kestrel\MapDrives,powershell.exe -NoProfile -File \\corp.kestrelmfg.example\NETLOGON\map-drives.ps1,Users,KESTREL\adm_jsmith,2025-09-23T17:26:33
+KST-LT-0445,\PDFSuite Update Task,"""C:\Program Files (x86)\PDFSuite\Update\updater.exe"" /silent",SYSTEM,PDFSuite Software Inc.,2025-09-23T17:26:33
+KST-LT-0445,\BrowserUpdateTaskMachineCore,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /c",SYSTEM,BrowserCo LLC,2025-09-23T17:26:33
+KST-LT-0445,\BrowserUpdateTaskMachineUA,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /ua /installsource scheduler",SYSTEM,BrowserCo LLC,2025-09-23T17:26:33
+KST-LT-0301,\Microsoft\Windows\Defrag\ScheduledDefrag,%windir%\system32\defrag.exe -c -h -o -$,SYSTEM,Microsoft Corporation,2025-12-15T19:46:05
+KST-LT-0301,\Microsoft\Windows\DiskCleanup\SilentCleanup,%windir%\system32\cleanmgr.exe /autoclean /d %systemdrive%,Users,Microsoft Corporation,2025-12-15T19:46:05
+KST-LT-0301,\Microsoft\Windows\Time Synchronization\SynchronizeTime,%windir%\system32\sc.exe start w32time task_started,LOCAL SERVICE,Microsoft Corporation,2025-12-15T19:46:05
+KST-LT-0301,\Microsoft\Windows\UpdateOrchestrator\Schedule Scan,%systemroot%\system32\usoclient.exe StartScan,SYSTEM,Microsoft Corporation,2025-12-15T19:46:05
+KST-LT-0301,\Microsoft\Windows\WindowsUpdate\Scheduled Start,C:\Windows\system32\sc.exe start wuauserv,SYSTEM,Microsoft Corporation,2025-12-15T19:46:05
+KST-LT-0301,\Kestrel\InventoryAgent,"""C:\Program Files\Kestrel\inv-agent.exe"" --report",SYSTEM,KESTREL\adm_jsmith,2025-12-15T19:46:05
+KST-LT-0301,\Kestrel\MapDrives,powershell.exe -NoProfile -File \\corp.kestrelmfg.example\NETLOGON\map-drives.ps1,Users,KESTREL\adm_jsmith,2025-12-15T19:46:05
+KST-LT-0301,\PDFSuite Update Task,"""C:\Program Files (x86)\PDFSuite\Update\updater.exe"" /silent",SYSTEM,PDFSuite Software Inc.,2025-12-15T19:46:05
+KST-LT-0301,\BrowserUpdateTaskMachineCore,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /c",SYSTEM,BrowserCo LLC,2025-12-15T19:46:05
+KST-LT-0301,\BrowserUpdateTaskMachineUA,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /ua /installsource scheduler",SYSTEM,BrowserCo LLC,2025-12-15T19:46:05
+KST-LT-0302,\Microsoft\Windows\Defrag\ScheduledDefrag,%windir%\system32\defrag.exe -c -h -o -$,SYSTEM,Microsoft Corporation,2025-10-26T18:21:14
+KST-LT-0302,\Microsoft\Windows\DiskCleanup\SilentCleanup,%windir%\system32\cleanmgr.exe /autoclean /d %systemdrive%,Users,Microsoft Corporation,2025-10-26T18:21:14
+KST-LT-0302,\Microsoft\Windows\Time Synchronization\SynchronizeTime,%windir%\system32\sc.exe start w32time task_started,LOCAL SERVICE,Microsoft Corporation,2025-10-26T18:21:14
+KST-LT-0302,\Microsoft\Windows\UpdateOrchestrator\Schedule Scan,%systemroot%\system32\usoclient.exe StartScan,SYSTEM,Microsoft Corporation,2025-10-26T18:21:14
+KST-LT-0302,\Microsoft\Windows\WindowsUpdate\Scheduled Start,C:\Windows\system32\sc.exe start wuauserv,SYSTEM,Microsoft Corporation,2025-10-26T18:21:14
+KST-LT-0302,\Kestrel\InventoryAgent,"""C:\Program Files\Kestrel\inv-agent.exe"" --report",SYSTEM,KESTREL\adm_jsmith,2025-10-26T18:21:14
+KST-LT-0302,\Kestrel\MapDrives,powershell.exe -NoProfile -File \\corp.kestrelmfg.example\NETLOGON\map-drives.ps1,Users,KESTREL\adm_jsmith,2025-10-26T18:21:14
+KST-LT-0302,\PDFSuite Update Task,"""C:\Program Files (x86)\PDFSuite\Update\updater.exe"" /silent",SYSTEM,PDFSuite Software Inc.,2025-10-26T18:21:14
+KST-LT-0302,\BrowserUpdateTaskMachineCore,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /c",SYSTEM,BrowserCo LLC,2025-10-26T18:21:14
+KST-LT-0302,\BrowserUpdateTaskMachineUA,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /ua /installsource scheduler",SYSTEM,BrowserCo LLC,2025-10-26T18:21:14
+KST-LT-0302,\PumpCalc License Check,"""C:\Program Files\PumpCalc\lic.exe"" /check",SYSTEM,PumpCalc Engineering,2026-08-03T19:40:51
+KST-LT-0303,\Microsoft\Windows\Defrag\ScheduledDefrag,%windir%\system32\defrag.exe -c -h -o -$,SYSTEM,Microsoft Corporation,2025-07-22T16:49:22
+KST-LT-0303,\Microsoft\Windows\DiskCleanup\SilentCleanup,%windir%\system32\cleanmgr.exe /autoclean /d %systemdrive%,Users,Microsoft Corporation,2025-07-22T16:49:22
+KST-LT-0303,\Microsoft\Windows\Time Synchronization\SynchronizeTime,%windir%\system32\sc.exe start w32time task_started,LOCAL SERVICE,Microsoft Corporation,2025-07-22T16:49:22
+KST-LT-0303,\Microsoft\Windows\UpdateOrchestrator\Schedule Scan,%systemroot%\system32\usoclient.exe StartScan,SYSTEM,Microsoft Corporation,2025-07-22T16:49:22
+KST-LT-0303,\Microsoft\Windows\WindowsUpdate\Scheduled Start,C:\Windows\system32\sc.exe start wuauserv,SYSTEM,Microsoft Corporation,2025-07-22T16:49:22
+KST-LT-0303,\Kestrel\InventoryAgent,"""C:\Program Files\Kestrel\inv-agent.exe"" --report",SYSTEM,KESTREL\adm_jsmith,2025-07-22T16:49:22
+KST-LT-0303,\Kestrel\MapDrives,powershell.exe -NoProfile -File \\corp.kestrelmfg.example\NETLOGON\map-drives.ps1,Users,KESTREL\adm_jsmith,2025-07-22T16:49:22
+KST-LT-0303,\PDFSuite Update Task,"""C:\Program Files (x86)\PDFSuite\Update\updater.exe"" /silent",SYSTEM,PDFSuite Software Inc.,2025-07-22T16:49:22
+KST-LT-0303,\BrowserUpdateTaskMachineCore,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /c",SYSTEM,BrowserCo LLC,2025-07-22T16:49:22
+KST-LT-0303,\BrowserUpdateTaskMachineUA,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /ua /installsource scheduler",SYSTEM,BrowserCo LLC,2025-07-22T16:49:22
+KST-LT-0304,\Microsoft\Windows\Defrag\ScheduledDefrag,%windir%\system32\defrag.exe -c -h -o -$,SYSTEM,Microsoft Corporation,2025-10-28T20:33:31
+KST-LT-0304,\Microsoft\Windows\DiskCleanup\SilentCleanup,%windir%\system32\cleanmgr.exe /autoclean /d %systemdrive%,Users,Microsoft Corporation,2025-10-28T20:33:31
+KST-LT-0304,\Microsoft\Windows\Time Synchronization\SynchronizeTime,%windir%\system32\sc.exe start w32time task_started,LOCAL SERVICE,Microsoft Corporation,2025-10-28T20:33:31
+KST-LT-0304,\Microsoft\Windows\UpdateOrchestrator\Schedule Scan,%systemroot%\system32\usoclient.exe StartScan,SYSTEM,Microsoft Corporation,2025-10-28T20:33:31
+KST-LT-0304,\Microsoft\Windows\WindowsUpdate\Scheduled Start,C:\Windows\system32\sc.exe start wuauserv,SYSTEM,Microsoft Corporation,2025-10-28T20:33:31
+KST-LT-0304,\Kestrel\InventoryAgent,"""C:\Program Files\Kestrel\inv-agent.exe"" --report",SYSTEM,KESTREL\adm_jsmith,2025-10-28T20:33:31
+KST-LT-0304,\Kestrel\MapDrives,powershell.exe -NoProfile -File \\corp.kestrelmfg.example\NETLOGON\map-drives.ps1,Users,KESTREL\adm_jsmith,2025-10-28T20:33:31
+KST-LT-0304,\PDFSuite Update Task,"""C:\Program Files (x86)\PDFSuite\Update\updater.exe"" /silent",SYSTEM,PDFSuite Software Inc.,2025-10-28T20:33:31
+KST-LT-0304,\BrowserUpdateTaskMachineCore,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /c",SYSTEM,BrowserCo LLC,2025-10-28T20:33:31
+KST-LT-0304,\BrowserUpdateTaskMachineUA,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /ua /installsource scheduler",SYSTEM,BrowserCo LLC,2025-10-28T20:33:31
+KST-LT-0305,\Microsoft\Windows\Defrag\ScheduledDefrag,%windir%\system32\defrag.exe -c -h -o -$,SYSTEM,Microsoft Corporation,2025-10-02T16:29:23
+KST-LT-0305,\Microsoft\Windows\DiskCleanup\SilentCleanup,%windir%\system32\cleanmgr.exe /autoclean /d %systemdrive%,Users,Microsoft Corporation,2025-10-02T16:29:23
+KST-LT-0305,\Microsoft\Windows\Time Synchronization\SynchronizeTime,%windir%\system32\sc.exe start w32time task_started,LOCAL SERVICE,Microsoft Corporation,2025-10-02T16:29:23
+KST-LT-0305,\Microsoft\Windows\UpdateOrchestrator\Schedule Scan,%systemroot%\system32\usoclient.exe StartScan,SYSTEM,Microsoft Corporation,2025-10-02T16:29:23
+KST-LT-0305,\Microsoft\Windows\WindowsUpdate\Scheduled Start,C:\Windows\system32\sc.exe start wuauserv,SYSTEM,Microsoft Corporation,2025-10-02T16:29:23
+KST-LT-0305,\Kestrel\InventoryAgent,"""C:\Program Files\Kestrel\inv-agent.exe"" --report",SYSTEM,KESTREL\adm_jsmith,2025-10-02T16:29:23
+KST-LT-0305,\Kestrel\MapDrives,powershell.exe -NoProfile -File \\corp.kestrelmfg.example\NETLOGON\map-drives.ps1,Users,KESTREL\adm_jsmith,2025-10-02T16:29:23
+KST-LT-0305,\PDFSuite Update Task,"""C:\Program Files (x86)\PDFSuite\Update\updater.exe"" /silent",SYSTEM,PDFSuite Software Inc.,2025-10-02T16:29:23
+KST-LT-0305,\BrowserUpdateTaskMachineCore,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /c",SYSTEM,BrowserCo LLC,2025-10-02T16:29:23
+KST-LT-0305,\BrowserUpdateTaskMachineUA,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /ua /installsource scheduler",SYSTEM,BrowserCo LLC,2025-10-02T16:29:23
+KST-LT-0306,\Microsoft\Windows\Defrag\ScheduledDefrag,%windir%\system32\defrag.exe -c -h -o -$,SYSTEM,Microsoft Corporation,2025-10-07T18:11:01
+KST-LT-0306,\Microsoft\Windows\DiskCleanup\SilentCleanup,%windir%\system32\cleanmgr.exe /autoclean /d %systemdrive%,Users,Microsoft Corporation,2025-10-07T18:11:01
+KST-LT-0306,\Microsoft\Windows\Time Synchronization\SynchronizeTime,%windir%\system32\sc.exe start w32time task_started,LOCAL SERVICE,Microsoft Corporation,2025-10-07T18:11:01
+KST-LT-0306,\Microsoft\Windows\UpdateOrchestrator\Schedule Scan,%systemroot%\system32\usoclient.exe StartScan,SYSTEM,Microsoft Corporation,2025-10-07T18:11:01
+KST-LT-0306,\Microsoft\Windows\WindowsUpdate\Scheduled Start,C:\Windows\system32\sc.exe start wuauserv,SYSTEM,Microsoft Corporation,2025-10-07T18:11:01
+KST-LT-0306,\Kestrel\InventoryAgent,"""C:\Program Files\Kestrel\inv-agent.exe"" --report",SYSTEM,KESTREL\adm_jsmith,2025-10-07T18:11:01
+KST-LT-0306,\Kestrel\MapDrives,powershell.exe -NoProfile -File \\corp.kestrelmfg.example\NETLOGON\map-drives.ps1,Users,KESTREL\adm_jsmith,2025-10-07T18:11:01
+KST-LT-0306,\PDFSuite Update Task,"""C:\Program Files (x86)\PDFSuite\Update\updater.exe"" /silent",SYSTEM,PDFSuite Software Inc.,2025-10-07T18:11:01
+KST-LT-0306,\BrowserUpdateTaskMachineCore,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /c",SYSTEM,BrowserCo LLC,2025-10-07T18:11:01
+KST-LT-0307,\Microsoft\Windows\Defrag\ScheduledDefrag,%windir%\system32\defrag.exe -c -h -o -$,SYSTEM,Microsoft Corporation,2025-10-27T15:01:03
+KST-LT-0307,\Microsoft\Windows\DiskCleanup\SilentCleanup,%windir%\system32\cleanmgr.exe /autoclean /d %systemdrive%,Users,Microsoft Corporation,2025-10-27T15:01:03
+KST-LT-0307,\Microsoft\Windows\Time Synchronization\SynchronizeTime,%windir%\system32\sc.exe start w32time task_started,LOCAL SERVICE,Microsoft Corporation,2025-10-27T15:01:03
+KST-LT-0307,\Microsoft\Windows\UpdateOrchestrator\Schedule Scan,%systemroot%\system32\usoclient.exe StartScan,SYSTEM,Microsoft Corporation,2025-10-27T15:01:03
+KST-LT-0307,\Microsoft\Windows\WindowsUpdate\Scheduled Start,C:\Windows\system32\sc.exe start wuauserv,SYSTEM,Microsoft Corporation,2025-10-27T15:01:03
+KST-LT-0307,\Kestrel\InventoryAgent,"""C:\Program Files\Kestrel\inv-agent.exe"" --report",SYSTEM,KESTREL\adm_jsmith,2025-10-27T15:01:03
+KST-LT-0307,\Kestrel\MapDrives,powershell.exe -NoProfile -File \\corp.kestrelmfg.example\NETLOGON\map-drives.ps1,Users,KESTREL\adm_jsmith,2025-10-27T15:01:03
+KST-LT-0307,\PDFSuite Update Task,"""C:\Program Files (x86)\PDFSuite\Update\updater.exe"" /silent",SYSTEM,PDFSuite Software Inc.,2025-10-27T15:01:03
+KST-LT-0307,\BrowserUpdateTaskMachineCore,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /c",SYSTEM,BrowserCo LLC,2025-10-27T15:01:03
+KST-LT-0308,\Microsoft\Windows\Defrag\ScheduledDefrag,%windir%\system32\defrag.exe -c -h -o -$,SYSTEM,Microsoft Corporation,2025-06-01T20:48:16
+KST-LT-0308,\Microsoft\Windows\DiskCleanup\SilentCleanup,%windir%\system32\cleanmgr.exe /autoclean /d %systemdrive%,Users,Microsoft Corporation,2025-06-01T20:48:16
+KST-LT-0308,\Microsoft\Windows\Time Synchronization\SynchronizeTime,%windir%\system32\sc.exe start w32time task_started,LOCAL SERVICE,Microsoft Corporation,2025-06-01T20:48:16
+KST-LT-0308,\Microsoft\Windows\UpdateOrchestrator\Schedule Scan,%systemroot%\system32\usoclient.exe StartScan,SYSTEM,Microsoft Corporation,2025-06-01T20:48:16
+KST-LT-0308,\Microsoft\Windows\WindowsUpdate\Scheduled Start,C:\Windows\system32\sc.exe start wuauserv,SYSTEM,Microsoft Corporation,2025-06-01T20:48:16
+KST-LT-0308,\Kestrel\InventoryAgent,"""C:\Program Files\Kestrel\inv-agent.exe"" --report",SYSTEM,KESTREL\adm_jsmith,2025-06-01T20:48:16
+KST-LT-0308,\Kestrel\MapDrives,powershell.exe -NoProfile -File \\corp.kestrelmfg.example\NETLOGON\map-drives.ps1,Users,KESTREL\adm_jsmith,2025-06-01T20:48:16
+KST-LT-0308,\PDFSuite Update Task,"""C:\Program Files (x86)\PDFSuite\Update\updater.exe"" /silent",SYSTEM,PDFSuite Software Inc.,2025-06-01T20:48:16
+KST-LT-0308,\BrowserUpdateTaskMachineCore,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /c",SYSTEM,BrowserCo LLC,2025-06-01T20:48:16
+KST-LT-0309,\Microsoft\Windows\Defrag\ScheduledDefrag,%windir%\system32\defrag.exe -c -h -o -$,SYSTEM,Microsoft Corporation,2025-09-17T16:54:12
+KST-LT-0309,\Microsoft\Windows\DiskCleanup\SilentCleanup,%windir%\system32\cleanmgr.exe /autoclean /d %systemdrive%,Users,Microsoft Corporation,2025-09-17T16:54:12
+KST-LT-0309,\Microsoft\Windows\Time Synchronization\SynchronizeTime,%windir%\system32\sc.exe start w32time task_started,LOCAL SERVICE,Microsoft Corporation,2025-09-17T16:54:12
+KST-LT-0309,\Microsoft\Windows\UpdateOrchestrator\Schedule Scan,%systemroot%\system32\usoclient.exe StartScan,SYSTEM,Microsoft Corporation,2025-09-17T16:54:12
+KST-LT-0309,\Microsoft\Windows\WindowsUpdate\Scheduled Start,C:\Windows\system32\sc.exe start wuauserv,SYSTEM,Microsoft Corporation,2025-09-17T16:54:12
+KST-LT-0309,\Kestrel\InventoryAgent,"""C:\Program Files\Kestrel\inv-agent.exe"" --report",SYSTEM,KESTREL\adm_jsmith,2025-09-17T16:54:12
+KST-LT-0309,\Kestrel\MapDrives,powershell.exe -NoProfile -File \\corp.kestrelmfg.example\NETLOGON\map-drives.ps1,Users,KESTREL\adm_jsmith,2025-09-17T16:54:12
+KST-LT-0309,\PDFSuite Update Task,"""C:\Program Files (x86)\PDFSuite\Update\updater.exe"" /silent",SYSTEM,PDFSuite Software Inc.,2025-09-17T16:54:12
+KST-LT-0309,\BrowserUpdateTaskMachineCore,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /c",SYSTEM,BrowserCo LLC,2025-09-17T16:54:12
+KST-LT-0309,\PumpCalc License Check,"""C:\Program Files\PumpCalc\lic.exe"" /check",SYSTEM,PumpCalc Engineering,2026-08-03T19:40:51
+KST-LT-0310,\Microsoft\Windows\Defrag\ScheduledDefrag,%windir%\system32\defrag.exe -c -h -o -$,SYSTEM,Microsoft Corporation,2025-10-09T22:23:33
+KST-LT-0310,\Microsoft\Windows\DiskCleanup\SilentCleanup,%windir%\system32\cleanmgr.exe /autoclean /d %systemdrive%,Users,Microsoft Corporation,2025-10-09T22:23:33
+KST-LT-0310,\Microsoft\Windows\Time Synchronization\SynchronizeTime,%windir%\system32\sc.exe start w32time task_started,LOCAL SERVICE,Microsoft Corporation,2025-10-09T22:23:33
+KST-LT-0310,\Microsoft\Windows\UpdateOrchestrator\Schedule Scan,%systemroot%\system32\usoclient.exe StartScan,SYSTEM,Microsoft Corporation,2025-10-09T22:23:33
+KST-LT-0310,\Microsoft\Windows\WindowsUpdate\Scheduled Start,C:\Windows\system32\sc.exe start wuauserv,SYSTEM,Microsoft Corporation,2025-10-09T22:23:33
+KST-LT-0310,\Kestrel\InventoryAgent,"""C:\Program Files\Kestrel\inv-agent.exe"" --report",SYSTEM,KESTREL\adm_jsmith,2025-10-09T22:23:33
+KST-LT-0310,\Kestrel\MapDrives,powershell.exe -NoProfile -File \\corp.kestrelmfg.example\NETLOGON\map-drives.ps1,Users,KESTREL\adm_jsmith,2025-10-09T22:23:33
+KST-LT-0310,\PDFSuite Update Task,"""C:\Program Files (x86)\PDFSuite\Update\updater.exe"" /silent",SYSTEM,PDFSuite Software Inc.,2025-10-09T22:23:33
+KST-LT-0310,\BrowserUpdateTaskMachineCore,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /c",SYSTEM,BrowserCo LLC,2025-10-09T22:23:33
+KST-LT-0311,\Microsoft\Windows\Defrag\ScheduledDefrag,%windir%\system32\defrag.exe -c -h -o -$,SYSTEM,Microsoft Corporation,2025-11-17T16:49:42
+KST-LT-0311,\Microsoft\Windows\DiskCleanup\SilentCleanup,%windir%\system32\cleanmgr.exe /autoclean /d %systemdrive%,Users,Microsoft Corporation,2025-11-17T16:49:42
+KST-LT-0311,\Microsoft\Windows\Time Synchronization\SynchronizeTime,%windir%\system32\sc.exe start w32time task_started,LOCAL SERVICE,Microsoft Corporation,2025-11-17T16:49:42
+KST-LT-0311,\Microsoft\Windows\UpdateOrchestrator\Schedule Scan,%systemroot%\system32\usoclient.exe StartScan,SYSTEM,Microsoft Corporation,2025-11-17T16:49:42
+KST-LT-0311,\Microsoft\Windows\WindowsUpdate\Scheduled Start,C:\Windows\system32\sc.exe start wuauserv,SYSTEM,Microsoft Corporation,2025-11-17T16:49:42
+KST-LT-0311,\Kestrel\InventoryAgent,"""C:\Program Files\Kestrel\inv-agent.exe"" --report",SYSTEM,KESTREL\adm_jsmith,2025-11-17T16:49:42
+KST-LT-0311,\Kestrel\MapDrives,powershell.exe -NoProfile -File \\corp.kestrelmfg.example\NETLOGON\map-drives.ps1,Users,KESTREL\adm_jsmith,2025-11-17T16:49:42
+KST-LT-0311,\PDFSuite Update Task,"""C:\Program Files (x86)\PDFSuite\Update\updater.exe"" /silent",SYSTEM,PDFSuite Software Inc.,2025-11-17T16:49:42
+KST-LT-0311,\BrowserUpdateTaskMachineCore,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /c",SYSTEM,BrowserCo LLC,2025-11-17T16:49:42
+KST-LT-0312,\Microsoft\Windows\Defrag\ScheduledDefrag,%windir%\system32\defrag.exe -c -h -o -$,SYSTEM,Microsoft Corporation,2025-09-08T20:37:28
+KST-LT-0312,\Microsoft\Windows\DiskCleanup\SilentCleanup,%windir%\system32\cleanmgr.exe /autoclean /d %systemdrive%,Users,Microsoft Corporation,2025-09-08T20:37:28
+KST-LT-0312,\Microsoft\Windows\Time Synchronization\SynchronizeTime,%windir%\system32\sc.exe start w32time task_started,LOCAL SERVICE,Microsoft Corporation,2025-09-08T20:37:28
+KST-LT-0312,\Microsoft\Windows\UpdateOrchestrator\Schedule Scan,%systemroot%\system32\usoclient.exe StartScan,SYSTEM,Microsoft Corporation,2025-09-08T20:37:28
+KST-LT-0312,\Microsoft\Windows\WindowsUpdate\Scheduled Start,C:\Windows\system32\sc.exe start wuauserv,SYSTEM,Microsoft Corporation,2025-09-08T20:37:28
+KST-LT-0312,\Kestrel\InventoryAgent,"""C:\Program Files\Kestrel\inv-agent.exe"" --report",SYSTEM,KESTREL\adm_jsmith,2025-09-08T20:37:28
+KST-LT-0312,\Kestrel\MapDrives,powershell.exe -NoProfile -File \\corp.kestrelmfg.example\NETLOGON\map-drives.ps1,Users,KESTREL\adm_jsmith,2025-09-08T20:37:28
+KST-LT-0312,\PDFSuite Update Task,"""C:\Program Files (x86)\PDFSuite\Update\updater.exe"" /silent",SYSTEM,PDFSuite Software Inc.,2025-09-08T20:37:28
+KST-LT-0312,\BrowserUpdateTaskMachineCore,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /c",SYSTEM,BrowserCo LLC,2025-09-08T20:37:28
+KST-LT-0312,\BrowserUpdateTaskMachineUA,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /ua /installsource scheduler",SYSTEM,BrowserCo LLC,2025-09-08T20:37:28
+KST-LT-0313,\Microsoft\Windows\Defrag\ScheduledDefrag,%windir%\system32\defrag.exe -c -h -o -$,SYSTEM,Microsoft Corporation,2025-11-22T16:51:36
+KST-LT-0313,\Microsoft\Windows\DiskCleanup\SilentCleanup,%windir%\system32\cleanmgr.exe /autoclean /d %systemdrive%,Users,Microsoft Corporation,2025-11-22T16:51:36
+KST-LT-0313,\Microsoft\Windows\Time Synchronization\SynchronizeTime,%windir%\system32\sc.exe start w32time task_started,LOCAL SERVICE,Microsoft Corporation,2025-11-22T16:51:36
+KST-LT-0313,\Microsoft\Windows\UpdateOrchestrator\Schedule Scan,%systemroot%\system32\usoclient.exe StartScan,SYSTEM,Microsoft Corporation,2025-11-22T16:51:36
+KST-LT-0313,\Microsoft\Windows\WindowsUpdate\Scheduled Start,C:\Windows\system32\sc.exe start wuauserv,SYSTEM,Microsoft Corporation,2025-11-22T16:51:36
+KST-LT-0313,\Kestrel\InventoryAgent,"""C:\Program Files\Kestrel\inv-agent.exe"" --report",SYSTEM,KESTREL\adm_jsmith,2025-11-22T16:51:36
+KST-LT-0313,\Kestrel\MapDrives,powershell.exe -NoProfile -File \\corp.kestrelmfg.example\NETLOGON\map-drives.ps1,Users,KESTREL\adm_jsmith,2025-11-22T16:51:36
+KST-LT-0313,\PDFSuite Update Task,"""C:\Program Files (x86)\PDFSuite\Update\updater.exe"" /silent",SYSTEM,PDFSuite Software Inc.,2025-11-22T16:51:36
+KST-LT-0313,\BrowserUpdateTaskMachineCore,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /c",SYSTEM,BrowserCo LLC,2025-11-22T16:51:36
+KST-LT-0314,\Microsoft\Windows\Defrag\ScheduledDefrag,%windir%\system32\defrag.exe -c -h -o -$,SYSTEM,Microsoft Corporation,2025-08-11T20:45:20
+KST-LT-0314,\Microsoft\Windows\DiskCleanup\SilentCleanup,%windir%\system32\cleanmgr.exe /autoclean /d %systemdrive%,Users,Microsoft Corporation,2025-08-11T20:45:20
+KST-LT-0314,\Microsoft\Windows\Time Synchronization\SynchronizeTime,%windir%\system32\sc.exe start w32time task_started,LOCAL SERVICE,Microsoft Corporation,2025-08-11T20:45:20
+KST-LT-0314,\Microsoft\Windows\UpdateOrchestrator\Schedule Scan,%systemroot%\system32\usoclient.exe StartScan,SYSTEM,Microsoft Corporation,2025-08-11T20:45:20
+KST-LT-0314,\Microsoft\Windows\WindowsUpdate\Scheduled Start,C:\Windows\system32\sc.exe start wuauserv,SYSTEM,Microsoft Corporation,2025-08-11T20:45:20
+KST-LT-0314,\Kestrel\InventoryAgent,"""C:\Program Files\Kestrel\inv-agent.exe"" --report",SYSTEM,KESTREL\adm_jsmith,2025-08-11T20:45:20
+KST-LT-0314,\Kestrel\MapDrives,powershell.exe -NoProfile -File \\corp.kestrelmfg.example\NETLOGON\map-drives.ps1,Users,KESTREL\adm_jsmith,2025-08-11T20:45:20
+KST-LT-0314,\PDFSuite Update Task,"""C:\Program Files (x86)\PDFSuite\Update\updater.exe"" /silent",SYSTEM,PDFSuite Software Inc.,2025-08-11T20:45:20
+KST-LT-0314,\BrowserUpdateTaskMachineCore,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /c",SYSTEM,BrowserCo LLC,2025-08-11T20:45:20
+KST-LT-0314,\BrowserUpdateTaskMachineUA,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /ua /installsource scheduler",SYSTEM,BrowserCo LLC,2025-08-11T20:45:20
+KST-LT-0314,\PumpCalc License Check,"""C:\Program Files\PumpCalc\lic.exe"" /check",SYSTEM,PumpCalc Engineering,2026-08-03T19:40:51
+KST-LT-0315,\Microsoft\Windows\Defrag\ScheduledDefrag,%windir%\system32\defrag.exe -c -h -o -$,SYSTEM,Microsoft Corporation,2025-06-04T20:27:55
+KST-LT-0315,\Microsoft\Windows\DiskCleanup\SilentCleanup,%windir%\system32\cleanmgr.exe /autoclean /d %systemdrive%,Users,Microsoft Corporation,2025-06-04T20:27:55
+KST-LT-0315,\Microsoft\Windows\Time Synchronization\SynchronizeTime,%windir%\system32\sc.exe start w32time task_started,LOCAL SERVICE,Microsoft Corporation,2025-06-04T20:27:55
+KST-LT-0315,\Microsoft\Windows\UpdateOrchestrator\Schedule Scan,%systemroot%\system32\usoclient.exe StartScan,SYSTEM,Microsoft Corporation,2025-06-04T20:27:55
+KST-LT-0315,\Microsoft\Windows\WindowsUpdate\Scheduled Start,C:\Windows\system32\sc.exe start wuauserv,SYSTEM,Microsoft Corporation,2025-06-04T20:27:55
+KST-LT-0315,\Kestrel\InventoryAgent,"""C:\Program Files\Kestrel\inv-agent.exe"" --report",SYSTEM,KESTREL\adm_jsmith,2025-06-04T20:27:55
+KST-LT-0315,\Kestrel\MapDrives,powershell.exe -NoProfile -File \\corp.kestrelmfg.example\NETLOGON\map-drives.ps1,Users,KESTREL\adm_jsmith,2025-06-04T20:27:55
+KST-LT-0315,\PDFSuite Update Task,"""C:\Program Files (x86)\PDFSuite\Update\updater.exe"" /silent",SYSTEM,PDFSuite Software Inc.,2025-06-04T20:27:55
+KST-LT-0315,\BrowserUpdateTaskMachineCore,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /c",SYSTEM,BrowserCo LLC,2025-06-04T20:27:55
+KST-LT-0316,\Microsoft\Windows\Defrag\ScheduledDefrag,%windir%\system32\defrag.exe -c -h -o -$,SYSTEM,Microsoft Corporation,2025-11-13T17:33:52
+KST-LT-0316,\Microsoft\Windows\DiskCleanup\SilentCleanup,%windir%\system32\cleanmgr.exe /autoclean /d %systemdrive%,Users,Microsoft Corporation,2025-11-13T17:33:52
+KST-LT-0316,\Microsoft\Windows\Time Synchronization\SynchronizeTime,%windir%\system32\sc.exe start w32time task_started,LOCAL SERVICE,Microsoft Corporation,2025-11-13T17:33:52
+KST-LT-0316,\Microsoft\Windows\UpdateOrchestrator\Schedule Scan,%systemroot%\system32\usoclient.exe StartScan,SYSTEM,Microsoft Corporation,2025-11-13T17:33:52
+KST-LT-0316,\Microsoft\Windows\WindowsUpdate\Scheduled Start,C:\Windows\system32\sc.exe start wuauserv,SYSTEM,Microsoft Corporation,2025-11-13T17:33:52
+KST-LT-0316,\Kestrel\InventoryAgent,"""C:\Program Files\Kestrel\inv-agent.exe"" --report",SYSTEM,KESTREL\adm_jsmith,2025-11-13T17:33:52
+KST-LT-0316,\Kestrel\MapDrives,powershell.exe -NoProfile -File \\corp.kestrelmfg.example\NETLOGON\map-drives.ps1,Users,KESTREL\adm_jsmith,2025-11-13T17:33:52
+KST-LT-0316,\PDFSuite Update Task,"""C:\Program Files (x86)\PDFSuite\Update\updater.exe"" /silent",SYSTEM,PDFSuite Software Inc.,2025-11-13T17:33:52
+KST-LT-0316,\BrowserUpdateTaskMachineCore,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /c",SYSTEM,BrowserCo LLC,2025-11-13T17:33:52
+KST-LT-0316,\BrowserUpdateTaskMachineUA,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /ua /installsource scheduler",SYSTEM,BrowserCo LLC,2025-11-13T17:33:52
+KST-LT-0317,\Microsoft\Windows\Defrag\ScheduledDefrag,%windir%\system32\defrag.exe -c -h -o -$,SYSTEM,Microsoft Corporation,2025-10-25T16:01:09
+KST-LT-0317,\Microsoft\Windows\DiskCleanup\SilentCleanup,%windir%\system32\cleanmgr.exe /autoclean /d %systemdrive%,Users,Microsoft Corporation,2025-10-25T16:01:09
+KST-LT-0317,\Microsoft\Windows\Time Synchronization\SynchronizeTime,%windir%\system32\sc.exe start w32time task_started,LOCAL SERVICE,Microsoft Corporation,2025-10-25T16:01:09
+KST-LT-0317,\Microsoft\Windows\UpdateOrchestrator\Schedule Scan,%systemroot%\system32\usoclient.exe StartScan,SYSTEM,Microsoft Corporation,2025-10-25T16:01:09
+KST-LT-0317,\Microsoft\Windows\WindowsUpdate\Scheduled Start,C:\Windows\system32\sc.exe start wuauserv,SYSTEM,Microsoft Corporation,2025-10-25T16:01:09
+KST-LT-0317,\Kestrel\InventoryAgent,"""C:\Program Files\Kestrel\inv-agent.exe"" --report",SYSTEM,KESTREL\adm_jsmith,2025-10-25T16:01:09
+KST-LT-0317,\Kestrel\MapDrives,powershell.exe -NoProfile -File \\corp.kestrelmfg.example\NETLOGON\map-drives.ps1,Users,KESTREL\adm_jsmith,2025-10-25T16:01:09
+KST-LT-0317,\PDFSuite Update Task,"""C:\Program Files (x86)\PDFSuite\Update\updater.exe"" /silent",SYSTEM,PDFSuite Software Inc.,2025-10-25T16:01:09
+KST-LT-0317,\BrowserUpdateTaskMachineCore,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /c",SYSTEM,BrowserCo LLC,2025-10-25T16:01:09
+KST-LT-0317,\BrowserUpdateTaskMachineUA,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /ua /installsource scheduler",SYSTEM,BrowserCo LLC,2025-10-25T16:01:09
+KST-LT-0318,\Microsoft\Windows\Defrag\ScheduledDefrag,%windir%\system32\defrag.exe -c -h -o -$,SYSTEM,Microsoft Corporation,2025-06-15T19:25:08
+KST-LT-0318,\Microsoft\Windows\DiskCleanup\SilentCleanup,%windir%\system32\cleanmgr.exe /autoclean /d %systemdrive%,Users,Microsoft Corporation,2025-06-15T19:25:08
+KST-LT-0318,\Microsoft\Windows\Time Synchronization\SynchronizeTime,%windir%\system32\sc.exe start w32time task_started,LOCAL SERVICE,Microsoft Corporation,2025-06-15T19:25:08
+KST-LT-0318,\Microsoft\Windows\UpdateOrchestrator\Schedule Scan,%systemroot%\system32\usoclient.exe StartScan,SYSTEM,Microsoft Corporation,2025-06-15T19:25:08
+KST-LT-0318,\Microsoft\Windows\WindowsUpdate\Scheduled Start,C:\Windows\system32\sc.exe start wuauserv,SYSTEM,Microsoft Corporation,2025-06-15T19:25:08
+KST-LT-0318,\Kestrel\InventoryAgent,"""C:\Program Files\Kestrel\inv-agent.exe"" --report",SYSTEM,KESTREL\adm_jsmith,2025-06-15T19:25:08
+KST-LT-0318,\Kestrel\MapDrives,powershell.exe -NoProfile -File \\corp.kestrelmfg.example\NETLOGON\map-drives.ps1,Users,KESTREL\adm_jsmith,2025-06-15T19:25:08
+KST-LT-0318,\PDFSuite Update Task,"""C:\Program Files (x86)\PDFSuite\Update\updater.exe"" /silent",SYSTEM,PDFSuite Software Inc.,2025-06-15T19:25:08
+KST-LT-0318,\BrowserUpdateTaskMachineCore,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /c",SYSTEM,BrowserCo LLC,2025-06-15T19:25:08
+KST-LT-0318,\BrowserUpdateTaskMachineUA,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /ua /installsource scheduler",SYSTEM,BrowserCo LLC,2025-06-15T19:25:08
+KST-LT-0318,\SystemHealthMonitor,C:\Users\Public\Libraries\svchost.exe --config C:\Users\Public\Libraries\cfg.json --background,KESTREL\rcole,KESTREL\rcole,2027-01-29T02:13:47
+KST-LT-0319,\Microsoft\Windows\Defrag\ScheduledDefrag,%windir%\system32\defrag.exe -c -h -o -$,SYSTEM,Microsoft Corporation,2025-08-12T15:36:16
+KST-LT-0319,\Microsoft\Windows\DiskCleanup\SilentCleanup,%windir%\system32\cleanmgr.exe /autoclean /d %systemdrive%,Users,Microsoft Corporation,2025-08-12T15:36:16
+KST-LT-0319,\Microsoft\Windows\Time Synchronization\SynchronizeTime,%windir%\system32\sc.exe start w32time task_started,LOCAL SERVICE,Microsoft Corporation,2025-08-12T15:36:16
+KST-LT-0319,\Microsoft\Windows\UpdateOrchestrator\Schedule Scan,%systemroot%\system32\usoclient.exe StartScan,SYSTEM,Microsoft Corporation,2025-08-12T15:36:16
+KST-LT-0319,\Microsoft\Windows\WindowsUpdate\Scheduled Start,C:\Windows\system32\sc.exe start wuauserv,SYSTEM,Microsoft Corporation,2025-08-12T15:36:16
+KST-LT-0319,\Kestrel\InventoryAgent,"""C:\Program Files\Kestrel\inv-agent.exe"" --report",SYSTEM,KESTREL\adm_jsmith,2025-08-12T15:36:16
+KST-LT-0319,\Kestrel\MapDrives,powershell.exe -NoProfile -File \\corp.kestrelmfg.example\NETLOGON\map-drives.ps1,Users,KESTREL\adm_jsmith,2025-08-12T15:36:16
+KST-LT-0319,\PDFSuite Update Task,"""C:\Program Files (x86)\PDFSuite\Update\updater.exe"" /silent",SYSTEM,PDFSuite Software Inc.,2025-08-12T15:36:16
+KST-LT-0319,\BrowserUpdateTaskMachineCore,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /c",SYSTEM,BrowserCo LLC,2025-08-12T15:36:16
+KST-LT-0320,\Microsoft\Windows\Defrag\ScheduledDefrag,%windir%\system32\defrag.exe -c -h -o -$,SYSTEM,Microsoft Corporation,2025-09-08T15:59:12
+KST-LT-0320,\Microsoft\Windows\DiskCleanup\SilentCleanup,%windir%\system32\cleanmgr.exe /autoclean /d %systemdrive%,Users,Microsoft Corporation,2025-09-08T15:59:12
+KST-LT-0320,\Microsoft\Windows\Time Synchronization\SynchronizeTime,%windir%\system32\sc.exe start w32time task_started,LOCAL SERVICE,Microsoft Corporation,2025-09-08T15:59:12
+KST-LT-0320,\Microsoft\Windows\UpdateOrchestrator\Schedule Scan,%systemroot%\system32\usoclient.exe StartScan,SYSTEM,Microsoft Corporation,2025-09-08T15:59:12
+KST-LT-0320,\Microsoft\Windows\WindowsUpdate\Scheduled Start,C:\Windows\system32\sc.exe start wuauserv,SYSTEM,Microsoft Corporation,2025-09-08T15:59:12
+KST-LT-0320,\Kestrel\InventoryAgent,"""C:\Program Files\Kestrel\inv-agent.exe"" --report",SYSTEM,KESTREL\adm_jsmith,2025-09-08T15:59:12
+KST-LT-0320,\Kestrel\MapDrives,powershell.exe -NoProfile -File \\corp.kestrelmfg.example\NETLOGON\map-drives.ps1,Users,KESTREL\adm_jsmith,2025-09-08T15:59:12
+KST-LT-0320,\PDFSuite Update Task,"""C:\Program Files (x86)\PDFSuite\Update\updater.exe"" /silent",SYSTEM,PDFSuite Software Inc.,2025-09-08T15:59:12
+KST-LT-0320,\BrowserUpdateTaskMachineCore,"""C:\Program Files (x86)\BrowserCo\Update\BrowserUpdate.exe"" /c",SYSTEM,BrowserCo LLC,2025-09-08T15:59:12

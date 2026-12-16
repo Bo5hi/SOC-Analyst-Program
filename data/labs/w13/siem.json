@@ -1,0 +1,10 @@
+{
+  "events": {
+    "KST-ENG-WS-012_EvtxECmd_Output.csv": { "index": "forensics", "sourcetype": "evtxecmd", "timeField": "TimeCreated", "hostField": "Computer", "format": "csv" },
+    "KST-ENG-WS-012_PECmd_Output.csv": { "index": "forensics", "sourcetype": "pecmd", "timeField": "LastRun", "host": "KST-ENG-WS-012", "format": "csv" },
+    "KST-ENG-WS-012_MFTECmd_MFT_Output.csv": { "index": "forensics", "sourcetype": "mftecmd", "timeField": "Created0x10", "host": "KST-ENG-WS-012", "format": "csv" },
+    "KST-ENG-WS-012_Amcache_UnassociatedFileEntries.csv": { "index": "forensics", "sourcetype": "amcacheparser", "timeField": "FileKeyLastWriteTimestamp", "host": "KST-ENG-WS-012", "format": "csv" },
+    "kst-servers-winevent-2027-04-06.csv": { "index": "wineventlog", "sourcetype": "WinEventLog", "timeField": "TimeCreated", "hostField": "Computer", "format": "csv" },
+    "kst-perimeter-fw-2027-04-06.csv": { "index": "network", "sourcetype": "pan:traffic", "timeField": "time_utc", "host": "KST-PA-EDGE-01", "format": "csv" }
+  }
+}

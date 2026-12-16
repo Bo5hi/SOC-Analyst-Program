@@ -1,0 +1,13 @@
+{
+  "events": {
+    "kst-proxy-2027-04-12.csv": { "index": "proxy", "sourcetype": "kestrel:proxy", "timeField": "time_utc", "host": "kst-webproxy", "format": "csv" },
+    "kst-fs-01-5145-2027-04-13.csv": { "index": "wineventlog", "sourcetype": "WinEventLog:Security", "timeField": "TimeCreatedUTC", "hostField": "Computer", "format": "csv" },
+    "kst-casb-2027-04-13.csv": { "index": "casb", "sourcetype": "kestrel:casb", "timeField": "time_utc", "host": "casb", "format": "csv" },
+    "kst-m365-audit-2027-04-12_13.csv": { "index": "cloud", "sourcetype": "o365:management:activity", "timeField": "CreationTime", "host": "kestrelmfg.onmicrosoft.com", "format": "csv" },
+    "kst-vpn-01-securegate-2027-04-13_14.jsonl": { "index": "dmz", "sourcetype": "securegate", "timeField": "time", "host": "KST-VPN-01", "format": "jsonl" },
+    "kst-portal-app-2027-04-15.jsonl": { "index": "portal", "sourcetype": "portal_app", "timeField": "time", "hostField": "app_server", "format": "jsonl" },
+    "kst-portal-waf-2027-04-15.jsonl": { "index": "aws", "sourcetype": "aws:waf", "timeField": "time", "host": "kst-portal-acl", "format": "jsonl" },
+    "kst-portal-cloudwatch-2027-04-15.csv": { "index": "aws", "sourcetype": "aws:cloudwatch", "timeField": "time_utc", "hostField": "load_balancer", "format": "csv" }
+  },
+  "lookups": {}
+}

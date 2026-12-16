@@ -1,0 +1,16 @@
+{"seq":1,"ts":"2027-03-16T14:00:02Z","req":"GET /v1/ip/198.51.100.47","status":200,"body":{"score":92,"verdict":"malicious"}}
+{"seq":2,"ts":"2027-03-16T14:00:03Z","req":"GET /v1/ip/203.0.113.88","status":200,"body":{"score":71,"verdict":"malicious"}}
+{"seq":3,"ts":"2027-03-16T14:00:05Z","req":"GET /v1/ip/203.0.113.89","status":200,"body":{"score":35,"verdict":"suspicious"}}
+{"seq":4,"ts":"2027-03-16T14:00:06Z","req":"GET /v1/ip/192.0.2.15","status":200,"body":{"score":12,"verdict":"low"}}
+{"seq":5,"ts":"2027-03-16T14:00:08Z","req":"GET /v1/ip/192.0.2.16","status":429,"retry_after":52,"body":{"error":"rate limit exceeded"}}
+{"seq":6,"ts":"2027-03-16T14:01:00Z","req":"GET /v1/ip/192.0.2.16","status":200,"body":{"score":64,"verdict":"suspicious"}}
+{"seq":7,"ts":"2027-03-16T14:01:01Z","req":"GET /v1/domain/cdn-update.test","status":200,"body":{"score":88,"verdict":"malicious"}}
+{"seq":8,"ts":"2027-03-16T14:01:02Z","req":"GET /v1/domain/login.vendor-payments.example","status":200,"body":{"score":95,"verdict":"malicious"}}
+{"seq":9,"ts":"2027-03-16T14:01:03Z","req":"GET /v1/file/3f8749daf6281794d5eba15bbbd12af0fa4ad8264799124aa876121a270f619f","status":200,"body":{"score":90,"verdict":"malicious"}}
+{"seq":10,"ts":"2027-03-16T14:01:04Z","req":"GET /v1/file/189337c837a5a8b6094435fabc418e4e91d81f0e812e9fc59365ae020503a55a","status":429,"retry_after":56,"body":{"error":"rate limit exceeded"}}
+{"seq":11,"ts":"2027-03-16T14:02:00Z","req":"GET /v1/file/189337c837a5a8b6094435fabc418e4e91d81f0e812e9fc59365ae020503a55a","status":404,"body":{"error":"not found"}}
+{"seq":12,"ts":"2027-03-16T14:02:01Z","req":"GET /v1/pdns/login.vendor-payments.example","status":403,"body":{"error":"your plan does not include this endpoint"}}
+{"seq":13,"ts":"2027-03-16T14:02:02Z","req":"GET /v1/whois/cdn-update.test","status":200,"body":{"created":"2027-03-06","registrar":"Example Registrar LLC"}}
+{"seq":14,"ts":"2027-03-16T14:02:03Z","req":"GET /v1/whois/vendor-payments.example","status":200,"body":{"created":"2026-11-02","registrar":"Example Registrar LLC"}}
+{"seq":15,"ts":"2027-03-16T14:02:05Z","req":"GET /v1/file/0b158d27cac7c83df70e60508f5c820cfe67308de23cff05bd8aaf7323c66442","status":429,"retry_after":55,"body":{"error":"rate limit exceeded"}}
+{"seq":16,"ts":"2027-03-16T14:03:00Z","req":"GET /v1/file/0b158d27cac7c83df70e60508f5c820cfe67308de23cff05bd8aaf7323c66442","status":429,"retry_after":60,"body":{"error":"rate limit exceeded"}}

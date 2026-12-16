@@ -1,0 +1,129 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:06.465
+Forensics asks two questions. What exactly happened, and can you prove it?
+
+2
+00:00:06.815 --> 00:00:12.155
+You may never testify in court. But handle every piece of evidence as if you will.
+
+3
+00:00:12.855 --> 00:00:21.550
+RFC 3227 gives you the rule: collect from the most volatile evidence to the least, because volatile evidence disappears first.
+
+4
+00:00:21.900 --> 00:00:30.475
+At the top, registers and cache. Then the routing table, ARP cache, process table, kernel statistics, and memory.
+
+5
+00:00:30.825 --> 00:00:36.475
+Then temporary file systems, then disk, then remote logging and monitoring data.
+
+6
+00:00:36.825 --> 00:00:42.370
+Last come physical configuration and network topology, and finally archival media.
+
+7
+00:00:43.070 --> 00:00:52.940
+In practice you can't capture CPU registers. So for a SOC analyst, memory comes first, with its running processes and network connections.
+
+8
+00:00:53.290 --> 00:01:03.890
+Then fast-changing disk artifacts, a full disk image, and remote logs. Those are usually safe in the SIEM, but check retention. Backups go last.
+
+9
+00:01:04.240 --> 00:01:11.290
+While you work, use your own trusted tools, change as little as you can, and write down every action with the time.
+
+10
+00:01:11.640 --> 00:01:19.130
+And don't shut it down early. Power off and memory's gone, and an encrypted disk without its recovery key is just noise.
+
+11
+00:01:19.830 --> 00:01:28.945
+Next, chain of custody. It's the unbroken record of who had the evidence, when, where, and why, from collection to final disposition.
+
+12
+00:01:29.295 --> 00:01:37.120
+The transfer log reads like a relay. Whoever receives it in one row releases it in the next, and the times always move forward.
+
+13
+00:01:37.470 --> 00:01:46.395
+A missing signature, a gap, or a time that goes backwards is a break. Explain it in writing, or the evidence may be excluded or given less weight.
+
+14
+00:01:47.095 --> 00:01:56.985
+Hashing is how you prove nothing changed. Hash at acquisition, at every transfer, and before analysis. Matching values mean untouched evidence.
+
+15
+00:01:57.335 --> 00:02:06.900
+Here's a check that catches real mistakes: count the characters. SHA-256 is 64. If you see 40, that's really SHA-1.
+
+16
+00:02:07.250 --> 00:02:15.115
+Just plugging a disk into Windows can change it. So physical drives go through a write blocker, which allows reads and blocks writes.
+
+17
+00:02:15.465 --> 00:02:25.290
+You analyze a verified copy, never the original. And once there's a legal hold, destroying relevant evidence, even by accident, is spoliation.
+
+18
+00:02:25.990 --> 00:02:30.985
+So why does memory go first? Because some evidence only lives in RAM.
+
+19
+00:02:31.335 --> 00:02:41.065
+Running processes, and ones that just exited. Network connections. Decrypted strings, command history, and sometimes encryption keys.
+
+20
+00:02:41.415 --> 00:02:47.670
+And the big one: injected code that never touched the disk. A disk image will never show you that.
+
+21
+00:02:48.020 --> 00:02:55.220
+When you capture, write to external media, note that your own tool shows up as a process, and hash the image right away.
+
+22
+00:02:55.920 --> 00:03:02.445
+Volatility 3 is the open-source standard for reading a memory image. Start with the process view.
+
+23
+00:03:02.795 --> 00:03:11.515
+pstree shows who started what. psscan finds exited or hidden processes. netscan ties each connection to a PID.
+
+24
+00:03:11.865 --> 00:03:21.365
+Then compare against normal. A real svchost is started by services.exe, runs with a -k argument, and lives in System32.
+
+25
+00:03:21.715 --> 00:03:25.925
+One that breaks those rules is a classic sign of process hollowing.
+
+26
+00:03:26.275 --> 00:03:35.160
+malfind flags memory that's executable, writable and not backed by a file. An MZ header there means a whole program was written into memory.
+
+27
+00:03:35.510 --> 00:03:42.785
+Browsers' just-in-time compilers do that legitimately, though. So confirm with a second view before you escalate.
+
+28
+00:03:43.485 --> 00:03:46.420
+Alright, three things for the exam.
+
+29
+00:03:46.770 --> 00:03:53.575
+Collect the most volatile first: memory before disk, disk before remote logs, and archives last.
+
+30
+00:03:53.925 --> 00:04:01.665
+Custody has to be unbroken, and hashes prove nothing changed. SHA-256 is always 64 characters.
+
+31
+00:04:02.015 --> 00:04:08.475
+And memory holds what disk can't: live processes, network connections, and injected code.
+
+32
+00:04:08.825 --> 00:04:16.110
+Now head to the lab. You'll audit a custody log for errors, then hunt down an injected process with Volatility.

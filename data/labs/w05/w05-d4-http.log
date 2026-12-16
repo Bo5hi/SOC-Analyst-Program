@@ -1,0 +1,11 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	http
+#open	2027-02-10-12-00-00
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	trans_depth	method	host	uri	referrer	version	user_agent	origin	request_body_len	response_body_len	status_code	status_msg	info_code	info_msg	tags	username	password	proxied	orig_fuids	orig_filenames	orig_mime_types	resp_fuids	resp_filenames	resp_mime_types
+#types	time	string	addr	port	addr	port	count	string	string	string	string	string	string	string	count	count	count	string	count	string	set[enum]	string	string	set[string]	vector[string]	vector[string]	vector[string]	vector[string]	vector[string]	vector[string]
+1802268123.653253	CPsuMTQC7UtoMNXQOb	10.10.30.71	56577	198.51.100.171	80	1	GET	share.pumpspec-docs.example	/dl/PumpSpec_RevC.zip	-	1.1	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36 Edg/131.0.0.0	-	0	2481152	200	OK	-	-	(empty)	-	-	-	-	-	-	FMojox2T1m4xok3cx8	-	application/zip
+1802268347.941997	Cf7rZkswVhguXjPEfO	10.10.30.71	51710	198.51.100.171	80	1	GET	share.pumpspec-docs.example	/dl/svc/kbupd.dat	-	1.1	Microsoft BITS/7.8	-	0	184832	200	OK	-	-	(empty)	-	-	-	-	-	-	FkhR960XIV6K3O0EpZ	-	application/x-dosexec
+#close	2027-02-11-12-00-00

@@ -1,0 +1,174 @@
+{
+ "name": "BRASS LANTERN (MFG-ISAC 518)",
+ "versions": {
+  "attack": "20",
+  "navigator": "5.3.2",
+  "layer": "4.5"
+ },
+ "domain": "enterprise-attack",
+ "description": "Techniques reported by MFG-ISAC event 518 (fictional actor).",
+ "sorting": 0,
+ "layout": {
+  "layout": "side",
+  "aggregateFunction": "average",
+  "showID": false,
+  "showName": true,
+  "showAggregateScores": false,
+  "countUnscored": false,
+  "expandedSubtechniques": "annotated"
+ },
+ "hideDisabled": false,
+ "techniques": [
+  {
+   "techniqueID": "T1133",
+   "color": "",
+   "comment": "MFG-ISAC 518",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1078",
+   "color": "",
+   "comment": "MFG-ISAC 518",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1199",
+   "color": "",
+   "comment": "MFG-ISAC 518",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1003.001",
+   "color": "",
+   "comment": "MFG-ISAC 518",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1550.002",
+   "color": "",
+   "comment": "MFG-ISAC 518",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1003.006",
+   "color": "",
+   "comment": "MFG-ISAC 518",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1053.005",
+   "color": "",
+   "comment": "MFG-ISAC 518",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1572",
+   "color": "",
+   "comment": "MFG-ISAC 518",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1039",
+   "color": "",
+   "comment": "MFG-ISAC 518",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1560.001",
+   "color": "",
+   "comment": "MFG-ISAC 518",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1567.002",
+   "color": "",
+   "comment": "MFG-ISAC 518",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1021.001",
+   "color": "",
+   "comment": "MFG-ISAC 518",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1070.004",
+   "color": "",
+   "comment": "MFG-ISAC 518",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  }
+ ],
+ "gradient": {
+  "colors": [
+   "#ffffffff",
+   "#ef6c00ff"
+  ],
+  "minValue": 0,
+  "maxValue": 1
+ },
+ "legendItems": [
+  {
+   "label": "1 = reported",
+   "color": "#ef6c00"
+  }
+ ],
+ "metadata": [],
+ "links": [],
+ "showTacticRowBackground": false,
+ "tacticRowBackground": "#dddddd",
+ "selectTechniquesAcrossTactics": true,
+ "selectSubtechniquesWithParent": false,
+ "selectVisibleTechniques": false
+}

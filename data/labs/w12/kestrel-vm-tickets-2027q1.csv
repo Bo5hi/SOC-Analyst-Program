@@ -1,0 +1,73 @@
+ticket,asset,owner_team,title,priority,opened,closed,status,recurrence
+VM-1001,KST-HMI-03,Plant OT,Unsupported HMI runtime,P2,2026-10-04,,Exception,N
+VM-1002,KST-NSM-01,Network,SNMP v2c community string,P3,2026-10-04,2027-01-25,Closed,N
+VM-1003,aws:portal-app-01,Cloud,Container image with critical CVE,P2,2026-10-04,2026-11-16,Closed,N
+VM-1004,KST-EXCH-HYB-01,Server Ops,Missing OS cumulative update,P1,2026-10-18,2026-10-22,Closed,N
+VM-1005,KST-DC-02,Server Ops,Missing OS cumulative update,P2,2026-10-18,2026-11-06,Closed,N
+VM-1006,KST-FIN-WS-022,Desktop Support,PDF reader update missing,P4,2026-10-18,2027-03-18,Closed,Y
+VM-1007,KST-OT-JMP-02,Plant OT,Jump host browser outdated,P4,2026-10-18,,Open,N
+VM-1008,KST-SPLUNK-01,Server Ops,Outdated TLS library,P3,2026-10-25,2027-02-02,Closed,N
+VM-1009,KST-VPN-01,Network,SNMP v2c community string,P2,2026-10-25,2026-11-14,Closed,N
+VM-1010,KST-NSM-01,Network,SNMP v2c community string,P3,2026-10-25,2027-01-25,Closed,N
+VM-1011,KST-DC-02,Server Ops,Weak TLS cipher suites,P3,2026-10-25,2027-01-08,Closed,N
+VM-1012,KST-DC-01,Server Ops,SMB signing not required,P4,2026-10-25,2026-12-18,Closed,N
+VM-1013,KST-HMI-01,Plant OT,SMBv1 enabled,P3,2026-11-01,,Exception,N
+VM-1014,KST-NSM-01,Network,SNMP v2c community string,P3,2026-11-01,2026-12-03,Closed,N
+VM-1015,KST-DC-02,Server Ops,SMB signing not required,P2,2026-11-01,2026-11-14,Closed,N
+VM-1016,KST-LT-0613,Desktop Support,Archive utility outdated,P4,2026-11-08,2027-01-04,Closed,N
+VM-1017,KST-SPLUNK-01,Server Ops,Weak TLS cipher suites,P2,2026-11-15,2026-12-22,Closed,N
+VM-1018,KST-FIN-WS-014,Desktop Support,Local admin rights for user,P3,2026-11-15,2027-02-13,Closed,N
+VM-1019,KST-HMI-03,Plant OT,VNC without password,P2,2026-11-22,2026-11-30,Closed,Y
+VM-1020,KST-BKP-01,Server Ops,Missing OS cumulative update,P2,2026-11-22,2026-12-31,Closed,N
+VM-1021,KST-SPLUNK-01,Server Ops,Outdated TLS library,P2,2026-11-22,2026-12-21,Closed,N
+VM-1022,KST-LT-0442,Desktop Support,PDF reader update missing,P3,2026-11-22,2027-02-25,Closed,Y
+VM-1023,KST-LT-0613,Desktop Support,Browser update missing,P4,2026-11-29,2027-02-06,Closed,N
+VM-1024,KST-EXCH-HYB-01,Server Ops,Weak TLS cipher suites,P2,2026-11-29,2026-12-12,Closed,Y
+VM-1025,KST-EXCH-HYB-01,Server Ops,Mail server SSRF to RCE (KEV),P1,2026-12-06,,Open,N
+VM-1026,aws:kestrel-portal-uploads,Cloud,S3 bucket versioning disabled,P2,2026-12-06,2027-01-04,Closed,N
+VM-1027,KST-EXCH-HYB-01,Server Ops,SMB signing not required,P4,2026-12-13,,Open,N
+VM-1028,portal.kestrelmfg.example,App Dev,TLS 1.0/1.1 enabled,P2,2026-12-13,2027-01-21,Closed,N
+VM-1029,KST-DC-02,Server Ops,SMB signing not required,P2,2026-12-13,2026-12-31,Closed,N
+VM-1030,KST-ELASTIC-01,Server Ops,Outdated TLS library,P2,2026-12-13,2027-01-22,Closed,Y
+VM-1031,aws:kestrel-portal-uploads,Cloud,S3 bucket versioning disabled,P3,2026-12-20,2027-03-02,Closed,N
+VM-1032,KST-VPN-01,Network,Management interface exposed,P3,2026-12-20,2027-02-28,Closed,N
+VM-1033,KST-FIN-WS-022,Desktop Support,Media player outdated,P3,2026-12-20,,Open,N
+VM-1034,KST-ENG-WS-007,Desktop Support,Browser update missing,P4,2026-12-20,,Open,N
+VM-1035,KST-ERP-01,Server Ops,SMB signing not required,P3,2026-12-20,2027-01-18,Closed,Y
+VM-1036,aws:portal-app-01,Cloud,Container image with critical CVE,P2,2026-12-20,2027-01-18,Closed,N
+VM-1037,KST-FS-01,Server Ops,SMB signing not required,P3,2026-12-27,2027-03-06,Closed,N
+VM-1038,KST-PUR-WS-002,Desktop Support,Media player outdated,P4,2026-12-27,2027-03-18,Closed,N
+VM-1039,KST-LT-0613,Desktop Support,Media player outdated,P3,2026-12-27,2027-03-23,Closed,N
+VM-1040,KST-BKP-01,Server Ops,Backup console update missing,P2,2027-01-10,2027-01-21,Closed,N
+VM-1041,KST-ERP-01,Server Ops,Java runtime outdated,P2,2027-01-10,2027-01-23,Closed,N
+VM-1042,KST-ELASTIC-01,Server Ops,Linux kernel update missing,P2,2027-01-10,2027-01-28,Closed,N
+VM-1043,KST-HMI-02,Plant OT,VNC without password,P2,2027-01-10,2027-02-25,Closed,N
+VM-1044,KST-ENG-WS-007,Desktop Support,Browser update missing,P1,2027-01-10,2027-01-13,Closed,N
+VM-1045,aws:portal-app-01,Cloud,Container image with critical CVE,P1,2027-01-10,2027-01-16,Closed,Y
+VM-1046,KST-LT-0187,Desktop Support,PDF reader update missing,P2,2027-01-17,2027-02-02,Closed,N
+VM-1047,KST-FS-01,Server Ops,SMB signing not required,P2,2027-01-24,2027-03-08,Closed,N
+VM-1048,KST-FS-01,Server Ops,Missing OS cumulative update,P4,2027-01-31,,Open,N
+VM-1049,KST-EXCH-HYB-01,Server Ops,Mail server update missing,P3,2027-01-31,,Open,N
+VM-1050,KST-WEB-01,App Dev,JavaScript library outdated,P2,2027-01-31,2027-02-11,Closed,N
+VM-1051,KST-HR-WS-003,Desktop Support,Office update missing,P2,2027-02-07,2027-03-24,Closed,N
+VM-1052,KST-ENG-WS-007,Desktop Support,PDF reader update missing,P2,2027-02-14,2027-03-05,Closed,N
+VM-1053,KST-WEB-01,App Dev,TLS 1.0/1.1 enabled,P2,2027-02-14,2027-02-26,Closed,N
+VM-1054,KST-WEB-01,App Dev,nginx package update missing,P3,2027-02-14,,Open,N
+VM-1055,KST-FIN-WS-014,Desktop Support,PDF reader update missing,P3,2027-02-21,,Open,N
+VM-1056,KST-OT-JMP-02,Plant OT,Jump host browser outdated,P1,2027-02-21,2027-03-02,Closed,N
+VM-1057,aws:portal-app-01,Cloud,Security group allows 0.0.0.0/0 on SSH,P3,2027-02-21,,Open,N
+VM-1058,KST-OT-JMP-01,Plant OT,Missing OS cumulative update,P3,2027-02-21,,Open,N
+VM-1059,KST-OT-JMP-02,Plant OT,RDP NLA not enforced,P2,2027-02-21,2027-03-12,Closed,N
+VM-1060,aws:kestrel-portal-uploads,Cloud,S3 bucket versioning disabled,P3,2027-02-28,,Open,N
+VM-1061,portal.kestrelmfg.example,App Dev,Stored XSS in form,P2,2027-02-28,2027-03-24,Closed,N
+VM-1062,aws:kestrel-portal-uploads,Cloud,S3 bucket versioning disabled,P4,2027-02-28,,Open,N
+VM-1063,KST-WEB-01,App Dev,TLS 1.0/1.1 enabled,P2,2027-03-07,,Open,Y
+VM-1064,KST-DC-01,Server Ops,Kerberos KDC privilege escalation (KEV),P1,2027-03-14,,Open,N
+VM-1065,aws:kestrel-portal-uploads,Cloud,S3 bucket versioning disabled,P2,2027-03-21,,Open,N
+VM-1066,KST-ENG-WS-012,Desktop Support,Local admin rights for user,P3,2027-03-21,,Open,N
+VM-1067,KST-WEB-01,App Dev,nginx package update missing,P4,2027-03-21,,Open,N
+VM-1068,KST-VPN-01,Network,VPN firmware update missing (KEV),P1,2027-03-28,,Open,N
+VM-1069,KST-BKP-01,Server Ops,Backup console update missing (KEV),P1,2027-03-28,,Open,N
+VM-1070,KST-OT-JMP-02,Plant OT,Jump host browser outdated,P3,2027-03-28,,Open,N
+VM-1071,KST-EXCH-HYB-01,Server Ops,SMB signing not required,P4,2027-03-28,,Open,N
+VM-1072,aws:portal-app-01,Cloud,Security group allows 0.0.0.0/0 on SSH,P3,2027-03-28,,Open,N

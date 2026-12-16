@@ -1,0 +1,425 @@
+# Nmap 7.95 scan initiated Mon Mar 22 19:00:04 2027 as: nmap -sS -sV -O -p- -T3 --exclude 10.20.5.40 -oA kst-servers-2027-03-22 10.20.0.0/20
+Nmap scan report for kst-dc-01.corp.kestrelmfg.example (10.20.1.10)
+Host is up (0.0048s latency).
+Not shown: 65516 filtered tcp ports (no-response)
+PORT      STATE SERVICE       VERSION
+53/tcp    open  domain        Simple DNS Plus
+88/tcp    open  kerberos-sec  Microsoft Windows Kerberos (server time: 2027-03-23 00:04:11Z)
+135/tcp   open  msrpc         Microsoft Windows RPC
+139/tcp   open  netbios-ssn   Microsoft Windows netbios-ssn
+389/tcp   open  ldap          Microsoft Windows Active Directory LDAP (Domain: corp.kestrelmfg.example0., Site: Default-First-Site-Name)
+445/tcp   open  microsoft-ds?
+464/tcp   open  kpasswd5?
+593/tcp   open  ncacn_http    Microsoft Windows RPC over HTTP 1.0
+636/tcp   open  ssl/ldap      Microsoft Windows Active Directory LDAP (Domain: corp.kestrelmfg.example0., Site: Default-First-Site-Name)
+3268/tcp  open  ldap          Microsoft Windows Active Directory LDAP (Domain: corp.kestrelmfg.example0., Site: Default-First-Site-Name)
+3269/tcp  open  ssl/ldap      Microsoft Windows Active Directory LDAP (Domain: corp.kestrelmfg.example0., Site: Default-First-Site-Name)
+3389/tcp  open  ms-wbt-server Microsoft Terminal Services
+5985/tcp  open  http          Microsoft HTTPAPI httpd 2.0 (SSDP/UPnP)
+9389/tcp  open  mc-nmf        .NET Message Framing
+49664/tcp open  msrpc         Microsoft Windows RPC
+49665/tcp open  msrpc         Microsoft Windows RPC
+49666/tcp open  msrpc         Microsoft Windows RPC
+49667/tcp open  msrpc         Microsoft Windows RPC
+49668/tcp open  msrpc         Microsoft Windows RPC
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: general purpose
+Running (JUST GUESSING): Microsoft Windows 2022|2019|10 (91%)
+OS CPE: cpe:/o:microsoft:windows_server_2022 cpe:/o:microsoft:windows_server_2019 cpe:/o:microsoft:windows_10
+Aggressive OS guesses: Microsoft Windows Server 2022 (91%), Microsoft Windows Server 2019 (88%), Microsoft Windows 10 1909 - 21H2 (85%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 2 hops
+Service Info: Host: KST-DC-01; OS: Windows; CPE: cpe:/o:microsoft:windows
+
+Nmap scan report for kst-dc-02.corp.kestrelmfg.example (10.20.1.11)
+Host is up (0.0021s latency).
+Not shown: 65516 filtered tcp ports (no-response)
+PORT      STATE SERVICE       VERSION
+53/tcp    open  domain        Simple DNS Plus
+88/tcp    open  kerberos-sec  Microsoft Windows Kerberos (server time: 2027-03-23 00:09:52Z)
+135/tcp   open  msrpc         Microsoft Windows RPC
+139/tcp   open  netbios-ssn   Microsoft Windows netbios-ssn
+389/tcp   open  ldap          Microsoft Windows Active Directory LDAP (Domain: corp.kestrelmfg.example0., Site: Default-First-Site-Name)
+445/tcp   open  microsoft-ds?
+464/tcp   open  kpasswd5?
+593/tcp   open  ncacn_http    Microsoft Windows RPC over HTTP 1.0
+636/tcp   open  ssl/ldap      Microsoft Windows Active Directory LDAP (Domain: corp.kestrelmfg.example0., Site: Default-First-Site-Name)
+3268/tcp  open  ldap          Microsoft Windows Active Directory LDAP (Domain: corp.kestrelmfg.example0., Site: Default-First-Site-Name)
+3269/tcp  open  ssl/ldap      Microsoft Windows Active Directory LDAP (Domain: corp.kestrelmfg.example0., Site: Default-First-Site-Name)
+3389/tcp  open  ms-wbt-server Microsoft Terminal Services
+5985/tcp  open  http          Microsoft HTTPAPI httpd 2.0 (SSDP/UPnP)
+9389/tcp  open  mc-nmf        .NET Message Framing
+49664/tcp open  msrpc         Microsoft Windows RPC
+49665/tcp open  msrpc         Microsoft Windows RPC
+49666/tcp open  msrpc         Microsoft Windows RPC
+49667/tcp open  msrpc         Microsoft Windows RPC
+49668/tcp open  msrpc         Microsoft Windows RPC
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: general purpose
+Running (JUST GUESSING): Microsoft Windows 2022|2019|10 (91%)
+OS CPE: cpe:/o:microsoft:windows_server_2022 cpe:/o:microsoft:windows_server_2019 cpe:/o:microsoft:windows_10
+Aggressive OS guesses: Microsoft Windows Server 2022 (91%), Microsoft Windows Server 2019 (88%), Microsoft Windows 10 1909 - 21H2 (85%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 2 hops
+Service Info: Host: KST-DC-02; OS: Windows; CPE: cpe:/o:microsoft:windows
+
+Nmap scan report for kst-ca-01.corp.kestrelmfg.example (10.20.1.20)
+Host is up (0.0087s latency).
+Not shown: 65525 filtered tcp ports (no-response)
+PORT      STATE SERVICE       VERSION
+80/tcp    open  http          Microsoft IIS httpd 10.0
+135/tcp   open  msrpc         Microsoft Windows RPC
+139/tcp   open  netbios-ssn   Microsoft Windows netbios-ssn
+443/tcp   open  ssl/http      Microsoft IIS httpd 10.0
+445/tcp   open  microsoft-ds?
+3389/tcp  open  ms-wbt-server Microsoft Terminal Services
+5985/tcp  open  http          Microsoft HTTPAPI httpd 2.0 (SSDP/UPnP)
+49664/tcp open  msrpc         Microsoft Windows RPC
+49665/tcp open  msrpc         Microsoft Windows RPC
+49666/tcp open  msrpc         Microsoft Windows RPC
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: general purpose
+Running (JUST GUESSING): Microsoft Windows 2022|2019|10 (91%)
+OS CPE: cpe:/o:microsoft:windows_server_2022 cpe:/o:microsoft:windows_server_2019 cpe:/o:microsoft:windows_10
+Aggressive OS guesses: Microsoft Windows Server 2022 (91%), Microsoft Windows Server 2019 (88%), Microsoft Windows 10 1909 - 21H2 (85%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 2 hops
+Service Info: OS: Windows; CPE: cpe:/o:microsoft:windows
+
+Nmap scan report for kst-fs-01.corp.kestrelmfg.example (10.20.2.20)
+Host is up (0.0033s latency).
+Not shown: 65527 filtered tcp ports (no-response)
+PORT      STATE SERVICE       VERSION
+135/tcp   open  msrpc         Microsoft Windows RPC
+139/tcp   open  netbios-ssn   Microsoft Windows netbios-ssn
+445/tcp   open  microsoft-ds?
+3389/tcp  open  ms-wbt-server Microsoft Terminal Services
+5985/tcp  open  http          Microsoft HTTPAPI httpd 2.0 (SSDP/UPnP)
+49664/tcp open  msrpc         Microsoft Windows RPC
+49665/tcp open  msrpc         Microsoft Windows RPC
+49666/tcp open  msrpc         Microsoft Windows RPC
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: general purpose
+Running (JUST GUESSING): Microsoft Windows 2019|2016|10 (90%)
+OS CPE: cpe:/o:microsoft:windows_server_2019 cpe:/o:microsoft:windows_server_2016 cpe:/o:microsoft:windows_10
+Aggressive OS guesses: Microsoft Windows Server 2019 (90%), Microsoft Windows Server 2016 (87%), Microsoft Windows 10 1709 - 1909 (85%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 2 hops
+Service Info: OS: Windows; CPE: cpe:/o:microsoft:windows
+
+Nmap scan report for kst-sql-01.corp.kestrelmfg.example (10.20.2.30)
+Host is up (0.0055s latency).
+Not shown: 65526 filtered tcp ports (no-response)
+PORT      STATE SERVICE       VERSION
+135/tcp   open  msrpc         Microsoft Windows RPC
+139/tcp   open  netbios-ssn   Microsoft Windows netbios-ssn
+445/tcp   open  microsoft-ds?
+1433/tcp  open  ms-sql-s      Microsoft SQL Server 2019 15.00.2000.00; RTM
+3389/tcp  open  ms-wbt-server Microsoft Terminal Services
+5985/tcp  open  http          Microsoft HTTPAPI httpd 2.0 (SSDP/UPnP)
+49664/tcp open  msrpc         Microsoft Windows RPC
+49665/tcp open  msrpc         Microsoft Windows RPC
+49666/tcp open  msrpc         Microsoft Windows RPC
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: general purpose
+Running (JUST GUESSING): Microsoft Windows 2022|2019|10 (91%)
+OS CPE: cpe:/o:microsoft:windows_server_2022 cpe:/o:microsoft:windows_server_2019 cpe:/o:microsoft:windows_10
+Aggressive OS guesses: Microsoft Windows Server 2022 (91%), Microsoft Windows Server 2019 (88%), Microsoft Windows 10 1909 - 21H2 (85%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 2 hops
+Service Info: OS: Windows; CPE: cpe:/o:microsoft:windows
+
+Nmap scan report for kst-exch-hyb-01.corp.kestrelmfg.example (10.20.2.40)
+Host is up (0.0021s latency).
+Not shown: 65522 filtered tcp ports (no-response)
+PORT      STATE SERVICE       VERSION
+25/tcp    open  smtp          Microsoft Exchange smtpd
+80/tcp    open  http          Microsoft IIS httpd 10.0
+135/tcp   open  msrpc         Microsoft Windows RPC
+139/tcp   open  netbios-ssn   Microsoft Windows netbios-ssn
+443/tcp   open  ssl/https
+445/tcp   open  microsoft-ds?
+587/tcp   open  smtp          Microsoft Exchange smtpd
+3389/tcp  open  ms-wbt-server Microsoft Terminal Services
+5985/tcp  open  http          Microsoft HTTPAPI httpd 2.0 (SSDP/UPnP)
+49664/tcp open  msrpc         Microsoft Windows RPC
+49665/tcp open  msrpc         Microsoft Windows RPC
+49666/tcp open  msrpc         Microsoft Windows RPC
+49667/tcp open  msrpc         Microsoft Windows RPC
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: general purpose
+Running (JUST GUESSING): Microsoft Windows 2019|2016|10 (90%)
+OS CPE: cpe:/o:microsoft:windows_server_2019 cpe:/o:microsoft:windows_server_2016 cpe:/o:microsoft:windows_10
+Aggressive OS guesses: Microsoft Windows Server 2019 (90%), Microsoft Windows Server 2016 (87%), Microsoft Windows 10 1709 - 1909 (85%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 2 hops
+Service Info: Host: KST-EXCH-HYB-01.corp.kestrelmfg.example; OS: Windows; CPE: cpe:/o:microsoft:windows
+
+Nmap scan report for kst-wsus-01.corp.kestrelmfg.example (10.20.2.60)
+Host is up (0.0019s latency).
+Not shown: 65525 filtered tcp ports (no-response)
+PORT      STATE SERVICE       VERSION
+135/tcp   open  msrpc         Microsoft Windows RPC
+139/tcp   open  netbios-ssn   Microsoft Windows netbios-ssn
+445/tcp   open  microsoft-ds?
+3389/tcp  open  ms-wbt-server Microsoft Terminal Services
+5985/tcp  open  http          Microsoft HTTPAPI httpd 2.0 (SSDP/UPnP)
+8530/tcp  open  http          Microsoft IIS httpd 10.0
+8531/tcp  open  ssl/http      Microsoft IIS httpd 10.0
+49664/tcp open  msrpc         Microsoft Windows RPC
+49665/tcp open  msrpc         Microsoft Windows RPC
+49666/tcp open  msrpc         Microsoft Windows RPC
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: general purpose
+Running (JUST GUESSING): Microsoft Windows 2019|2016|10 (90%)
+OS CPE: cpe:/o:microsoft:windows_server_2019 cpe:/o:microsoft:windows_server_2016 cpe:/o:microsoft:windows_10
+Aggressive OS guesses: Microsoft Windows Server 2019 (90%), Microsoft Windows Server 2016 (87%), Microsoft Windows 10 1709 - 1909 (85%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 2 hops
+Service Info: OS: Windows; CPE: cpe:/o:microsoft:windows
+
+Nmap scan report for kst-splunk-01.corp.kestrelmfg.example (10.20.3.15)
+Host is up (0.0041s latency).
+Not shown: 65531 closed tcp ports (reset)
+PORT      STATE SERVICE  VERSION
+22/tcp    open  ssh      OpenSSH 8.7 (protocol 2.0)
+8000/tcp  open  http     Splunkd httpd
+8089/tcp  open  ssl/http Splunkd httpd
+9997/tcp  open  unknown
+Device type: general purpose
+Running: Linux 4.X|5.X
+OS CPE: cpe:/o:linux:linux_kernel:4 cpe:/o:linux:linux_kernel:5
+OS details: Linux 4.15 - 5.19
+Network Distance: 2 hops
+
+Nmap scan report for kst-elastic-01.corp.kestrelmfg.example (10.20.3.16)
+Host is up (0.0049s latency).
+Not shown: 65532 closed tcp ports (reset)
+PORT      STATE SERVICE   VERSION
+22/tcp    open  ssh       OpenSSH 8.9p1 Ubuntu 3ubuntu0.13 (Ubuntu Linux; protocol 2.0)
+5601/tcp  open  esmagent?
+9200/tcp  open  ssl/http  Elasticsearch REST API 8.12.2
+Device type: general purpose
+Running: Linux 4.X|5.X
+OS CPE: cpe:/o:linux:linux_kernel:4 cpe:/o:linux:linux_kernel:5
+OS details: Linux 4.15 - 5.19
+Network Distance: 2 hops
+Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+
+Nmap scan report for kst-nsm-01.corp.kestrelmfg.example (10.20.3.20)
+Host is up (0.0070s latency).
+Not shown: 65534 closed tcp ports (reset)
+PORT      STATE SERVICE VERSION
+22/tcp    open  ssh     OpenSSH 8.9p1 Ubuntu 3ubuntu0.13 (Ubuntu Linux; protocol 2.0)
+Device type: general purpose
+Running: Linux 4.X|5.X
+OS CPE: cpe:/o:linux:linux_kernel:4 cpe:/o:linux:linux_kernel:5
+OS details: Linux 4.15 - 5.19
+Network Distance: 2 hops
+Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+
+Nmap scan report for kst-jump-01.corp.kestrelmfg.example (10.20.4.10)
+Host is up (0.0058s latency).
+Not shown: 65528 filtered tcp ports (no-response)
+PORT      STATE SERVICE       VERSION
+135/tcp   open  msrpc         Microsoft Windows RPC
+139/tcp   open  netbios-ssn   Microsoft Windows netbios-ssn
+445/tcp   open  microsoft-ds?
+3389/tcp  open  ms-wbt-server Microsoft Terminal Services
+49664/tcp open  msrpc         Microsoft Windows RPC
+49665/tcp open  msrpc         Microsoft Windows RPC
+49666/tcp open  msrpc         Microsoft Windows RPC
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: general purpose
+Running (JUST GUESSING): Microsoft Windows 2022|2019|10 (91%)
+OS CPE: cpe:/o:microsoft:windows_server_2022 cpe:/o:microsoft:windows_server_2019 cpe:/o:microsoft:windows_10
+Aggressive OS guesses: Microsoft Windows Server 2022 (91%), Microsoft Windows Server 2019 (88%), Microsoft Windows 10 1909 - 21H2 (85%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 2 hops
+Service Info: OS: Windows; CPE: cpe:/o:microsoft:windows
+
+Nmap scan report for kst-bkp-01.corp.kestrelmfg.example (10.20.6.10)
+Host is up (0.0075s latency).
+Not shown: 65525 filtered tcp ports (no-response)
+PORT      STATE SERVICE       VERSION
+135/tcp   open  msrpc         Microsoft Windows RPC
+139/tcp   open  netbios-ssn   Microsoft Windows netbios-ssn
+445/tcp   open  microsoft-ds?
+3389/tcp  open  ms-wbt-server Microsoft Terminal Services
+5985/tcp  open  http          Microsoft HTTPAPI httpd 2.0 (SSDP/UPnP)
+9401/tcp  open  unknown
+10005/tcp open  unknown
+49664/tcp open  msrpc         Microsoft Windows RPC
+49665/tcp open  msrpc         Microsoft Windows RPC
+49666/tcp open  msrpc         Microsoft Windows RPC
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: general purpose
+Running (JUST GUESSING): Microsoft Windows 2022|2019|10 (91%)
+OS CPE: cpe:/o:microsoft:windows_server_2022 cpe:/o:microsoft:windows_server_2019 cpe:/o:microsoft:windows_10
+Aggressive OS guesses: Microsoft Windows Server 2022 (91%), Microsoft Windows Server 2019 (88%), Microsoft Windows 10 1909 - 21H2 (85%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 2 hops
+Service Info: OS: Windows; CPE: cpe:/o:microsoft:windows
+
+Nmap scan report for kst-sftp-01.corp.kestrelmfg.example (10.20.6.20)
+Host is up (0.0092s latency).
+Not shown: 65534 closed tcp ports (reset)
+PORT      STATE SERVICE VERSION
+22/tcp    open  ssh     OpenSSH 8.2p1 Ubuntu 4ubuntu0.11 (Ubuntu Linux; protocol 2.0)
+Device type: general purpose
+Running: Linux 4.X|5.X
+OS CPE: cpe:/o:linux:linux_kernel:4 cpe:/o:linux:linux_kernel:5
+OS details: Linux 4.15 - 5.19
+Network Distance: 2 hops
+Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+
+Nmap scan report for kst-erp-01.corp.kestrelmfg.example (10.20.7.10)
+Host is up (0.0064s latency).
+Not shown: 65526 filtered tcp ports (no-response)
+PORT      STATE SERVICE       VERSION
+135/tcp   open  msrpc         Microsoft Windows RPC
+139/tcp   open  netbios-ssn   Microsoft Windows netbios-ssn
+445/tcp   open  microsoft-ds?
+3389/tcp  open  ms-wbt-server Microsoft Terminal Services
+5985/tcp  open  http          Microsoft HTTPAPI httpd 2.0 (SSDP/UPnP)
+8443/tcp  open  ssl/http      Apache httpd 2.4.49 ((Win64) OpenSSL/1.1.1k)
+49664/tcp open  msrpc         Microsoft Windows RPC
+49665/tcp open  msrpc         Microsoft Windows RPC
+49666/tcp open  msrpc         Microsoft Windows RPC
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: general purpose
+Running (JUST GUESSING): Microsoft Windows 2019|2016|10 (90%)
+OS CPE: cpe:/o:microsoft:windows_server_2019 cpe:/o:microsoft:windows_server_2016 cpe:/o:microsoft:windows_10
+Aggressive OS guesses: Microsoft Windows Server 2019 (90%), Microsoft Windows Server 2016 (87%), Microsoft Windows 10 1709 - 1909 (85%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 2 hops
+Service Info: OS: Windows; CPE: cpe:/o:microsoft:windows
+
+Nmap scan report for kst-mes-01.corp.kestrelmfg.example (10.20.7.20)
+Host is up (0.0083s latency).
+Not shown: 65526 filtered tcp ports (no-response)
+PORT      STATE SERVICE       VERSION
+135/tcp   open  msrpc         Microsoft Windows RPC
+139/tcp   open  netbios-ssn   Microsoft Windows netbios-ssn
+443/tcp   open  ssl/http      Microsoft IIS httpd 10.0
+445/tcp   open  microsoft-ds?
+3389/tcp  open  ms-wbt-server Microsoft Terminal Services
+5985/tcp  open  http          Microsoft HTTPAPI httpd 2.0 (SSDP/UPnP)
+49664/tcp open  msrpc         Microsoft Windows RPC
+49665/tcp open  msrpc         Microsoft Windows RPC
+49666/tcp open  msrpc         Microsoft Windows RPC
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: general purpose
+Running (JUST GUESSING): Microsoft Windows 2019|2016|10 (90%)
+OS CPE: cpe:/o:microsoft:windows_server_2019 cpe:/o:microsoft:windows_server_2016 cpe:/o:microsoft:windows_10
+Aggressive OS guesses: Microsoft Windows Server 2019 (90%), Microsoft Windows Server 2016 (87%), Microsoft Windows 10 1709 - 1909 (85%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 2 hops
+Service Info: OS: Windows; CPE: cpe:/o:microsoft:windows
+
+Nmap scan report for kst-hist-01.corp.kestrelmfg.example (10.20.7.30)
+Host is up (0.0036s latency).
+Not shown: 65526 filtered tcp ports (no-response)
+PORT      STATE SERVICE       VERSION
+135/tcp   open  msrpc         Microsoft Windows RPC
+139/tcp   open  netbios-ssn   Microsoft Windows netbios-ssn
+443/tcp   open  ssl/http      Microsoft IIS httpd 10.0
+445/tcp   open  microsoft-ds?
+3389/tcp  open  ms-wbt-server Microsoft Terminal Services
+5985/tcp  open  http          Microsoft HTTPAPI httpd 2.0 (SSDP/UPnP)
+49664/tcp open  msrpc         Microsoft Windows RPC
+49665/tcp open  msrpc         Microsoft Windows RPC
+49666/tcp open  msrpc         Microsoft Windows RPC
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: general purpose
+Running (JUST GUESSING): Microsoft Windows 2019|2016|10 (90%)
+OS CPE: cpe:/o:microsoft:windows_server_2019 cpe:/o:microsoft:windows_server_2016 cpe:/o:microsoft:windows_10
+Aggressive OS guesses: Microsoft Windows Server 2019 (90%), Microsoft Windows Server 2016 (87%), Microsoft Windows 10 1709 - 1909 (85%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 2 hops
+Service Info: OS: Windows; CPE: cpe:/o:microsoft:windows
+
+Nmap scan report for kst-app-01.corp.kestrelmfg.example (10.20.7.40)
+Host is up (0.0056s latency).
+Not shown: 65533 closed tcp ports (reset)
+PORT      STATE SERVICE  VERSION
+22/tcp    open  ssh      OpenSSH 8.9p1 Ubuntu 3ubuntu0.13 (Ubuntu Linux; protocol 2.0)
+443/tcp   open  ssl/http nginx 1.18.0 (Ubuntu)
+Device type: general purpose
+Running: Linux 4.X|5.X
+OS CPE: cpe:/o:linux:linux_kernel:4 cpe:/o:linux:linux_kernel:5
+OS details: Linux 4.15 - 5.19
+Network Distance: 2 hops
+Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+
+Nmap scan report for 10.20.7.77
+Host is up (0.0033s latency).
+Not shown: 65532 closed tcp ports (reset)
+PORT      STATE SERVICE VERSION
+23/tcp    open  telnet  BusyBox telnetd
+80/tcp    open  http    lighttpd 1.4.35
+502/tcp   open  mbap?
+Device type: general purpose|specialized
+Running: Linux 3.X|4.X
+OS CPE: cpe:/o:linux:linux_kernel:3 cpe:/o:linux:linux_kernel:4
+OS details: Linux 3.2 - 4.9
+Network Distance: 2 hops
+Service Info: Host: GW-4ETH; Device: specialized
+
+Nmap scan report for kst-hv-01.corp.kestrelmfg.example (10.20.8.11)
+Host is up (0.0020s latency).
+Not shown: 65532 closed tcp ports (reset)
+PORT      STATE SERVICE         VERSION
+80/tcp    open  http            VMware ESXi Server httpd
+443/tcp   open  ssl/https       VMware ESXi SOAP API 7.0.3
+902/tcp   open  ssl/vmware-auth VMware Authentication Daemon 1.10 (Uses VNC, SOAP)
+Device type: specialized
+Running: VMware ESXi 7.X
+OS CPE: cpe:/o:vmware:esxi:7
+OS details: VMware ESXi 7.0
+Network Distance: 2 hops
+Service Info: Host: kst-hv-01.corp.kestrelmfg.example; OS: VMware ESXi; CPE: cpe:/o:vmware:esxi:7.0.3
+
+Nmap scan report for kst-hv-02.corp.kestrelmfg.example (10.20.8.12)
+Host is up (0.0073s latency).
+Not shown: 65532 closed tcp ports (reset)
+PORT      STATE SERVICE         VERSION
+80/tcp    open  http            VMware ESXi Server httpd
+443/tcp   open  ssl/https       VMware ESXi SOAP API 7.0.3
+902/tcp   open  ssl/vmware-auth VMware Authentication Daemon 1.10 (Uses VNC, SOAP)
+Device type: specialized
+Running: VMware ESXi 7.X
+OS CPE: cpe:/o:vmware:esxi:7
+OS details: VMware ESXi 7.0
+Network Distance: 2 hops
+Service Info: Host: kst-hv-02.corp.kestrelmfg.example; OS: VMware ESXi; CPE: cpe:/o:vmware:esxi:7.0.3
+
+Nmap scan report for kst-hv-03.corp.kestrelmfg.example (10.20.8.13)
+Host is up (0.0040s latency).
+Not shown: 65532 closed tcp ports (reset)
+PORT      STATE SERVICE         VERSION
+80/tcp    open  http            VMware ESXi Server httpd
+443/tcp   open  ssl/https       VMware ESXi SOAP API 7.0.3
+902/tcp   open  ssl/vmware-auth VMware Authentication Daemon 1.10 (Uses VNC, SOAP)
+Device type: specialized
+Running: VMware ESXi 7.X
+OS CPE: cpe:/o:vmware:esxi:7
+OS details: VMware ESXi 7.0
+Network Distance: 2 hops
+Service Info: Host: kst-hv-03.corp.kestrelmfg.example; OS: VMware ESXi; CPE: cpe:/o:vmware:esxi:7.0.3
+
+Nmap scan report for 10.20.9.201
+Host is up (0.0069s latency).
+Not shown: 65533 closed tcp ports (reset)
+PORT      STATE SERVICE VERSION
+22/tcp    open  ssh     OpenSSH 9.6p1 Ubuntu 3ubuntu13.5 (Ubuntu Linux; protocol 2.0)
+8080/tcp  open  http    Jetty 10.0.18
+Device type: general purpose
+Running: Linux 4.X|5.X
+OS CPE: cpe:/o:linux:linux_kernel:4 cpe:/o:linux:linux_kernel:5
+OS details: Linux 4.15 - 5.19
+Network Distance: 2 hops
+Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+
+OS and Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Mon Mar 22 21:47:31 2027 -- 4095 IP addresses (22 hosts up) scanned in 10047.12 seconds

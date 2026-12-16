@@ -1,0 +1,111 @@
+SOC_TOOLS.registerData('mailhdr', 'w06-header-verdicts', {
+  title: 'Week 6: header verdicts for Emails 1-3',
+  brief: '<p>Monday 2027-02-15. These are the three messages users reported directly, exactly as in the lab. All header times are UTC. Kestrel\'s gateway is <code>mx1.kestrelmfg.example</code> (203.0.113.15).</p>' +
+    '<ol><li>For each email, open <strong>Received hops</strong> and copy the hop list into your notes: HELO name, connecting IP, receiving host and UTC time. Decide which hop is the first one you can trust and why.</li>' +
+    '<li>On the <strong>Summary</strong> tab, write From, Return-Path and Reply-To side by side and note every mismatch.</li>' +
+    '<li>On the <strong>Authentication</strong> tab, record which domain SPF checked, which domain signed with DKIM, and whether either aligns with the From domain. Then check each result against the DNS records in the lab.</li>' +
+    '<li>The analyzer cannot see WHOIS or DNS. Domain age and the SPF record contents still come from the lab data.</li></ol>',
+  orgDomains: ['kestrelmfg.example'],
+  knownDomains: ['coldwaterbearings.example', 'fprairiebank.example'],
+  knownNames: ['Tom Brennan', 'Priya Natarajan'],
+  messages: [
+    {
+      label: 'Email 1 (reported by dlang from Junk)',
+      note: 'Reported by dlang from his Junk folder.',
+      raw: [
+        'Return-Path: <tbrennan@kestrelmfg.example>',
+        'Received: from mx1.kestrelmfg.example (mx1.kestrelmfg.example [203.0.113.15])',
+        '        by KST-EXCH-HYB-01.corp.kestrelmfg.example (10.20.2.40) with ESMTPS id 7F2C1A0B44',
+        '        for <dlang@kestrelmfg.example>; Mon, 15 Feb 2027 15:42:19 +0000',
+        'Authentication-Results: mx1.kestrelmfg.example;',
+        '        spf=fail (mx1.kestrelmfg.example: domain of tbrennan@kestrelmfg.example does not designate 203.0.113.48 as permitted sender) smtp.mailfrom=tbrennan@kestrelmfg.example;',
+        '        dkim=none (message not signed);',
+        '        dmarc=fail (p=quarantine dis=quarantine) header.from=kestrelmfg.example',
+        'X-KST-Gateway-Action: junk (DMARC policy)',
+        'Received: from exec-relay.test (unknown [203.0.113.48])',
+        '        by mx1.kestrelmfg.example (KestrelGW) with ESMTP id 4Wq8Zr1Kx2z',
+        '        for <dlang@kestrelmfg.example>; Mon, 15 Feb 2027 15:42:17 +0000',
+        'Received: from WIN-8QK2M1 ([10.0.0.14])',
+        '        by exec-relay.test with ESMTPSA id a91c33f0',
+        '        for <dlang@kestrelmfg.example>; Mon, 15 Feb 2027 15:42:15 +0000',
+        'From: "Tom Brennan" <tbrennan@kestrelmfg.example>',
+        'Reply-To: "Tom Brennan" <t.brennan.exec@quickmail-box.test>',
+        'To: "Dale Lang" <dlang@kestrelmfg.example>',
+        'Subject: =?UTF-8?B?VXJnZW50OiB3aXJlICQ0OCw3NTAgdG9kYXk=?=',
+        'Date: Mon, 15 Feb 2027 09:42:12 -0600',
+        'Message-ID: <20270215154212.3317@WIN-8QK2M1>',
+        'X-Mailer: Microsoft Outlook 16.0',
+        'MIME-Version: 1.0',
+        'Content-Type: text/plain; charset="UTF-8"',
+        '',
+        'Dale, I need you to handle a confidential wire before 3pm. I am in meetings',
+        'all day so reply here only. Details to follow.  Tom'
+      ].join('\n')
+    },
+    {
+      label: 'Email 2 (reported by mreyes)',
+      note: 'Reported by mreyes. Compare the sender domain with the supplier in the lab\'s DNS table, character by character.',
+      raw: [
+        'Return-Path: <ap@co1dwaterbearings.example>',
+        'Received: from mx1.kestrelmfg.example (mx1.kestrelmfg.example [203.0.113.15])',
+        '        by KST-EXCH-HYB-01.corp.kestrelmfg.example (10.20.2.40) with ESMTPS id 9A0E77D121',
+        '        for <mreyes@kestrelmfg.example>; Mon, 15 Feb 2027 14:20:09 +0000',
+        'Authentication-Results: mx1.kestrelmfg.example;',
+        '        spf=pass (mx1.kestrelmfg.example: domain of ap@co1dwaterbearings.example designates 203.0.113.163 as permitted sender) smtp.mailfrom=ap@co1dwaterbearings.example;',
+        '        dkim=pass header.d=co1dwaterbearings.example header.s=mail header.b=Qm7ZtR2x;',
+        '        dmarc=pass (p=none dis=none) header.from=co1dwaterbearings.example',
+        'X-KST-Gateway-Action: deliver',
+        'Received: from mail.co1dwaterbearings.example (mail.co1dwaterbearings.example [203.0.113.163])',
+        '        by mx1.kestrelmfg.example (KestrelGW) with ESMTPS id 4Wq7Tn0Bb5z',
+        '        for <mreyes@kestrelmfg.example>; Mon, 15 Feb 2027 14:20:07 +0000',
+        'DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=co1dwaterbearings.example; s=mail;',
+        '        t=1802701203; h=from:to:subject:date:message-id;',
+        '        bh=3Nq0vXo2b8yWm1Kc5r6s7T9uVwXyZaBcDeFgHiJkLmM=;',
+        '        b=Qm7ZtR2xL0pW9eV4c8dT1nH6sJ2kF5gA0rY3uI7oP9lZ4xC6vB1nM8qW2eR5tY0uI3oP6aS9dF2gH5jK8lZ1xC4vB7nM0qW3eR6tY9u=',
+        'From: "Coldwater Bearings Accounts" <ap@co1dwaterbearings.example>',
+        'To: "Maria Reyes" <mreyes@kestrelmfg.example>',
+        'Subject: Updated remittance details for Kestrel account 40-2291',
+        'Date: Mon, 15 Feb 2027 14:20:03 +0000',
+        'Message-ID: <b7d1e2c4-55aa-4f0e-9c3a-0e1f7d6a2b90@co1dwaterbearings.example>',
+        'MIME-Version: 1.0',
+        'Content-Type: multipart/mixed; boundary="----=_Part_8812"',
+        '',
+        'Hello Maria, our bank has changed. Please update the remittance account for all',
+        'open Coldwater invoices before Friday\'s payment run. New details attached.'
+      ].join('\n')
+    },
+    {
+      label: 'Email 3 (reported by dlang)',
+      note: 'Reported by dlang. Two DKIM signatures: find out which one DMARC used.',
+      raw: [
+        'Return-Path: <bounces+4471902-kst=kestrelmfg.example@em.esp-mailer.example>',
+        'Received: from mx1.kestrelmfg.example (mx1.kestrelmfg.example [203.0.113.15])',
+        '        by KST-EXCH-HYB-01.corp.kestrelmfg.example (10.20.2.40) with ESMTPS id 2D44B9E0C7',
+        '        for <dlang@kestrelmfg.example>; Mon, 15 Feb 2027 13:05:44 +0000',
+        'Authentication-Results: mx1.kestrelmfg.example;',
+        '        spf=pass (mx1.kestrelmfg.example: domain of bounces+4471902-kst=kestrelmfg.example@em.esp-mailer.example designates 198.51.100.36 as permitted sender) smtp.mailfrom=em.esp-mailer.example;',
+        '        dkim=pass header.d=fprairiebank.example header.s=esp1 header.b=kP2v8sQw;',
+        '        dkim=pass header.d=esp-mailer.example header.s=s1 header.b=Zr4mN0aa;',
+        '        dmarc=pass (p=reject dis=none) header.from=fprairiebank.example',
+        'X-KST-Gateway-Action: deliver',
+        'Received: from o36.em.esp-mailer.example (o36.em.esp-mailer.example [198.51.100.36])',
+        '        by mx1.kestrelmfg.example (KestrelGW) with ESMTPS id 4Wq2Hc3Lm8z',
+        '        for <dlang@kestrelmfg.example>; Mon, 15 Feb 2027 13:05:42 +0000',
+        'DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=fprairiebank.example; s=esp1;',
+        '        t=1802696740; h=from:to:subject:date:message-id:mime-version;',
+        '        bh=q1W8eR4tY7uI0oP3aS6dF9gH2jK5lZ8xC1vB4nM7qW0=; b=kP2v8sQw...',
+        'DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=esp-mailer.example; s=s1;',
+        '        t=1802696740; h=from:to:subject:date:message-id:feedback-id;',
+        '        bh=q1W8eR4tY7uI0oP3aS6dF9gH2jK5lZ8xC1vB4nM7qW0=; b=Zr4mN0aa...',
+        'From: "First Prairie Bank" <statements@fprairiebank.example>',
+        'To: dlang@kestrelmfg.example',
+        'Subject: Your commercial account statement is ready',
+        'Date: Mon, 15 Feb 2027 13:05:40 +0000',
+        'Message-ID: <0102018e7a.4471902@em.esp-mailer.example>',
+        'List-Unsubscribe: <https://em.esp-mailer.example/u/4471902>',
+        'MIME-Version: 1.0',
+        'Content-Type: text/html; charset="UTF-8"'
+      ].join('\n')
+    }
+  ]
+});

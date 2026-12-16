@@ -1,0 +1,48 @@
+{
+ "name": "INC-2027-0419-01 (your mapping)",
+ "versions": {
+  "attack": "20",
+  "navigator": "5.3.2",
+  "layer": "4.5"
+ },
+ "domain": "enterprise-attack",
+ "description": "Score 3 = decisive step, 2 = important, 1 = supporting. Comment = evidence.",
+ "sorting": 0,
+ "layout": {
+  "layout": "side",
+  "aggregateFunction": "average",
+  "showID": false,
+  "showName": true,
+  "showAggregateScores": false,
+  "countUnscored": false,
+  "expandedSubtechniques": "annotated"
+ },
+ "hideDisabled": false,
+ "techniques": [],
+ "gradient": {
+  "colors": [
+   "#ffffffff",
+   "#ffb74dff",
+   "#c62828ff"
+  ],
+  "minValue": 0,
+  "maxValue": 3
+ },
+ "legendItems": [
+  {
+   "label": "3 = decisive step",
+   "color": "#c62828"
+  },
+  {
+   "label": "1 = supporting",
+   "color": "#ffb74d"
+  }
+ ],
+ "metadata": [],
+ "links": [],
+ "showTacticRowBackground": false,
+ "tacticRowBackground": "#dddddd",
+ "selectTechniquesAcrossTactics": true,
+ "selectSubtechniquesWithParent": false,
+ "selectVisibleTechniques": false
+}

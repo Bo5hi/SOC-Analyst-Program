@@ -1,0 +1,134 @@
+[
+  {
+    "Alert": "KST-EDR-10301",
+    "Time": "08:02",
+    "Host": "KST-FIN-WS-014",
+    "User": "dlang",
+    "File": "invoice_0315.pdf.js",
+    "SHA256 (first 8)": "3f8749da",
+    "Signer": "(unsigned)",
+    "mal": "52",
+    "Command line": "wscript.exe C:\\Users\\dlang\\Downloads\\invoice_0315.pdf.js"
+  },
+  {
+    "Alert": "KST-EDR-10302",
+    "Time": "08:05",
+    "Host": "KST-FS-01",
+    "User": "svc_backup",
+    "File": "svchelper.dll",
+    "SHA256 (first 8)": "189337c8",
+    "Signer": "(unsigned)",
+    "mal": "38",
+    "Command line": "rundll32.exe C:\\ProgramData\\svchelper.dll,Start"
+  },
+  {
+    "Alert": "KST-EDR-10303",
+    "Time": "08:11",
+    "Host": "KST-ENG-WS-003",
+    "User": "rhughes",
+    "File": "rundll32.exe",
+    "SHA256 (first 8)": "695c55e1",
+    "Signer": "Microsoft Windows",
+    "mal": "0",
+    "Command line": "rundll32.exe C:\\Users\\rhughes\\AppData\\Local\\Temp\\kb5031.dll,Start"
+  },
+  {
+    "Alert": "KST-EDR-10304",
+    "Time": "08:20",
+    "Host": "KST-LT-0388",
+    "User": "tgarcia",
+    "File": "PDFConvertSetup.exe",
+    "SHA256 (first 8)": "bdbe72c7",
+    "Signer": "(unsigned)",
+    "mal": "3",
+    "Command line": "PDFConvertSetup.exe /S"
+  },
+  {
+    "Alert": "KST-EDR-10305",
+    "Time": "08:24",
+    "Host": "KST-FIN-WS-014",
+    "User": "dlang",
+    "File": "invoice_0315.pdf.js",
+    "SHA256 (first 8)": "3f8749da",
+    "Signer": "(unsigned)",
+    "mal": "52",
+    "Command line": "wscript.exe C:\\Users\\dlang\\Desktop\\invoice_0315.pdf.js"
+  },
+  {
+    "Alert": "KST-EDR-10306",
+    "Time": "08:40",
+    "Host": "KST-HR-WS-002",
+    "User": "swilson",
+    "File": "payroll_macro_tool.exe",
+    "SHA256 (first 8)": "ee708232",
+    "Signer": "(unsigned)",
+    "mal": "0",
+    "Command line": "payroll_macro_tool.exe"
+  },
+  {
+    "Alert": "KST-EDR-10307",
+    "Time": "09:02",
+    "Host": "KST-OT-JMP-01",
+    "User": "adm_jsmith",
+    "File": "plcscan.exe",
+    "SHA256 (first 8)": "6b26d8d1",
+    "Signer": "(unsigned)",
+    "mal": "17",
+    "Command line": "plcscan.exe -r 10.50.10.0/24"
+  },
+  {
+    "Alert": "KST-EDR-10308",
+    "Time": "09:15",
+    "Host": "KST-PUR-WS-004",
+    "User": "mreyes",
+    "File": "quote_viewer.exe",
+    "SHA256 (first 8)": "9370fb1b",
+    "Signer": "(unsigned)",
+    "mal": "LOOKUP_FAILED",
+    "Command line": "quote_viewer.exe"
+  },
+  {
+    "Alert": "KST-EDR-10309",
+    "Time": "09:30",
+    "Host": "KST-IT-WS-002",
+    "User": "jsmith",
+    "File": "kst-inventory.exe",
+    "SHA256 (first 8)": "0e32e47a",
+    "Signer": "Kestrel Manufacturing Code Signing",
+    "mal": "0",
+    "Command line": "kst-inventory.exe --scan"
+  },
+  {
+    "Alert": "KST-EDR-10310",
+    "Time": "09:48",
+    "Host": "KST-LT-0517",
+    "User": "cmoore",
+    "File": "chrome_update.exe",
+    "SHA256 (first 8)": "2efa9071",
+    "Signer": "(unsigned)",
+    "mal": "12",
+    "Command line": "chrome_update.exe"
+  },
+  {
+    "Alert": "KST-EDR-10311",
+    "Time": "10:05",
+    "Host": "KST-ENG-WS-003",
+    "User": "rhughes",
+    "File": "cadviewer_patch.exe",
+    "SHA256 (first 8)": "f180aa59",
+    "Signer": "(unsigned)",
+    "mal": "9",
+    "Command line": "cadviewer_patch.exe"
+  },
+  {
+    "Alert": "KST-EDR-10312",
+    "Time": "10:20",
+    "Host": "KST-SQL-01",
+    "User": "svc_sql",
+    "File": "sqlhelper.exe",
+    "SHA256 (first 8)": "e8f8204a",
+    "Signer": "(unsigned)",
+    "mal": "10",
+    "Command line": "sqlhelper.exe -install"
+  }
+]

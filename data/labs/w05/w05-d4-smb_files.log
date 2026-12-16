@@ -1,0 +1,11 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	smb_files
+#open	2027-02-10-12-00-00
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	fuid	action	path	name	size	prev_name	times.modified	times.accessed	times.created	times.changed
+#types	time	string	addr	port	addr	port	string	enum	string	string	count	string	time	time	time	time
+1802289135.040000	CUrm0ngtj2E7Gk2imd	10.10.30.71	60576	10.20.2.20	445	FTuEaRX7a1MSzYT9Bk	SMB::FILE_OPEN	\\\\10.20.2.20\\ADMIN$	kbupd.exe	0	-	1802289135.040000	1802289135.040000	1802289135.040000	1802289135.040000
+1802289137.510000	CUrm0ngtj2E7Gk2imd	10.10.30.71	60576	10.20.2.20	445	FTuEaRX7a1MSzYT9Bk	SMB::FILE_WRITE	\\\\10.20.2.20\\ADMIN$	kbupd.exe	184832	-	1802289137.500000	1802289137.500000	1802289135.040000	1802289137.500000
+#close	2027-02-11-12-00-00

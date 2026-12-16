@@ -1,0 +1,392 @@
+.irc-app { --irc-navy: #12306c; --irc-navy2: #1b3f86; --irc-ink: #2a2f45; --irc-muted: #7a8094; --irc-line: #e6e8ef; --irc-bg: #f4f5fa; --irc-slate: #4a5a7a; --irc-red: #ec6a72; --irc-blue: #1d5bd8; position: relative; display: flex; flex-direction: column; height: calc(100vh - 150px); min-height: 600px; background: var(--irc-bg); color: var(--irc-ink); border: 1px solid #d3d7e3; border-radius: 6px; overflow: hidden; font: 14px/1.45 "Segoe UI", Lato, Roboto, "Helvetica Neue", Arial, sans-serif; }
+.irc-app.irc-start { height: auto; min-height: 0; }
+.irc-app *, .irc-app *::before, .irc-app *::after { box-sizing: border-box; }
+.irc-app a { color: var(--irc-blue); text-decoration: none; }
+.irc-app a:hover { text-decoration: underline; }
+.irc-app h1, .irc-app h2, .irc-app h3 { margin: 0; font-weight: 600; }
+.irc-ic { width: 16px; height: 16px; flex: 0 0 auto; vertical-align: -3px; }
+.irc-grow { flex: 1 1 auto; }
+.irc-muted { color: var(--irc-muted); }
+.irc-small { font-size: 12px; }
+.irc-mono { font-family: Consolas, "SFMono-Regular", Menlo, monospace; font-size: 12.5px; }
+.irc-nowrap { white-space: nowrap; }
+.irc-pad { padding: 20px; }
+
+.irc-app input[type="text"], .irc-app select, .irc-app textarea { width: 100%; max-width: 100%; min-width: 0; font: 14px "Segoe UI", Lato, Roboto, Arial, sans-serif; color: var(--irc-ink); background: #fff; border: 1px solid #d8dbe6; border-radius: 6px; padding: 7px 10px; }
+.irc-app textarea { resize: vertical; line-height: 1.45; }
+.irc-app input:focus, .irc-app select:focus, .irc-app textarea:focus { outline: 2px solid rgba(29, 91, 216, 0.25); border-color: var(--irc-blue); }
+.irc-app input[type="checkbox"], .irc-app input[type="radio"] { width: auto; margin: 0; }
+.irc-app .irc-mono { font-family: Consolas, "SFMono-Regular", Menlo, monospace; font-size: 12.5px; }
+.irc-sel { width: auto !important; padding: 5px 8px !important; }
+.irc-sel-s { font-size: 13px !important; padding: 3px 6px !important; }
+
+.irc-top { flex: 0 0 auto; display: flex; align-items: center; gap: 6px; min-height: 58px; padding: 0 12px 0 0; background: var(--irc-navy); color: #fff; }
+.irc-brand { flex: 0 0 230px; padding: 0 18px; font-size: 15px; font-weight: 600; letter-spacing: 0.3px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.irc-start .irc-brand { flex: 1 1 auto; padding: 16px 18px; }
+.irc-tbtn { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; border: 0; border-radius: 6px; background: transparent; color: inherit; cursor: pointer; padding: 0; }
+.irc-tbtn:hover { background: rgba(255, 255, 255, 0.12); }
+.irc-tbtn .irc-ic { width: 20px; height: 20px; }
+.irc-burger .irc-ic { width: 22px; height: 22px; }
+.irc-ctx { display: inline-flex; align-items: center; gap: 10px; min-width: 0; border: 0; background: transparent; color: #fff; font: 600 15px "Segoe UI", Lato, Arial, sans-serif; cursor: pointer; padding: 6px 10px; border-radius: 6px; }
+.irc-ctx span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.irc-ctx:hover { background: rgba(255, 255, 255, 0.1); }
+.irc-topicons { display: flex; gap: 2px; }
+.irc-ctabs { display: flex; align-items: center; gap: 2px; min-width: 0; overflow-x: auto; scrollbar-width: thin; }
+.irc-cnum { font-weight: 700; padding: 0 10px 0 6px; }
+.irc-ctab { border: 0; background: transparent; color: #dfe6f7; font: 13.5px "Segoe UI", Lato, Arial, sans-serif; padding: 7px 11px; border-radius: 6px; cursor: pointer; white-space: nowrap; }
+.irc-ctab:hover { background: rgba(255, 255, 255, 0.1); color: #fff; }
+.irc-ctab.irc-on { background: #fff; color: var(--irc-navy); font-weight: 600; }
+
+.irc-shell { flex: 1 1 auto; display: flex; min-height: 0; position: relative; }
+.irc-side { flex: 0 0 230px; display: flex; flex-direction: column; background: #fff; border-right: 1px solid var(--irc-line); overflow-y: auto; }
+.irc-sidetoggled .irc-side { display: none; }
+.irc-user { position: relative; display: flex; align-items: center; gap: 10px; padding: 16px 12px 14px 16px; border-bottom: 1px solid var(--irc-line); }
+.irc-av { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 50%; background: linear-gradient(160deg, #8fb3e8, #2e4f8f); color: #fff; flex: 0 0 auto; }
+.irc-av .irc-ic { width: 22px; height: 22px; }
+.irc-uname { display: flex; flex-direction: column; min-width: 0; font-size: 13px; }
+.irc-uname span { color: var(--irc-muted); font-size: 11.5px; }
+.irc-ucaret { color: var(--irc-muted); width: 28px; height: 28px; margin-left: auto; }
+.irc-ucaret:hover { background: #f0f2f7; }
+.irc-navlist { padding: 10px 10px 12px; display: flex; flex-direction: column; gap: 2px; }
+.irc-navi { display: flex; align-items: center; gap: 14px; width: 100%; border: 0; background: transparent; color: #3a4058; font: 14.5px "Segoe UI", Lato, Arial, sans-serif; text-align: left; padding: 10px 14px; border-radius: 8px; cursor: pointer; }
+.irc-navi .irc-ic { width: 20px; height: 20px; color: #8a90a6; }
+.irc-navi:hover { background: #f1f3f8; }
+.irc-navi.irc-on { background: var(--irc-navy); color: #fff; box-shadow: 0 3px 8px rgba(18, 48, 108, 0.3); }
+.irc-navi.irc-on .irc-ic { color: #fff; }
+.irc-sec { margin: 16px 0 4px; padding: 0 14px; color: #6b7088; font-size: 12px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; }
+.irc-sidefoot { margin-top: auto; padding: 12px 16px; border-top: 1px solid var(--irc-line); color: var(--irc-muted); font-size: 11.5px; }
+
+.irc-main { flex: 1 1 auto; min-width: 0; overflow-y: auto; padding: 18px 22px 28px; }
+.irc-menu { position: absolute; z-index: 40; top: 100%; left: 0; min-width: 170px; margin-top: 4px; background: #fff; border: 1px solid #dcdfe8; border-radius: 6px; box-shadow: 0 8px 22px rgba(20, 30, 60, 0.18); padding: 4px 0; display: flex; flex-direction: column; }
+.irc-menu button, .irc-menu a { display: block; width: 100%; text-align: left; border: 0; background: transparent; color: var(--irc-ink); font: 13.5px "Segoe UI", Lato, Arial, sans-serif; padding: 7px 14px; cursor: pointer; white-space: nowrap; }
+.irc-menu button:hover, .irc-menu a:hover { background: #eef2fb; text-decoration: none; }
+.irc-umenu { left: auto; right: 10px; top: 60px; }
+.irc-mwrap { position: relative; display: inline-block; }
+
+.irc-guide { background: #fffbea; border: 1px solid #ecd98c; border-radius: 10px; padding: 8px 14px; margin-bottom: 16px; font-size: 13.5px; }
+.irc-guide summary { display: flex; align-items: center; gap: 8px; cursor: pointer; list-style: none; }
+.irc-guide summary::-webkit-details-marker { display: none; }
+.irc-guide summary::before { content: "\25B8"; color: #8a6d00; }
+.irc-guide[open] summary::before { content: "\25BE"; }
+.irc-guide p { margin: 8px 0 4px; }
+.irc-guide ol { margin: 6px 0 4px; padding-left: 22px; }
+.irc-guide li { margin: 3px 0; }
+.irc-gdone { color: #2f7a46; text-decoration: line-through; text-decoration-color: rgba(47, 122, 70, 0.5); }
+
+.irc-btn { display: inline-flex; align-items: center; gap: 6px; border: 1px solid transparent; background: #eceef3; color: #2a2f45; font: 600 13.5px "Segoe UI", Lato, Arial, sans-serif; padding: 8px 15px; border-radius: 7px; cursor: pointer; white-space: nowrap; }
+.irc-btn:hover { background: #e0e3eb; }
+.irc-btn:disabled { opacity: 0.5; cursor: default; }
+.irc-btn-sm { padding: 5px 11px; font-size: 12.5px; }
+.irc-btn-xs { padding: 2px 8px; font-size: 12px; font-weight: 600; }
+.irc-btn-on { background: var(--irc-navy); color: #fff; }
+.irc-btn-on:hover { background: var(--irc-navy2); }
+.irc-primary { background: var(--irc-navy); color: #fff; }
+.irc-primary:hover { background: var(--irc-navy2); }
+.irc-dark { background: #2c3446; color: #fff; }
+.irc-dark:hover { background: #3a4459; }
+.irc-danger { background: #fbe4e6; color: #b3262f; }
+.irc-danger:hover { background: #f7d0d4; }
+.irc-btn-ghostw { background: transparent; border: 1px solid rgba(255, 255, 255, 0.8); color: #fff; border-radius: 20px; }
+.irc-btn-ghostw:hover { background: rgba(255, 255, 255, 0.12); }
+
+.irc-card { background: #fff; border-radius: 14px; box-shadow: 0 2px 10px rgba(40, 50, 90, 0.07); margin-bottom: 18px; }
+.irc-cardh { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; padding: 14px 18px; border-bottom: 1px solid var(--irc-line); }
+.irc-cardh h3 { font-size: 16px; font-weight: 500; }
+.irc-cardb { padding: 14px 18px; }
+.irc-h1 { font-size: 24px; font-weight: 400 !important; }
+.irc-h2 { font-size: 19px; font-weight: 500 !important; }
+.irc-sech { font-size: 19px; font-weight: 400 !important; margin: 22px 0 12px !important; }
+.irc-empty { text-align: center; color: var(--irc-muted); padding: 18px !important; }
+.irc-card.irc-empty { padding: 28px !important; }
+
+.irc-band { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; background: linear-gradient(135deg, var(--irc-navy) 0%, #15387d 100%); color: #fff; border-radius: 14px; padding: 22px 22px 46px; margin-bottom: -28px; }
+.irc-bandh { font-size: 24px; font-weight: 600 !important; flex: 1 1 auto; }
+.irc-tiles { position: relative; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin: 0 14px 18px; }
+.irc-tile { display: flex; align-items: center; gap: 16px; padding: 18px 20px; border-right: 1px solid var(--irc-line); }
+.irc-tile:last-child { border-right: 0; }
+.irc-tile span, .irc-tlink { display: block; color: #8b90a3; font-size: 13.5px; }
+.irc-tlink { color: #2f9a4a !important; }
+.irc-tile strong { display: block; font-size: 22px; font-weight: 400; color: var(--irc-ink); }
+.irc-tic { width: 34px !important; height: 34px !important; }
+.irc-tic-g { color: #36a852; }
+.irc-tic-o { color: #f0a02a; }
+
+.irc-tblwrap { overflow-x: auto; }
+.irc-tbl { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+.irc-tbl th { text-align: left; font-weight: 600; color: #4b5068; background: #f7f8fb; border-bottom: 1px solid var(--irc-line); padding: 9px 12px; white-space: nowrap; }
+.irc-tbl td { border-bottom: 1px solid #eef0f5; padding: 9px 12px; vertical-align: top; }
+.irc-tbl tr:hover td { background: #fafbfe; }
+.irc-tbl-s { font-size: 12.5px; }
+.irc-tbl-s th, .irc-tbl-s td { padding: 6px 8px; }
+.irc-clip { max-width: 320px; overflow: hidden; text-overflow: ellipsis; }
+.irc-hash { word-break: break-all; max-width: 260px; }
+
+.irc-pill { display: inline-flex; align-items: center; gap: 4px; border: 0; border-radius: 6px; padding: 2px 9px; font: 600 12px "Segoe UI", Lato, Arial, sans-serif; background: #e9ebf1; color: #3c4258; white-space: nowrap; }
+button.irc-pill { cursor: pointer; }
+.irc-tagpill { display: inline-flex; align-items: center; gap: 4px; border-radius: 12px; padding: 1px 9px; margin: 2px 3px 2px 0; font-size: 12px; background: #eceef3; color: #3c4258; white-space: nowrap; }
+.irc-tagpill .irc-ic { width: 11px; height: 11px; }
+.irc-st-new { background: #e7ecf7; color: #234a9a; }
+.irc-st-assigned, .irc-st-inprogress { background: #fff1d6; color: #8a5a00; }
+.irc-st-pending { background: #f1e6fb; color: #6b3a96; }
+.irc-st-closed { background: #e4e6ea; color: #444b5c; }
+.irc-st-merged { background: #dff3f1; color: #13675e; }
+.irc-st-escalated { background: #e3e6ee; color: #2d3448; }
+.irc-st-open { background: #2f9a4a; color: #fff; }
+.irc-st-saved { background: #2f9a4a; color: #fff; }
+.irc-st-todo { color: #234a9a; }
+.irc-st-done { color: #2f7a46; }
+.irc-st-compromised { background: #fbe0e2; color: #a5222b; }
+.irc-st-notcompromised { background: #e2f3e7; color: #23663a; }
+.irc-sev-critical.irc-pill, .irc-sev-critical.irc-chip { background: #e5484f; color: #fff; }
+.irc-sev-high.irc-pill, .irc-sev-high.irc-chip { background: #f38a3c; color: #fff; }
+.irc-sev-medium.irc-pill, .irc-sev-medium.irc-chip { background: #f5c33b; color: #3d2f00; }
+.irc-sev-low.irc-pill, .irc-sev-low.irc-chip { background: #4f8fe0; color: #fff; }
+.irc-sev-informational.irc-pill, .irc-sev-informational.irc-chip { background: #36a7a0; color: #fff; }
+.irc-outc { background: #fff; color: var(--irc-navy); }
+.irc-classp { background: #fde9c8; color: #7a4b00; }
+.irc-classp.irc-unset { background: #eceef3; color: #7a8094; }
+.irc-alertsp { background: #e8eefc; color: #234a9a; }
+.irc-res { background: #e9f4ec; color: #24683b; }
+.irc-catp { background: #eef0f6; color: #4a5068; font-weight: 500; }
+.irc-tlp { display: inline-block; border-radius: 4px; padding: 1px 6px; font: 700 11px Consolas, Menlo, monospace; background: #000; white-space: nowrap; }
+.irc-tlp-red { color: #ff3a3a; }
+.irc-tlp-amber, .irc-tlp-amber-strict { color: #ffc000; }
+.irc-tlp-green { color: #33ff00; }
+.irc-tlp-clear { color: #fff; }
+.irc-ioc { display: inline-block; border: 1px solid #dfe3ec; background: #f7f8fb; border-radius: 4px; padding: 1px 6px; margin: 2px 4px 2px 0; font: 12px Consolas, Menlo, monospace; word-break: break-all; }
+.irc-ioc em { font-style: normal; color: #7a8094; margin-right: 4px; }
+.irc-mitre { display: inline-block; background: #eef0fb; color: #2b3a87; border-radius: 4px; padding: 1px 7px; margin: 2px 4px 2px 0; font-size: 12.5px; }
+
+.irc-ahead-row { margin-bottom: 14px; }
+.irc-abar { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 10px; }
+.irc-abar .irc-sel { min-width: 230px; color: #6b7088; }
+.irc-perpage { display: inline-flex; align-items: center; gap: 6px; color: #3a4058; font-size: 14px; }
+.irc-fpanel { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 10px 14px; padding: 14px 18px; }
+.irc-fpanel label { display: flex; flex-direction: column; gap: 4px; font-size: 12.5px; font-weight: 600; color: #4b5068; }
+.irc-fbtns { display: flex; gap: 8px; align-items: flex-end; }
+.irc-bulk { position: sticky; top: -18px; z-index: 5; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; background: #e8edf9; border: 1px solid #cdd7f0; border-radius: 10px; padding: 8px 12px; margin-bottom: 12px; }
+
+.irc-acard { position: relative; background: #fff; border-radius: 22px; box-shadow: 0 2px 12px rgba(40, 50, 90, 0.08); padding: 18px 22px 16px; margin: 0 0 16px; transition: background 0.12s; }
+.irc-acard:hover { background: #f0f0f4; }
+.irc-asel { outline: 2px solid var(--irc-blue); }
+.irc-atop { display: flex; align-items: flex-start; gap: 16px; }
+.irc-acheck { margin-top: 18px !important; width: 18px !important; height: 18px; }
+.irc-aav { position: relative; flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center; width: 50px; height: 50px; border-radius: 50%; background: #7b2ff0; color: #fff; }
+.irc-aav > .irc-ic { width: 24px; height: 24px; }
+.irc-aav i { position: absolute; right: -8px; bottom: -8px; display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; background: #3a4258; color: #fff; border: 2px solid #fff; }
+.irc-aav i .irc-ic { width: 14px; height: 14px; }
+.irc-aav.irc-sev-critical { background: #8a2be2; }
+.irc-aav.irc-sev-high { background: #a13ad8; }
+.irc-aav.irc-sev-medium { background: #6f4bd8; }
+.irc-aav.irc-sev-low { background: #4e63d0; }
+.irc-aav.irc-sev-informational, .irc-aav.irc-sev-unspecified { background: #5c6b8a; }
+.irc-atitlewrap { flex: 1 1 auto; min-width: 0; padding-top: 2px; }
+.irc-atitle { display: block; color: #3a3f55 !important; font-weight: 600; font-size: 15px; text-transform: uppercase; letter-spacing: 0.1px; }
+.irc-atitle:hover { color: #7b2ff0 !important; text-decoration: none !important; }
+.irc-auuid { color: #8a8fa3; font-style: italic; font-size: 13.5px; margin-top: 2px; word-break: break-all; }
+.irc-aicons { display: flex; flex-direction: column; align-items: center; color: #2a2f45; }
+.irc-aicons .irc-tbtn { width: 28px; height: 26px; }
+.irc-aicons .irc-tbtn:hover { background: #e3e5ec; }
+.irc-aicons .irc-ic { width: 16px; height: 16px; }
+.irc-aactions { display: none; flex-wrap: wrap; justify-content: flex-end; gap: 10px; margin: 6px 0 4px; }
+.irc-acard:hover .irc-aactions, .irc-aexp .irc-aactions, .irc-acard:focus-within .irc-aactions { display: flex; }
+@media (hover: none) { .irc-aactions { display: flex; } }
+@media (max-width: 760px) { .irc-tbl td:first-child { min-width: 170px; } }
+.irc-linkedlist { margin: 2px 0 0; padding-left: 20px; font-size: 14px; line-height: 1.7; }
+.irc-abtn { display: inline-flex; align-items: center; gap: 4px; border: 0; border-radius: 6px; background: var(--irc-slate); color: #fff; font: 500 13px "Segoe UI", Lato, Arial, sans-serif; padding: 8px 16px; cursor: pointer; box-shadow: 0 2px 5px rgba(40, 50, 90, 0.2); white-space: nowrap; }
+.irc-abtn:hover { background: #3c4a66; }
+.irc-abtn:disabled { opacity: 0.45; cursor: default; }
+.irc-abtn .irc-ic { width: 12px; height: 12px; }
+.irc-abtn-red { background: var(--irc-red); }
+.irc-abtn-red:hover { background: #dd535c; }
+.irc-abody { margin: 8px 0 0 66px; white-space: pre-wrap; color: #3a3f55; font-size: 14.5px; line-height: 1.6; max-height: 7.5em; overflow: hidden; cursor: pointer; overflow-wrap: anywhere; -webkit-mask-image: linear-gradient(#000 70%, transparent); mask-image: linear-gradient(#000 70%, transparent); }
+.irc-aexp .irc-abody { max-height: none; -webkit-mask-image: none; mask-image: none; }
+.irc-amitre, .irc-asec { margin: 8px 0 0 66px; font-size: 13px; }
+.irc-asec strong, .irc-amitre strong { margin-right: 6px; color: #4b5068; }
+.irc-raw { margin: 10px 0 0 66px; }
+.irc-raw summary { cursor: pointer; font-weight: 600; color: #4b5068; font-size: 13px; }
+.irc-raw pre, .irc-code { background: #f6f7fa; border: 1px solid #e6e8ef; border-radius: 6px; padding: 10px; font: 12px/1.5 Consolas, Menlo, monospace; white-space: pre-wrap; word-break: break-all; max-height: 320px; overflow: auto; margin: 6px 0 0; color: #2a2f45; }
+.irc-alink { display: inline-flex; align-items: center; gap: 3px; margin: 10px 0 0 66px; color: #3a3f55 !important; font-weight: 700; font-style: italic; }
+.irc-alink .irc-ic { width: 14px; height: 14px; }
+.irc-achips { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 16px; margin: 12px 0 0 66px; font-size: 14px; color: #5a5f75; }
+.irc-chip { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+.irc-chip.irc-sev-critical, .irc-chip.irc-sev-high, .irc-chip.irc-sev-medium, .irc-chip.irc-sev-low, .irc-chip.irc-sev-informational { background: transparent; }
+.irc-chip.irc-sev-critical { color: #c62f36; }
+.irc-chip.irc-sev-high { color: #c4601a; }
+.irc-chip.irc-sev-medium { color: #8a6a00; }
+.irc-chip.irc-sev-low { color: #2f66b8; }
+.irc-chip.irc-sev-informational { color: #1f7b75; }
+.irc-achips .irc-pill { font-size: 12.5px; padding: 3px 10px; }
+.irc-pager { display: flex; gap: 4px; justify-content: center; flex-wrap: wrap; margin: 6px 0 10px; }
+.irc-pbtn { border: 1px solid #d8dbe6; background: #fff; border-radius: 6px; min-width: 34px; padding: 5px 9px; cursor: pointer; font: 13px "Segoe UI", Arial, sans-serif; }
+.irc-pbtn.irc-on { background: var(--irc-navy); color: #fff; border-color: var(--irc-navy); }
+
+.irc-scrim { position: fixed; inset: 0; background: rgba(20, 24, 40, 0.45); z-index: 150; }
+.irc-drawer { position: fixed; top: 0; right: 0; bottom: 0; z-index: 151; width: min(620px, 100vw); background: #fff; box-shadow: -8px 0 24px rgba(10, 20, 50, 0.25); display: flex; flex-direction: column; font: 14px/1.45 "Segoe UI", Lato, Roboto, Arial, sans-serif; color: var(--irc-ink); }
+.irc-dhead { display: flex; align-items: flex-start; gap: 10px; padding: 16px 18px; background: var(--irc-navy); color: #fff; }
+.irc-dhead > div { flex: 1 1 auto; min-width: 0; }
+.irc-dhead h2 { font-size: 17px; font-weight: 600; margin: 0; overflow-wrap: anywhere; }
+.irc-dkick { font-size: 12px; opacity: 0.8; }
+.irc-dbody { flex: 1 1 auto; overflow-y: auto; padding: 14px 18px 24px; }
+.irc-dactions { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; }
+.irc-dh { font-size: 14px !important; font-weight: 600 !important; color: #3a4058; margin: 18px 0 6px !important; text-transform: uppercase; letter-spacing: 0.5px; }
+.irc-kvtbl { width: 100%; border-collapse: collapse; font-size: 13px; }
+.irc-kvtbl th { text-align: left; width: 160px; color: #6b7088; font-weight: 600; padding: 4px 8px 4px 0; vertical-align: top; border: 0; }
+.irc-kvtbl td { padding: 4px 0; border: 0; overflow-wrap: anywhere; }
+.irc-pre { white-space: pre-wrap; overflow-wrap: anywhere; background: #f7f8fb; border-radius: 6px; padding: 10px 12px; font-size: 13.5px; }
+
+.irc-scrim-m { z-index: 160; }
+.irc-modal { position: fixed; z-index: 161; top: 4vh; left: 50%; transform: translateX(-50%); width: min(620px, calc(100vw - 20px)); max-height: 92vh; overflow-y: auto; background: #fff; border-radius: 14px; box-shadow: 0 20px 50px rgba(10, 20, 50, 0.35); font: 14px/1.45 "Segoe UI", Lato, Roboto, Arial, sans-serif; color: var(--irc-ink); }
+.irc-modal-w { width: min(980px, calc(100vw - 20px)); }
+.irc-modal input[type="text"], .irc-modal select, .irc-modal textarea { width: 100%; font: 14px "Segoe UI", Lato, Roboto, Arial, sans-serif; border: 1px solid #d8dbe6; border-radius: 6px; padding: 8px 12px; background: #fff; color: var(--irc-ink); }
+.irc-modal .irc-mono { font-family: Consolas, Menlo, monospace !important; font-size: 13px !important; }
+.irc-modal input[type="checkbox"], .irc-modal input[type="radio"] { width: auto; }
+.irc-mhead { display: flex; align-items: center; gap: 10px; padding: 16px 22px; border-bottom: 1px solid var(--irc-line); }
+.irc-mhead h2 { flex: 1 1 auto; font-size: 18px; font-weight: 400; margin: 0; }
+.irc-mhead .irc-tbtn { color: #444b5c; }
+.irc-mhead .irc-tbtn:hover { background: #eef0f5; }
+.irc-mform { padding: 16px 22px 18px; }
+.irc-grid2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 18px; }
+.irc-span2 { grid-column: 1 / -1; }
+.irc-fl { display: block; margin-bottom: 14px; }
+.irc-fl > span { display: block; font-weight: 600; font-size: 14.5px; color: #3a4058; margin-bottom: 6px; }
+.irc-flrow { display: flex !important; align-items: center; gap: 8px; }
+.irc-chk { display: flex; align-items: center; gap: 10px; margin: 4px 0 12px; font-size: 14.5px; color: #3a4058; cursor: pointer; }
+.irc-chk input { width: 18px !important; height: 18px; }
+.irc-checks { display: flex; flex-direction: column; gap: 4px; max-height: 170px; overflow-y: auto; font-size: 13.5px; }
+.irc-checks label { display: flex; align-items: center; gap: 8px; cursor: pointer; overflow-wrap: anywhere; }
+.irc-checks em { font-style: normal; color: #7a8094; font-size: 12px; }
+.irc-checks-box { border: 1px solid #e3e6ee; border-radius: 6px; padding: 8px 10px; min-height: 38px; }
+.irc-mtitle { margin-bottom: 12px; color: #4b5068; }
+.irc-mtabs { display: inline-flex; border: 1px solid #d8dbe6; border-radius: 6px; overflow: hidden; margin-bottom: 14px; flex-wrap: wrap; }
+.irc-mtab { border: 0; background: #fff; color: #8a90a6; font: 15px "Segoe UI", Lato, Arial, sans-serif; padding: 9px 18px; cursor: pointer; }
+.irc-mtab + .irc-mtab { border-left: 1px solid #d8dbe6; }
+.irc-mtab.irc-on { background: #e8effb; color: #1d3f86; box-shadow: inset 0 0 0 1px #3b67c2; }
+.irc-mfoot { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; border-top: 1px solid var(--irc-line); padding-top: 14px; margin-top: 6px; }
+.irc-mfoot .irc-btn { padding: 10px 22px; font-size: 15px; font-weight: 500; }
+.irc-err { color: #b3262f; font-size: 13px; }
+.irc-seg { display: flex; flex-wrap: wrap; border: 1px solid #d8dbe6; border-radius: 6px; overflow: hidden; }
+.irc-seg label { flex: 1 1 auto; cursor: pointer; border-right: 1px solid #e3e6ee; }
+.irc-seg label:last-child { border-right: 0; }
+.irc-seg input { position: absolute; opacity: 0; pointer-events: none; }
+.irc-seg span { display: block; padding: 9px 14px; text-align: center; color: #8a90a6; font-size: 14px; white-space: nowrap; }
+.irc-seg input:checked + span { background: #e8effb; color: #1d3f86; box-shadow: inset 0 0 0 2px #3b67c2; }
+.irc-seg input:focus-visible + span { outline: 2px solid var(--irc-blue); }
+.irc-taged { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; border: 1px solid #d8dbe6; border-radius: 6px; padding: 6px 8px; background: #fff; }
+.irc-taged .irc-taginp { flex: 1 1 120px; border: 0 !important; outline: 0 !important; padding: 4px !important; min-width: 100px; }
+.irc-tagchip { display: inline-flex; align-items: center; gap: 4px; background: #eceef3; border-radius: 5px; padding: 3px 4px 3px 9px; font-size: 14px; }
+.irc-tagchip button { border: 0; background: transparent; cursor: pointer; font-size: 16px; line-height: 1; padding: 0 4px; color: #2a2f45; }
+.irc-listbox { height: auto; }
+
+.irc-caseband { padding: 22px 24px 26px; margin-bottom: 12px; align-items: flex-start; }
+.irc-cbmain { flex: 1 1 360px; min-width: 0; }
+.irc-cbmain .irc-bandh { font-size: 20px; overflow-wrap: anywhere; }
+.irc-cbmeta { font-size: 13px; opacity: 0.9; margin-top: 8px; }
+.irc-cbside { display: flex; flex-direction: column; align-items: flex-end; gap: 6px; font-size: 13px; text-align: right; }
+.irc-cbside > div:first-child { display: flex; gap: 6px; }
+.irc-cpills { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 0 0 10px; }
+.irc-statebtn { font-size: 12.5px; padding: 4px 12px; }
+.irc-statebtn:hover { filter: brightness(1.08); }
+.irc-cbtns { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+.irc-closedbar { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; background: #eef0f5; border-radius: 10px; padding: 10px 14px; margin-bottom: 16px; font-size: 13.5px; }
+.irc-tabhead { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; padding: 14px 18px; }
+.irc-tlq { width: 220px !important; padding: 5px 9px !important; font-size: 13px !important; }
+
+.irc-md { font-size: 14px; line-height: 1.55; overflow-wrap: anywhere; }
+.irc-md h3, .irc-md h4, .irc-md h5, .irc-md h6 { margin: 12px 0 6px; font-weight: 600; }
+.irc-md h3 { font-size: 17px; }
+.irc-md h4 { font-size: 15px; }
+.irc-md p { margin: 0 0 8px; }
+.irc-md ul, .irc-md ol { margin: 0 0 8px; padding-left: 22px; }
+.irc-md code { background: #f1f2f6; border-radius: 3px; padding: 0 4px; font: 12.5px Consolas, Menlo, monospace; }
+.irc-md pre { background: #f6f7fa; border: 1px solid #e6e8ef; border-radius: 6px; padding: 10px; white-space: pre-wrap; font: 12px Consolas, Menlo, monospace; }
+.irc-mdsplit { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 14px; }
+.irc-mdin { font: 13px/1.5 Consolas, Menlo, monospace !important; min-height: 280px; }
+.irc-mdprev { border: 1px dashed #d8dbe6; border-radius: 6px; padding: 10px 12px; max-height: 420px; overflow-y: auto; }
+
+.irc-notes { display: grid; grid-template-columns: 280px minmax(0, 1fr); gap: 16px; }
+.irc-notetree, .irc-noteed { padding: 12px 14px; margin-bottom: 0; }
+.irc-ndir { margin-bottom: 10px; }
+.irc-ndirh { display: flex; align-items: center; gap: 6px; padding: 4px 0; color: #3a4058; }
+.irc-nitem { display: flex; align-items: center; gap: 6px; width: 100%; text-align: left; border: 0; background: transparent; padding: 5px 8px 5px 22px; border-radius: 6px; cursor: pointer; font: 13.5px "Segoe UI", Lato, Arial, sans-serif; color: #2a2f45; }
+.irc-nitem:hover { background: #f1f3f8; }
+.irc-nitem.irc-on { background: #e8effb; color: #1d3f86; font-weight: 600; }
+.irc-ntitle { font-size: 16px !important; font-weight: 600; margin-bottom: 10px; }
+
+.irc-tl { padding: 14px 18px; }
+.irc-tlday { font-weight: 700; color: var(--irc-navy); margin: 14px 0 6px; padding-left: 88px; }
+.irc-tlday:first-child { margin-top: 0; }
+.irc-tlev { display: grid; grid-template-columns: 76px 14px minmax(0, 1fr); gap: 0 10px; }
+.irc-tltime { text-align: right; font: 13px Consolas, Menlo, monospace; color: #4b5068; padding-top: 2px; }
+.irc-tltime span { display: block; font-size: 10.5px; color: #9095a8; }
+.irc-tldot { position: relative; }
+.irc-tldot::before { content: ""; position: absolute; left: 6px; top: 0; bottom: 0; width: 2px; background: #dfe3ec; }
+.irc-tldot::after { content: ""; position: absolute; left: 1px; top: 5px; width: 12px; height: 12px; border-radius: 50%; background: #8a90a6; border: 2px solid #fff; box-shadow: 0 0 0 1px #c9cedb; }
+.irc-cat-initialaccess::after, .irc-cat-execution::after, .irc-cat-persistence::after, .irc-cat-privilegeescalation::after, .irc-cat-credentialaccess::after, .irc-cat-lateralmovement::after, .irc-cat-commandandcontrol::after, .irc-cat-exfiltration::after, .irc-cat-impact::after, .irc-cat-collection::after, .irc-cat-discovery::after, .irc-cat-stealth::after, .irc-cat-defenseimpairment::after, .irc-cat-reconnaissance::after, .irc-cat-resourcedevelopment::after { background: #e5484f; }
+.irc-cat-remediation::after { background: #2f9a4a; }
+.irc-cat-legitimate::after { background: #4f8fe0; }
+.irc-tlbody { padding: 0 0 16px; min-width: 0; }
+.irc-tltitle { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; font-weight: 600; }
+.irc-tldesc { font-size: 13px; color: #4b5068; white-space: pre-wrap; overflow-wrap: anywhere; margin-top: 3px; }
+.irc-tllinks { margin-top: 4px; }
+.irc-tlasset { display: inline-block; background: #e8effb; color: #1d3f86; border-radius: 4px; padding: 1px 6px; margin: 2px 4px 2px 0; font-size: 12px; }
+
+.irc-sfilters { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 10px 14px; }
+.irc-sfilters label { display: flex; flex-direction: column; gap: 4px; font-weight: 600; font-size: 13.5px; color: #3a4058; }
+.irc-sfbtns { display: flex; gap: 6px; align-items: flex-end; }
+.irc-presets { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; background: #f8f8fc; border-radius: 8px; padding: 10px; }
+.irc-presets span { width: 100%; color: #7a8094; font-size: 12.5px; text-transform: uppercase; letter-spacing: 0.5px; }
+.irc-preset { border: 0; background: #fff; color: var(--irc-blue); font: 600 12.5px "Segoe UI", Arial, sans-serif; padding: 6px 12px; border-radius: 6px; box-shadow: 0 1px 3px rgba(30, 40, 80, 0.12); cursor: pointer; }
+.irc-statgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; }
+.irc-stat { padding: 18px 22px; margin: 0; }
+.irc-stath { font-size: 17px; text-transform: uppercase; color: #5a5f75; letter-spacing: 0.2px; margin-bottom: 8px; }
+.irc-big { font-size: 46px; font-weight: 300; line-height: 1.1; color: #2a2f45; }
+.irc-kv { display: flex; justify-content: space-between; padding: 3px 0; font-size: 14.5px; color: #5a5f75; text-transform: uppercase; }
+.irc-kv strong { color: #2a2f45; }
+.irc-hpu { border-top: 4px solid #e5484f; }
+.irc-hpu .irc-btn { margin-top: 10px; }
+.irc-bar { margin: 6px 0; font-size: 13px; }
+.irc-barl { display: block; color: #4b5068; }
+.irc-bart { display: block; height: 8px; border-radius: 4px; background: #eef0f5; overflow: hidden; margin-top: 2px; }
+.irc-bart i { display: block; height: 100%; background: #3f7be0; }
+.irc-bart i.irc-sev-critical { background: #e5484f; }
+.irc-bart i.irc-sev-high { background: #f38a3c; }
+.irc-bart i.irc-sev-medium { background: #f5c33b; }
+.irc-bart i.irc-sev-informational { background: #36a7a0; }
+
+.irc-cat { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 12px; margin-top: 12px; }
+.irc-app a.irc-catitem { display: flex; flex-direction: column; gap: 6px; border: 1px solid var(--irc-line); border-radius: 12px; padding: 14px 16px; color: inherit; text-decoration: none; background: #fff; }
+.irc-app a.irc-catitem:hover { border-color: var(--irc-navy); }
+.irc-wk { font-size: 12px; font-weight: 700; color: var(--irc-navy); text-transform: uppercase; letter-spacing: 0.5px; }
+
+.irc-toast { position: absolute; left: 16px; bottom: 16px; z-index: 300; display: flex; align-items: center; gap: 10px; max-width: min(520px, calc(100% - 32px)); background: #2c3446; color: #fff; padding: 12px 18px; border-radius: 8px; box-shadow: 0 8px 22px rgba(0, 0, 0, 0.25); font-size: 14px; }
+.irc-toast-ok { background: #3aa35a; }
+.irc-toast-err { background: #c7343c; }
+.irc-toast .irc-ic { width: 20px; height: 20px; }
+
+@media (max-width: 980px) {
+  .irc-brand { flex-basis: auto; max-width: 170px; }
+  .irc-tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .irc-tile:nth-child(2) { border-right: 0; }
+  .irc-notes { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 760px) {
+  .irc-app { height: calc(100vh - 120px); border-radius: 0; }
+  .irc-brand { display: none; }
+  .irc-side { position: absolute; z-index: 60; top: 0; bottom: 0; left: 0; width: 250px; box-shadow: 6px 0 18px rgba(0, 0, 0, 0.2); }
+  .irc-main { padding: 12px 10px 24px; }
+  .irc-acard { padding: 14px 14px 12px; border-radius: 16px; }
+  .irc-aav { width: 38px; height: 38px; }
+  .irc-aav i { width: 22px; height: 22px; right: -6px; bottom: -6px; }
+  .irc-abody, .irc-amitre, .irc-asec, .irc-raw, .irc-alink, .irc-achips { margin-left: 0; }
+  .irc-achips { gap: 4px 10px; font-size: 13px; }
+  .irc-tiles { grid-template-columns: minmax(0, 1fr); margin: 0 8px 16px; }
+  .irc-tile { border-right: 0; border-bottom: 1px solid var(--irc-line); }
+  .irc-grid2, .irc-mdsplit { grid-template-columns: minmax(0, 1fr); }
+  .irc-cbside { align-items: flex-start; text-align: left; }
+  .irc-topicons .irc-tbtn:nth-child(n+2):not(:nth-child(4)) { display: none; }
+  .irc-ctx { font-size: 13.5px; }
+  .irc-seg span { padding: 8px 10px; font-size: 13px; }
+  .irc-tlday { padding-left: 0; }
+  .irc-tlev { grid-template-columns: 60px 14px minmax(0, 1fr); }
+}

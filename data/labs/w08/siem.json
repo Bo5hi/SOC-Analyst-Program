@@ -1,0 +1,25 @@
+{
+  "events": {
+    "kestrel-signinlogs-2027-03-01.csv": {
+      "index": "cloud",
+      "sourcetype": "azure:aad:signin",
+      "timeField": "TimeGenerated",
+      "host": "kestrelmfg.onmicrosoft.com",
+      "format": "csv"
+    },
+    "kestrel-officeactivity-2027-03-01.csv": {
+      "index": "cloud",
+      "sourcetype": "o365:management:activity",
+      "timeField": "TimeGenerated",
+      "host": "kestrelmfg.onmicrosoft.com",
+      "format": "csv"
+    },
+    "kestrel-cloudtrail-admin-2027-03-01.json": {
+      "index": "cloud",
+      "sourcetype": "aws:cloudtrail",
+      "timeField": "eventTime",
+      "host": "aws-111122223333",
+      "format": "json"
+    }
+  }
+}

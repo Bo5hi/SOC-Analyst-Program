@@ -1,0 +1,6 @@
+{
+  "events": {
+    "kst-winsec-2027-01-21.csv": { "index": "wineventlog", "sourcetype": "WinEventLog:Security", "timeField": "TimeCreatedUTC", "hostField": "Computer", "format": "csv" },
+    "kst-winsys-2027-01-21.csv": { "index": "wineventlog", "sourcetype": "WinEventLog:System", "timeField": "TimeCreatedUTC", "hostField": "Computer", "format": "csv" }
+  }
+}

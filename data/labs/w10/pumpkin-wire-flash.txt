@@ -1,0 +1,37 @@
+==== PASTED FROM TCM-ISAC FLASH 2027-031 (PDF copy, formatting lost) ====
+TLP:AMBER   Issued 2027-03-15 06:40 UTC
+Campaign: PUMPKIN WIRE (invoice fraud + loader), targeting manufacturers in MO/KS
+
+1. Delivery
+Lures claim to be overdue invoices. Links point to
+hxxps://login[.]vendor-payments[.]example/portal/invoice.php and the
+reply-to is billing[@]vendor-payments[.]example. Mail was relayed through
+smtp(.)invoicing-portal(.)example [203.0.113.89].
+
+2. Payload
+invoice_0315.pdf.js  SHA256 3f8749daf6281794d5eba15bbbd12af0fa4ad8264799124aa876121a270f619f
+                     SHA1   661b65919033d3ed8584008863b3745293259870
+                     MD5    a8ae4b39b7f011234fa54bae6043fbe6
+The .js downloads a second stage from hxxp://cdn-update[.]test/kb/KB5031.msi
+(SHA256 0b158d27cac7c83df70e60508f5c820cfe67308de23cff05bd8aaf7323c66442),
+which drops svchelper.dll
+(SHA256 189337c837a5a8b6094435fabc418e4e91d81f0e812e9fc59365ae020503a55a).
+
+3. C2 / infrastructure (member submissions, NOT deduplicated)
+  member A: 198[.]51[.]100[.]47:8080        beacon every 300s
+  member B: 198.51.100.47                    same host
+  member C: 203.0.113.88                     hosts the payment portal
+  member C: 192.0.2.15, 192.0.2.16, 192.0.2.15    staging
+  member D: 198.51.100.300                   (typo, see correction)
+  member D correction: 198.51.100.30
+  member D: Cdn-Update.TEST and files.cdn-update.test
+  member E: loader hash as printed by their EDR:
+            3F8749DAF6281794D5EBA15BBBD12AF0FA4AD8264799124AA876121A270F619F
+  member E: loader version string v2.4.1 (not an IOC)
+
+==== KESTREL ANALYST NOTES (mchen, 2027-03-15 16:10 CDT) ====
+Proxy shows 10.10.20.15 (KST-FIN-WS-014, dlang) fetched hxxp://cdn-update[.]test/kb/KB5031.msi
+at 2027-03-15 20:58 UTC. Our egress 203.0.113.5 appears in their portal logs.
+Same host also queried files.cdn-update.test. dlang reported the lure to
+phishing@kestrelmfg.example. Lookups from 10.10.20.15 to KST-DC-01 (10.20.1.10) are normal.
+TODO: block domains + IPs, sweep for hashes, enrich everything.

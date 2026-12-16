@@ -1,0 +1,141 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:10.541
+Almost every attack on a Windows network touches an account. Somebody logs on, gets a ticket, creates a user, or starts a process.
+
+2
+00:00:10.891 --> 00:00:18.027
+Windows writes each of those down. Learn to read them, and you can rebuild an attacker's path from the log alone.
+
+3
+00:00:18.727 --> 00:00:27.360
+First, the Security log is written only by the Local Security Authority. Apps can't write there, so it's the most trusted log on the box.
+
+4
+00:00:27.710 --> 00:00:35.558
+Next, always ask which machine wrote the event. The domain controller records that it checked a password or issued a ticket.
+
+5
+00:00:35.908 --> 00:00:40.729
+The server or workstation the user actually reached records the logon itself.
+
+6
+00:00:41.079 --> 00:00:53.647
+So a user signing in to KST-FS-01 leaves a Kerberos event on a domain controller, and a 4624 on KST-FS-01.
+
+7
+00:00:54.347 --> 00:01:03.703
+Let's read one. This is a 4624, a successful logon, written by the file server, KST-FS-01.
+
+8
+00:01:04.053 --> 00:01:15.539
+Check the time first. That Z means Coordinated Universal Time. Event Viewer shows it as 9:40 Central, so note which one you used.
+
+9
+00:01:15.889 --> 00:01:26.002
+Next, two accounts. The subject is who reported the action, here the server itself. The target is who logged on: adm_jsmith.
+
+10
+00:01:26.352 --> 00:01:38.677
+Then the logon type. Ten means Remote Desktop, coming from 10.10.40.12, which is KST-IT-WS-002.
+
+11
+00:01:39.027 --> 00:01:47.350
+Last, the logon identifier. Everything that session does later carries the same identifier. It's the thread you pull.
+
+12
+00:01:48.050 --> 00:01:57.705
+The logon type tells you how they got in. Three you'll see constantly: 2 is interactive at the console, 3 is network, and 10 is Remote Desktop.
+
+13
+00:01:58.055 --> 00:02:03.737
+Type 3 is the main lateral-movement type, so always check the address it came from.
+
+14
+00:02:04.087 --> 00:02:10.417
+Type 4 is batch, which means a scheduled task. Type 5 is a service starting under an account.
+
+15
+00:02:10.767 --> 00:02:16.753
+Type 9, new credentials, comes from runas with netonly, and attack tools use it too.
+
+16
+00:02:17.103 --> 00:02:29.724
+Watch this one. A failed Remote Desktop logon with Network Level Authentication usually shows up as type 3, not 10. So don't search only for 10.
+
+17
+00:02:30.424 --> 00:02:38.334
+Now the events around a logon. 4624 is a success, and 4625 is a failure.
+
+18
+00:02:38.684 --> 00:02:46.824
+4634 is the logoff that closes the session. 4647 means the user actively signed out.
+
+19
+00:02:47.174 --> 00:02:57.759
+4672 lands right after a 4624 when the account holds admin-level rights. If that account shouldn't be an admin, that's a strong signal.
+
+20
+00:02:58.109 --> 00:03:06.222
+And 4648 means someone supplied different credentials, like with runas. It shows lateral movement from the source side.
+
+21
+00:03:06.922 --> 00:03:13.738
+When you see a 4625, a failed logon, the reason's in two fields: Status and SubStatus.
+
+22
+00:03:14.088 --> 00:03:22.930
+A SubStatus ending in 64 means the user name doesn't exist. Lots of those from one source means user enumeration.
+
+23
+00:03:23.280 --> 00:03:27.504
+Ending in 6A means the user's real, but the password's wrong.
+
+24
+00:03:27.854 --> 00:03:35.425
+Ending in 234 means the account's locked out, and 72 means it's disabled, maybe a departed employee's.
+
+25
+00:03:35.775 --> 00:03:49.147
+One catch: on a domain controller, a wrong domain password usually shows up as 4771 for Kerberos, or 4776 for the older, non-Kerberos sign-in. So check all three.
+
+26
+00:03:49.847 --> 00:04:00.316
+A few more you need cold. 4720 is a new user account. Follow it with a 4732 that adds it to Administrators, and that's persistence.
+
+27
+00:04:00.666 --> 00:04:13.663
+Group adds split by scope. 4732 is a local group, 4728 is a global group like Domain Admins, and 4756 is universal, like Enterprise Admins.
+
+28
+00:04:14.013 --> 00:04:20.401
+4740 is a lockout, and its Caller Computer Name tells you where the bad attempts came from.
+
+29
+00:04:20.751 --> 00:04:26.857
+4688 is a new process, and you only get the command line if that policy is turned on.
+
+30
+00:04:27.207 --> 00:04:36.167
+And 1102 means the Security log was cleared. Someone's covering tracks, and the copy in your central log system is all that's left.
+
+31
+00:04:36.867 --> 00:04:38.534
+Three things for the exam.
+
+32
+00:04:38.884 --> 00:04:46.836
+Logon types: 2 is the console, 3 is network, 5 is a service, and 10 is Remote Desktop.
+
+33
+00:04:47.186 --> 00:04:56.790
+In a 4625, a SubStatus ending in 64 means no such user. Ending in 6A means wrong password.
+
+34
+00:04:57.140 --> 00:05:05.784
+And 4720 plus 4732 to Administrators is persistence, while 1102 means someone's covering their tracks.
+
+35
+00:05:06.134 --> 00:05:11.572
+Now head to the lab, and drill these events on Monday's exports with Get-WinEvent.

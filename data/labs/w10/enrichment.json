@@ -1,0 +1,8 @@
+[
+  {"ioc": "198.51.100.47", "type": "ip", "score": 92, "tags": ["c2"]},
+  {"ioc": "203.0.113.88", "type": "ip", "score": 71, "tags": ["phishing"]},
+  {"ioc": "192.0.2.15", "type": "ip", "score": 12, "tags": []},
+  {"ioc": "192.0.2.16", "type": "ip", "score": 64, "tags": ["staging"]},
+  {"ioc": "cdn-update.test", "type": "domain", "score": 88, "tags": ["malware", "c2"]},
+  {"ioc": "files.cdn-update.test", "type": "domain", "score": 40, "tags": ["malware"]}
+]

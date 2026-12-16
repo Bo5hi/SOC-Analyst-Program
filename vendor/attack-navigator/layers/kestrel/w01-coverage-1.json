@@ -1,0 +1,239 @@
+{
+ "name": "Slatewing profile",
+ "versions": {
+  "attack": "20",
+  "navigator": "5.3.2",
+  "layer": "4.5"
+ },
+ "domain": "enterprise-attack",
+ "description": "Fictional group Slatewing: techniques from the Kestrel threat intelligence profile, Week 1 Day 3.",
+ "sorting": 0,
+ "layout": {
+  "layout": "side",
+  "aggregateFunction": "average",
+  "showID": false,
+  "showName": true,
+  "showAggregateScores": false,
+  "countUnscored": false,
+  "expandedSubtechniques": "annotated"
+ },
+ "hideDisabled": false,
+ "techniques": [
+  {
+   "techniqueID": "T1566.001",
+   "color": "",
+   "comment": "Emails macro-enabled \"purchase order\" documents to purchasing staff",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1133",
+   "color": "",
+   "comment": "Logs in to VPN appliances with credentials bought from access brokers",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1204.002",
+   "color": "",
+   "comment": "Relies on the user enabling macros",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1059.001",
+   "color": "",
+   "comment": "Encoded PowerShell download cradle",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1053.005",
+   "color": "",
+   "comment": "Task named like a software updater, runs every 30 minutes",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1547.001",
+   "color": "",
+   "comment": "Adds a Run key under HKCU for the loader",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1685.005",
+   "color": "",
+   "comment": "Clears the Security log with wevtutil before leaving a host",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1003.001",
+   "color": "",
+   "comment": "Dumps LSASS with a renamed copy of a dumping tool",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1110.003",
+   "color": "",
+   "comment": "Sprays seasonal passwords against VPN and Microsoft 365",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1018",
+   "color": "",
+   "comment": "net view and ping sweeps of server subnets",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1082",
+   "color": "",
+   "comment": "Runs systeminfo on each new host",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1016",
+   "color": "",
+   "comment": "Runs ipconfig /all and route print",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1021.001",
+   "color": "",
+   "comment": "RDP with stolen admin credentials",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1021.002",
+   "color": "",
+   "comment": "Copies tools to ADMIN$ on servers",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1560.001",
+   "color": "",
+   "comment": "Password-protected 7-Zip archives of engineering drawings",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1071.001",
+   "color": "",
+   "comment": "HTTPS beacons to update-check.cdn-update.test",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1567.002",
+   "color": "",
+   "comment": "Uploads archives to a public cloud storage service",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1486",
+   "color": "",
+   "comment": "Ransomware deployed after exfiltration",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1490",
+   "color": "",
+   "comment": "Deletes volume shadow copies with vssadmin",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  }
+ ],
+ "gradient": {
+  "colors": [
+   "#ffffffff",
+   "#ffcc80ff",
+   "#43a047ff"
+  ],
+  "minValue": 0,
+  "maxValue": 2
+ },
+ "legendItems": [
+  {
+   "label": "1 = used by Slatewing",
+   "color": "#ffe6bf"
+  },
+  {
+   "label": "2 = used and detected by an Enabled rule",
+   "color": "#43a047"
+  }
+ ],
+ "metadata": [],
+ "links": [],
+ "showTacticRowBackground": false,
+ "tacticRowBackground": "#dddddd",
+ "selectTechniquesAcrossTactics": true,
+ "selectSubtechniquesWithParent": false,
+ "selectVisibleTechniques": false
+}

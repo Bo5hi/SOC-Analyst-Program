@@ -1,0 +1,13 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	dce_rpc
+#open	2027-02-10-12-00-00
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	rtt	named_pipe	endpoint	operation
+#types	time	string	addr	port	addr	port	interval	string	string	string
+1802289134.800000	CUrm0ngtj2E7Gk2imd	10.10.30.71	60576	10.20.2.20	445	0.000900	\\pipe\\srvsvc	srvsvc	NetrShareEnum
+1802289138.000000	CUrm0ngtj2E7Gk2imd	10.10.30.71	60576	10.20.2.20	445	0.001203	\\pipe\\ntsvcs	svcctl	OpenSCManagerW
+1802289138.200000	CUrm0ngtj2E7Gk2imd	10.10.30.71	60576	10.20.2.20	445	0.004551	\\pipe\\ntsvcs	svcctl	CreateServiceW
+1802289138.500000	CUrm0ngtj2E7Gk2imd	10.10.30.71	60576	10.20.2.20	445	0.002484	\\pipe\\ntsvcs	svcctl	StartServiceW
+#close	2027-02-11-12-00-00

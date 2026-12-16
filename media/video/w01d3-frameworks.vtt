@@ -1,0 +1,137 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:10.984
+Today's lesson covers a lot of frameworks. Three of them come up on the exam again and again: MITRE ATT&CK, the Cyber Kill Chain, and the Diamond Model.
+
+2
+00:00:11.334 --> 00:00:20.197
+They're not competitors. Each one answers a different question about the same attack, and the trick is spotting which question you've been asked.
+
+3
+00:00:20.897 --> 00:00:30.036
+Start with MITRE ATT&CK. It's a free knowledge base of how real attackers behave, built from reporting on real intrusions, not theory.
+
+4
+00:00:30.386 --> 00:00:37.238
+It's layered. A tactic is the attacker's goal, the why. Credential Access is one.
+
+5
+00:00:37.588 --> 00:00:51.523
+A technique is how they reach that goal, like T1110, Brute Force. A sub-technique adds a dot: T1110.003 is Password Spraying.
+
+6
+00:00:51.873 --> 00:00:58.430
+And a procedure is what one real group actually did, like spraying one password at the VPN portal.
+
+7
+00:00:58.780 --> 00:01:06.331
+Use it to map alerts, compare yourself against a threat group, and measure what the SOC can actually detect.
+
+8
+00:01:07.031 --> 00:01:15.845
+Next, the Lockheed Martin Cyber Kill Chain, from 2011. It splits an intrusion into seven stages, in order.
+
+9
+00:01:16.195 --> 00:01:23.952
+The idea comes from military targeting. The attacker has to finish every stage, so you only have to break one link.
+
+10
+00:01:24.302 --> 00:01:30.989
+So it answers one question: where did we stop them? A phishing email blocked at the gateway was stopped at Delivery.
+
+11
+00:01:31.339 --> 00:01:38.074
+Ransomware caught while it's encrypting was stopped too, but barely, at Actions on Objectives.
+
+12
+00:01:38.424 --> 00:01:48.519
+Its weakness: it's built around malware coming in from outside. It fits poorly for insiders, or an attacker who just logs in with a stolen password.
+
+13
+00:01:49.219 --> 00:01:56.437
+Third, the Diamond Model of Intrusion Analysis. It describes every intrusion event with four connected points.
+
+14
+00:01:56.787 --> 00:02:04.946
+Adversary is who's behind it. Capability is what they used: malware, an exploit, even a stolen password.
+
+15
+00:02:05.296 --> 00:02:14.159
+Infrastructure is what they used to deliver and control it, like IP addresses and domains. Victim is who or what they targeted.
+
+16
+00:02:14.509 --> 00:02:22.715
+The real value is pivoting. Start from the one point you know, say a command-and-control domain. That's infrastructure.
+
+17
+00:02:23.065 --> 00:02:29.135
+Search DNS for other Kestrel hosts that resolved it, and you've found more victims.
+
+18
+00:02:29.485 --> 00:02:38.616
+Look up the malware that talks to it, and that's capability. Read intel on who runs that malware, and you've reached the adversary.
+
+19
+00:02:38.966 --> 00:02:46.633
+Link events in order like that and you get an activity thread. That's how separate alerts become one incident.
+
+20
+00:02:47.333 --> 00:02:57.430
+Here's one intrusion. A clerk opens a macro document, a loader beacons out, and a week later drawings get copied off a file server.
+
+21
+00:02:57.780 --> 00:03:05.364
+ATT&CK turns that into technique IDs, so detection engineering knows exactly which behaviors need rules.
+
+22
+00:03:05.714 --> 00:03:13.052
+The Kill Chain tells leadership: we could've stopped it at Delivery, and we didn't stop it until Actions on Objectives.
+
+23
+00:03:13.402 --> 00:03:22.240
+The Diamond Model tells threat intel where to pivot: who else got mail from that lookalike domain, and who else talks to that IP?
+
+24
+00:03:22.590 --> 00:03:32.345
+So in a real incident report, ATT&CK goes in the technical timeline, the Kill Chain in the executive summary, and the Diamond Model in the intel section.
+
+25
+00:03:33.045 --> 00:03:37.920
+So how does an exam question tell you which one it wants? Look for the clue words.
+
+26
+00:03:38.270 --> 00:03:45.196
+If it talks about tactics, techniques, T-numbers or detection coverage, that's ATT&CK.
+
+27
+00:03:45.546 --> 00:03:51.828
+If it's about stages, order, or how early the attack could've been stopped, that's the Kill Chain.
+
+28
+00:03:52.178 --> 00:03:58.153
+If you see adversary, infrastructure, victim, or the word pivot, that's the Diamond Model.
+
+29
+00:03:58.503 --> 00:04:05.789
+And a long intrusion that moves around inside the network over and over? Think Unified Kill Chain.
+
+30
+00:04:06.489 --> 00:04:08.532
+Three things to take into the exam.
+
+31
+00:04:08.882 --> 00:04:18.409
+In ATT&CK, the goal is a tactic, how they did it is a technique, and what one named group did is a procedure.
+
+32
+00:04:18.759 --> 00:04:24.703
+The Kill Chain is seven stages in order, and it shows where an attack was stopped, or could have been.
+
+33
+00:04:25.053 --> 00:04:31.649
+The Diamond Model is four vertices, and you pivot from the one you know to find the others.
+
+34
+00:04:31.999 --> 00:04:41.307
+Now open the lab, the ATT&CK coverage layer, and measure how much of Slatewing's playbook Kestrel can actually detect.

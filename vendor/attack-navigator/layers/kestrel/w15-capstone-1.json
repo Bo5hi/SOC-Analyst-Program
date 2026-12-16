@@ -1,0 +1,220 @@
+{
+ "name": "Kestrel detections (April 2027)",
+ "versions": {
+  "attack": "20",
+  "navigator": "5.3.2",
+  "layer": "4.5"
+ },
+ "domain": "enterprise-attack",
+ "description": "Enabled rules scored 1. Testing and Disabled rules: comment only.",
+ "sorting": 0,
+ "layout": {
+  "layout": "side",
+  "aggregateFunction": "average",
+  "showID": false,
+  "showName": true,
+  "showAggregateScores": false,
+  "countUnscored": false,
+  "expandedSubtechniques": "annotated"
+ },
+ "hideDisabled": false,
+ "techniques": [
+  {
+   "techniqueID": "T1566.001",
+   "color": "",
+   "comment": "DR-01 Email gateway: malicious attachment verdict (Enabled)",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1566.002",
+   "color": "",
+   "comment": "DR-02 Proxy: credential phishing URL clicked (Enabled)",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1059.001",
+   "color": "",
+   "comment": "DR-03 EDR: encoded PowerShell or download cradle (Enabled)",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1110.003",
+   "color": "",
+   "comment": "DR-04 SIEM: one source, failed logons to many accounts (Enabled)",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1053.005",
+   "color": "",
+   "comment": "DR-05 EDR: scheduled task created by Office or a script host (Enabled). Fires only when the parent is an Office application or a script host (wscript.exe, cscript.exe); schtasks.exe started from cmd.exe does not match.",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1486",
+   "color": "",
+   "comment": "DR-06 EDR: mass file encryption behavior (Enabled)",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1003.001",
+   "color": "",
+   "comment": "DR-07 EDR: LSASS memory read by a non-system process (Enabled 2027-02-01, alerts at Medium)",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1490",
+   "color": "",
+   "comment": "DR-09 EDR: vssadmin delete shadows (Enabled)",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1133",
+   "color": "",
+   "comment": "DR-12 VPN: vendor account logon from a source not seen in 30 days (Enabled, Medium)",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1567.002",
+   "color": "",
+   "comment": "DR-22 Edge firewall: more than 1 GB to a first-seen destination in 24 hours (Enabled, Medium)",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1078.004",
+   "color": "",
+   "comment": "DR-40 Entra ID Protection: risky sign-in (Enabled)",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1098.001",
+   "color": "",
+   "comment": "DR-41 GuardDuty: IAM anomalous behavior findings forwarded (Enabled)",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1021.001",
+   "color": "",
+   "comment": "DR-50 SIEM: first-seen source for RDP to an OT jump host (Enabled, High)",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1046",
+   "color": "",
+   "comment": "DR-51 OT firewall: TCP 502 from the OT DMZ to the PLC subnet (Enabled, High)",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1003.006",
+   "color": "#bdbdbd",
+   "comment": "DR-31 SIEM: event 4662 with replication rights by an account that is not a domain controller. Disabled since the March 2027 log migration broke the field extraction.",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false
+  },
+  {
+   "techniqueID": "T1098.005",
+   "color": "#bdbdbd",
+   "comment": "DR-44 Entra: security info registered within 24 hours of a password reset or change on the same account. Testing (logs only, no alert) since 2027-04-01.",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false
+  },
+  {
+   "techniqueID": "T1550.002",
+   "color": "#bdbdbd",
+   "comment": "DR-33 SIEM: logon type 9 with logon process seclogo. Testing (logs only, no alert).",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false
+  },
+  {
+   "techniqueID": "T1685.005",
+   "color": "#bdbdbd",
+   "comment": "DR-08 SIEM: Security log cleared (event 1102). Disabled.",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false
+  }
+ ],
+ "gradient": {
+  "colors": [
+   "#ffffffff",
+   "#66bb6aff"
+  ],
+  "minValue": 0,
+  "maxValue": 1
+ },
+ "legendItems": [
+  {
+   "label": "1 = enabled rule",
+   "color": "#66bb6a"
+  }
+ ],
+ "metadata": [],
+ "links": [],
+ "showTacticRowBackground": false,
+ "tacticRowBackground": "#dddddd",
+ "selectTechniquesAcrossTactics": true,
+ "selectSubtechniquesWithParent": false,
+ "selectVisibleTechniques": false
+}

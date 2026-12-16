@@ -1,0 +1,18 @@
+{
+  "events": {
+    "kestrel-elastic-events-2027-02-01.csv": {
+      "index": "elastic",
+      "sourcetype": "elastic:logs",
+      "timeField": "@timestamp",
+      "hostField": "host.name",
+      "format": "csv"
+    },
+    "kestrel-sysmon-2027-02-02.csv": {
+      "index": "wineventlog",
+      "timeField": "UtcTime",
+      "hostField": "Computer",
+      "format": "csv",
+      "sysmon": true
+    }
+  }
+}

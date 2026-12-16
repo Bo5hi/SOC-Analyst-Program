@@ -1,0 +1,9 @@
+indicator,ioc_type,source,confidence,description
+metrics.northwind-cdn.test,domain,ISAC feed,high,C2 for loader seen in manufacturing sector
+198.51.100.77,ip,ISAC feed,high,C2 server behind metrics.northwind-cdn.test
+secure-invoice-review.example,domain,phishing report,high,"Credential phishing kit, fake invoice portal"
+192.0.2.140,ip,phishing report,medium,Hosts secure-invoice-review.example
+payroll-update.example,domain,phishing report,medium,HR-themed credential phishing
+dl.fileshare-cdn.test,domain,vendor intel,medium,Malware staging site
+198.51.100.143,ip,vendor intel,low,"Web scanner, high volume"
+update-svc.cdn-mirror.test,domain,vendor intel,high,Fake software update C2

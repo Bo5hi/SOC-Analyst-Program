@@ -1,0 +1,8 @@
+{
+  "events": {
+    "kestrel-winauth-2027-01-27.csv": { "index": "kestrel", "sourcetype": "kestrel:winauth", "timeField": "timestamp", "hostField": "ComputerName", "format": "csv" },
+    "kestrel-dns-2027-01-27.csv": { "index": "kestrel", "sourcetype": "kestrel:dns", "timeField": "timestamp", "host": "KST-SPLUNK-01", "format": "csv" },
+    "kestrel-proxy-2027-01-27.csv": { "index": "kestrel", "sourcetype": "kestrel:proxy", "timeField": "timestamp", "host": "KST-SPLUNK-01", "format": "csv" },
+    "kestrel-fw-2027-01-27.csv": { "index": "kestrel", "sourcetype": "kestrel:fw", "timeField": "timestamp", "host": "KST-SPLUNK-01", "format": "csv" }
+  }
+}

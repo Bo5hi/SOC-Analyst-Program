@@ -1,0 +1,121 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:09.782
+Let's talk about three ideas that sit behind every exception you'll ever write: inherent risk, residual risk, and risk appetite.
+
+2
+00:00:10.132 --> 00:00:18.297
+When we're done, you should be able to look at whatever risk is left after the controls, put it in the right band, and know exactly what to do with it.
+
+3
+00:00:18.997 --> 00:00:24.088
+Let's start with inherent risk. That's the risk before any controls are in place.
+
+4
+00:00:24.438 --> 00:00:32.780
+Think about the plant HMI on Line 3. Its vulnerable service is open to every network, and nobody's watching the port.
+
+5
+00:00:33.130 --> 00:00:37.416
+That's your baseline. It's what the business faces if it does nothing at all.
+
+6
+00:00:37.766 --> 00:00:42.979
+And you measure it first, because you can't tell if a control was worth the money unless you know where you started.
+
+7
+00:00:43.679 --> 00:00:48.056
+Now, residual risk. That's what's left after the controls go in.
+
+8
+00:00:48.406 --> 00:00:53.556
+Easy way to remember it: inherent risk, minus whatever the controls take away.
+
+9
+00:00:53.906 --> 00:01:07.942
+So at Kestrel, only the OT jump hosts can reach the HMI, you need MFA at the VPN to get to those jump hosts, and any other connection to that port fires an alert.
+
+10
+00:01:08.292 --> 00:01:16.345
+That's a lot smaller. But it's not gone. If an attacker takes over one of those jump hosts, they can still reach the service.
+
+11
+00:01:16.695 --> 00:01:21.199
+Residual risk is never zero. The real question is: is it low enough?
+
+12
+00:01:21.899 --> 00:01:28.838
+And here's the key part. Low enough isn't your call as the analyst. Leadership sets it, and they set it in three bands.
+
+13
+00:01:29.188 --> 00:01:34.485
+Risk appetite is how much risk the organization is willing to take on to hit its goals.
+
+14
+00:01:34.835 --> 00:01:40.722
+Risk tolerance is risk above the appetite that they'll still accept, but only with conditions.
+
+15
+00:01:41.072 --> 00:01:47.035
+And unacceptable risk is exactly what it sounds like. They won't take it on, for any reason.
+
+16
+00:01:47.735 --> 00:01:53.629
+So your job is to take each residual risk, figure out which band it lands in, and act on it.
+
+17
+00:01:53.979 --> 00:01:58.272
+If it's inside the appetite, it's accepted. You keep monitoring it.
+
+18
+00:01:58.622 --> 00:02:07.504
+If it's in the tolerance band, it can still be accepted, but only with a signed, time-limited exception from the business owner and the CISO.
+
+19
+00:02:07.854 --> 00:02:15.801
+If it's unacceptable, you mitigate further or avoid it altogether, and if that can't happen in time, you escalate.
+
+20
+00:02:16.151 --> 00:02:23.229
+And notice who signs. You measure the risk and you document it. The business owner is the one who accepts it.
+
+21
+00:02:23.929 --> 00:02:27.740
+One more thing. Every organization sets its own appetite.
+
+22
+00:02:28.090 --> 00:02:33.768
+A bank or a hospital is sitting on sensitive data under strict regulation, so their appetite is low.
+
+23
+00:02:34.118 --> 00:02:40.264
+A young start-up chasing growth might set a high one. They'll live with more risk to move faster.
+
+24
+00:02:40.614 --> 00:02:49.014
+Kestrel's somewhere in between: low for anything that could stop production or expose customer data, higher for internal IT projects.
+
+25
+00:02:49.364 --> 00:02:58.467
+So the exact same residual risk can be fine at one company and unacceptable at another. Always check the stated appetite before you decide.
+
+26
+00:02:59.167 --> 00:03:01.834
+Alright, three things to take into the exam.
+
+27
+00:03:02.184 --> 00:03:06.424
+Inherent risk is before controls. Residual risk is after.
+
+28
+00:03:06.774 --> 00:03:11.334
+Appetite, tolerance, and unacceptable risk are all set by leadership.
+
+29
+00:03:11.684 --> 00:03:16.979
+And you, the analyst, place the risk and document it. The business owner accepts it.
+
+30
+00:03:17.329 --> 00:03:21.996
+Now head over to the lab, and you'll gather the evidence for that HMI exception yourself.

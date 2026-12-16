@@ -1,0 +1,119 @@
+{
+ "name": "Example intrusion",
+ "versions": {
+  "attack": "20",
+  "navigator": "5.3.2",
+  "layer": "4.5"
+ },
+ "domain": "enterprise-attack",
+ "description": "A made-up ransomware intrusion. Score = how much each step mattered (1 low, 3 high).",
+ "sorting": 0,
+ "layout": {
+  "layout": "side",
+  "aggregateFunction": "average",
+  "showID": false,
+  "showName": true,
+  "showAggregateScores": false,
+  "countUnscored": false,
+  "expandedSubtechniques": "annotated"
+ },
+ "hideDisabled": false,
+ "techniques": [
+  {
+   "techniqueID": "T1566.001",
+   "color": "",
+   "comment": "Invoice-themed attachment opened by a buyer",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 3
+  },
+  {
+   "techniqueID": "T1204.002",
+   "color": "",
+   "comment": "User enabled macros",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 2
+  },
+  {
+   "techniqueID": "T1059.001",
+   "color": "",
+   "comment": "PowerShell downloaded the loader",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 2
+  },
+  {
+   "techniqueID": "T1003.001",
+   "color": "",
+   "comment": "LSASS dumped for a domain admin password",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 3
+  },
+  {
+   "techniqueID": "T1021.002",
+   "color": "",
+   "comment": "Admin shares used to push the encryptor",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 2
+  },
+  {
+   "techniqueID": "T1490",
+   "color": "",
+   "comment": "Shadow copies deleted",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1486",
+   "color": "",
+   "comment": "File servers encrypted",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 3
+  }
+ ],
+ "gradient": {
+  "colors": [
+   "#fff3c4ff",
+   "#ffb74dff",
+   "#e65100ff"
+  ],
+  "minValue": 1,
+  "maxValue": 3
+ },
+ "legendItems": [
+  {
+   "label": "1 supporting step",
+   "color": "#fff3c4"
+  },
+  {
+   "label": "3 decisive step",
+   "color": "#e65100"
+  }
+ ],
+ "metadata": [],
+ "links": [],
+ "showTacticRowBackground": false,
+ "tacticRowBackground": "#dddddd",
+ "selectTechniquesAcrossTactics": true,
+ "selectSubtechniquesWithParent": false,
+ "selectVisibleTechniques": false
+}

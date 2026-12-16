@@ -1,0 +1,6 @@
+SOC_TOOLS.registerCatalog('cloud', [
+  {"id":"cloud-tutorial","title":"Tutorial: a bucket made public","week":"","summary":"Learn the console on a small account: read a GuardDuty finding, pivot into CloudTrail, read a bucket policy, close the exposure and watch the next anonymous download fail."},
+  {"id":"w08-leak","title":"Monday: the leaked anovak key","week":8,"summary":"Week 8 Day 1. Triage three findings that turn out to be authorized work, then trace a developer key leaked to a public repository from first use to the customer files it read, and turn it off without breaking the developer's Terraform run."},
+  {"id":"w08-keys","title":"Keys to the kingdom: leaked keys, a backdoor user and miners","week":8,"summary":"Week 8 Days 1 and 4. Trace the leaked anovak and svc_portal_ci keys, find the backdoor user and the key added to an admin, stop the miners in unused regions, and contain in an order that keeps the attacker out."},
+  {"id":"w15-capstone","title":"Capstone: anovak's keys and the portal uploads bucket","week":15,"summary":"Week 15 Day 3. A key taken from an engineering workstation, a second key the attacker made for themselves and customer files read from S3. Cut off every credential without leaving the attacker a way back."}
+]);

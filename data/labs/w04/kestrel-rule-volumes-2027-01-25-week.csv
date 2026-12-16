@@ -1,0 +1,13 @@
+rule,Mon 01-25,Tue 01-26,Wed 01-27,Thu 01-28,Fri 01-29,Sat 01-30,Sun 01-31,week_total,confirmed_true_positive_alerts,precision_pct
+R01 PowerShell encoded command,1297,1285,1326,1214,1225,370,352,7069,1,0.01
+R02 Brute force: 10+ failed logons for one account from one source,679,673,690,697,682,647,647,4715,0,0.00
+R03 New service installed,102,106,107,110,106,22,21,574,1,0.17
+R04 Scheduled task created,430,447,418,458,410,163,155,2481,0,0.00
+R05 Office application spawned a child process,808,873,836,868,880,47,44,4356,1,0.02
+R06 LSASS memory access,222,231,235,222,235,228,223,1596,0,0.00
+R07 Member added to privileged group,7,7,7,7,7,0,0,35,2,5.71
+R08 Certutil or BITSAdmin download,5,5,5,5,5,0,0,25,1,4.00
+R09 One account logged on to 10+ hosts in 1 hour,217,219,216,225,216,196,156,1445,0,0.00
+R10 Large outbound transfer (over 100 MB),186,180,177,170,173,224,95,1205,0,0.00
+R11 Password spray: 15+ accounts failed from one source,18,17,17,18,19,10,10,109,1,0.92
+R12 Process spawned by WmiPrvSE.exe,46,49,44,48,49,48,44,328,0,0.00

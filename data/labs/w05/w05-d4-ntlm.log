@@ -1,0 +1,10 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	ntlm
+#open	2027-02-10-12-00-00
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	username	hostname	domainname	server_nb_computer_name	server_dns_computer_name	server_tree_name	success
+#types	time	string	addr	port	addr	port	string	string	string	string	string	string	bool
+1802289134.620000	CUrm0ngtj2E7Gk2imd	10.10.30.71	60576	10.20.2.20	445	adm_jsmith	KST-LT-0217	KESTREL	KST-FS-01	KST-FS-01.corp.kestrelmfg.example	corp.kestrelmfg.example	T
+#close	2027-02-11-12-00-00

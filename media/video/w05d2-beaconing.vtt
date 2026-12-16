@@ -1,0 +1,137 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:05.292
+Let's talk about the most important pattern in network threat hunting: the beacon.
+
+2
+00:00:05.642 --> 00:00:13.052
+You'll see what one looks like in Zeek and flow data, and how to tell it from normal software that checks in too.
+
+3
+00:00:13.752 --> 00:00:20.959
+Most malware doesn't hold a connection open. It checks in with its command-and-control server, over and over. That's a beacon.
+
+4
+00:00:21.309 --> 00:00:29.328
+It sleeps, wakes up, connects, and basically asks: anything for me? It gets an answer, then goes right back to sleep.
+
+5
+00:00:29.678 --> 00:00:36.467
+That's what makes beacons so reliable. The implant has to call home to be useful, so it keeps calling, day and night.
+
+6
+00:00:37.167 --> 00:00:40.842
+So what does a beacon look like in the logs? Five things.
+
+7
+00:00:41.192 --> 00:00:51.111
+First, the interval. The gaps between connections cluster around one value: every minute, every five minutes, every hour. People don't browse on a timer.
+
+8
+00:00:51.461 --> 00:00:58.277
+Second, jitter. Lots of command-and-control frameworks randomize the sleep a little, so the timing isn't exact.
+
+9
+00:00:58.627 --> 00:01:05.246
+Third, size. A check-in with nothing new to do sends and receives almost the same number of bytes every time.
+
+10
+00:01:05.596 --> 00:01:11.308
+One much bigger response usually means tasking: the operator sent a command or a file.
+
+11
+00:01:11.658 --> 00:01:18.766
+Fourth, it's flat. A user's browsing follows their shift. A beacon keeps going overnight and through lunch.
+
+12
+00:01:19.116 --> 00:01:28.846
+And fifth, few destinations: one internal host, one outside address, one port, often a domain nobody else at Kestrel looks up.
+
+13
+00:01:29.546 --> 00:01:37.207
+Say the sleep is 300 seconds with ten percent jitter. The gaps land between about 270 and 330 seconds.
+
+14
+00:01:37.557 --> 00:01:43.001
+Jitter widens the spread, but the center stays put. You still get a tight cluster.
+
+15
+00:01:43.351 --> 00:01:56.373
+Here's an example from an earlier hunt. One internal host, one outside address. The first four gaps are 928, 858, 923 and 882 seconds.
+
+16
+00:01:56.723 --> 00:02:08.159
+Four gaps aren't enough, so you do the whole day. Across 95 gaps, the median's about 900 seconds, and every gap falls between 810 and 990.
+
+17
+00:02:08.509 --> 00:02:13.828
+That's a 15-minute sleep with about ten percent jitter. The randomness didn't hide a thing.
+
+18
+00:02:14.528 --> 00:02:24.259
+To find one by hand in conn.log, group by source and destination, and keep the pairs with dozens of connections or more.
+
+19
+00:02:24.609 --> 00:02:31.078
+Pick a candidate, sort its connections by time, and work out the gap between each one and the one before.
+
+20
+00:02:31.428 --> 00:02:40.450
+Use the median gap, not the average, because one long outage drags the average. Then measure the spread with the median absolute deviation.
+
+21
+00:02:40.800 --> 00:02:47.655
+Next, find the most common byte count. Then check the hours. Is there a connection in every hour of the day?
+
+22
+00:02:48.005 --> 00:02:56.102
+Finally, pivot a few connection identifiers into Zeek's encryption log and domain lookup log to get the server name and the certificate.
+
+23
+00:02:56.452 --> 00:03:05.583
+No Zeek sensor? Flow records still have times, addresses and bytes, but no server name. And sampled flow can miss a beacon completely.
+
+24
+00:03:06.283 --> 00:03:16.510
+Now the catch. Lots of legitimate software beacons too: endpoint detection and response agents, update checks, time sync, mail and chat clients.
+
+25
+00:03:16.860 --> 00:03:25.122
+So you use context. If every managed host does it, that's fleet software. If it's one or two hosts, look closer.
+
+26
+00:03:25.472 --> 00:03:33.309
+Who owns the destination? A vendor on the approved software list is a good sign. Unknown or newly registered is not.
+
+27
+00:03:33.659 --> 00:03:42.674
+Real telemetry sizes change with how much there is to report. A quiet malware check-in is nearly identical every time.
+
+28
+00:03:43.024 --> 00:03:54.619
+And check the encryption details. A valid certificate and a known fingerprint lean benign. A self-signed certificate or a rare JA3 or JA4 fingerprint doesn't.
+
+29
+00:03:54.969 --> 00:04:00.599
+Once you confirm a benign one, document it and allowlist it, so the next hunt starts cleaner.
+
+30
+00:04:01.299 --> 00:04:03.124
+Alright, three things for the exam.
+
+31
+00:04:03.474 --> 00:04:13.434
+One host, the same outside address, regular intervals, similar small payloads, even after hours. That's beaconing to a command-and-control server.
+
+32
+00:04:13.784 --> 00:04:18.198
+Jitter makes the timing messier, but the median gap still gives away the sleep.
+
+33
+00:04:18.548 --> 00:04:25.988
+And if the same pattern shows up on every managed endpoint, going to a known vendor, it's an agent heartbeat, not an attack.
+
+34
+00:04:26.338 --> 00:04:34.405
+Now open the lab: 24 hours of Plant 1 traffic, and one question. Is any host beaconing?

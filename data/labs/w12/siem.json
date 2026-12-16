@@ -1,0 +1,11 @@
+{
+  "events": {
+    "kst-ot-fw-2027-03.csv": {
+      "index": "network",
+      "sourcetype": "kestrel:otfw",
+      "timeField": "time_utc",
+      "host": "ot-boundary-fw",
+      "format": "csv"
+    }
+  }
+}

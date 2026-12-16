@@ -1,0 +1,5 @@
+SOC_TOOLS.registerCatalog('intel', [
+  { id: 'intel-tutorial', title: 'Tutorial: events, correlation and your first event', week: '', summary: 'Small instance with an ISAC event, Kestrel\'s record of alert KST-1002 and an OSINT feed. Follow a correlation, fetch a feed, build and publish an event for the KST-1005 lookalike phish, and read its exports.' },
+  { id: 'w09-advisories', title: 'Week 9: COPPER FOUNDRY and SLAG RIVER advisories', week: 9, summary: 'Advisories AA27-063A and AA27-048A (fictional) with their indicators, ATT&CK clusters and event reports, an MFG-ISAC members feed with the SLAG RIVER addendum, and an OSINT domain feed. Build the Kestrel SLAG RIVER event under the Kestrel MISP standard.' },
+  { id: 'w15-capstone', title: 'Week 15 capstone: share the INC-2027-0419-01 indicators', week: 15, summary: 'A Tier 1 draft event with mistakes, an MFG-ISAC members feed nobody enabled and a fictional actor, BRASS LANTERN. Review the draft, find what the community already knew, then build and publish the incident event.' }
+]);

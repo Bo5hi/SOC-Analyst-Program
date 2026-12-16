@@ -1,0 +1,147 @@
+{
+ "name": "Kestrel detections",
+ "versions": {
+  "attack": "20",
+  "navigator": "5.3.2",
+  "layer": "4.5"
+ },
+ "domain": "enterprise-attack",
+ "description": "Kestrel detection inventory DR-01 to DR-10. Only Enabled rules are scored.",
+ "sorting": 0,
+ "layout": {
+  "layout": "side",
+  "aggregateFunction": "average",
+  "showID": false,
+  "showName": true,
+  "showAggregateScores": false,
+  "countUnscored": false,
+  "expandedSubtechniques": "annotated"
+ },
+ "hideDisabled": false,
+ "techniques": [
+  {
+   "techniqueID": "T1566.001",
+   "color": "",
+   "comment": "DR-01 Email gateway: malicious attachment verdict. Status: Enabled",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1566.002",
+   "color": "",
+   "comment": "DR-02 Proxy: credential phishing URL clicked. Status: Enabled",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1059.001",
+   "color": "",
+   "comment": "DR-03 EDR: encoded PowerShell or download cradle. Status: Enabled",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1110.003",
+   "color": "",
+   "comment": "DR-04 SIEM: one source, failed logons to many accounts. Status: Enabled",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1053.005",
+   "color": "",
+   "comment": "DR-05 EDR: scheduled task created by Office or a script host. Status: Enabled",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1486",
+   "color": "",
+   "comment": "DR-06 EDR: mass file encryption behavior. Status: Enabled",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1003.001",
+   "color": "#9e9e9e",
+   "comment": "DR-07 EDR: LSASS memory read by a non-system process. Status: Testing (logs only, no alert)",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false
+  },
+  {
+   "techniqueID": "T1685.005",
+   "color": "#9e9e9e",
+   "comment": "DR-08 SIEM: Security event log cleared (event ID 1102). Status: Disabled (broken in a log migration, never re-enabled)",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false
+  },
+  {
+   "techniqueID": "T1490",
+   "color": "",
+   "comment": "DR-09 EDR: vssadmin delete shadows. Status: Enabled",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  },
+  {
+   "techniqueID": "T1078",
+   "color": "",
+   "comment": "DR-10 Entra ID: impossible travel. Status: Enabled",
+   "enabled": true,
+   "metadata": [],
+   "links": [],
+   "showSubtechniques": false,
+   "score": 1
+  }
+ ],
+ "gradient": {
+  "colors": [
+   "#ffffffff",
+   "#a5d6a7ff",
+   "#2e7d32ff"
+  ],
+  "minValue": 0,
+  "maxValue": 1
+ },
+ "legendItems": [
+  {
+   "label": "Enabled rule (scored 1)",
+   "color": "#2e7d32"
+  },
+  {
+   "label": "Rule in Testing or Disabled (no score)",
+   "color": "#9e9e9e"
+  }
+ ],
+ "metadata": [],
+ "links": [],
+ "showTacticRowBackground": false,
+ "tacticRowBackground": "#dddddd",
+ "selectTechniquesAcrossTactics": true,
+ "selectSubtechniquesWithParent": false,
+ "selectVisibleTechniques": false
+}

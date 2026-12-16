@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MCCoE SOC Analyst Program</title>
+<link rel="icon" href="assets/mccoe-logo.png">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="css/tools/base.css">
+<link rel="stylesheet" href="css/tools/edr.css">
+<link rel="stylesheet" href="css/tools/terminal.css">
+<link rel="stylesheet" href="css/tools/packets.css">
+<link rel="stylesheet" href="css/tools/analyst.css">
+<link rel="stylesheet" href="css/tools/vuln.css">
+<link rel="stylesheet" href="css/tools/intel.css">
+<link rel="stylesheet" href="css/tools/identity.css">
+<link rel="stylesheet" href="css/tools/xdr.css">
+<link rel="stylesheet" href="css/tools/embed.css">
+<link rel="stylesheet" href="css/tools/ircase.css">
+<link rel="stylesheet" href="css/tools/placement.css">
+<link rel="stylesheet" href="css/tools/explore.css">
+</head>
+<body>
+
+<div id="login" class="login" hidden>
+  <form class="login-card" id="login-form" autocomplete="on">
+    <img src="assets/mccoe-logo.png" alt="" class="login-logo">
+    <h1>SOC Analyst Program</h1>
+    <p class="login-sub">Missouri Cybersecurity Center of Excellence</p>
+    <label for="login-name">Full name</label>
+    <input id="login-name" type="text" autocomplete="username" required>
+    <label for="login-pass">Password</label>
+    <input id="login-pass" type="password" autocomplete="current-password" required>
+    <button type="submit" class="btn btn-primary btn-block" id="login-btn">Sign in</button>
+    <p id="login-msg" class="login-msg" role="status"></p>
+    <p class="login-note">Use the same name and password as the MCCoE Hub.</p>
+  </form>
+</div>
+
+<div id="app" hidden>
+  <header class="topbar">
+    <div class="brand">
+      <img src="assets/mccoe-logo.png" alt="">
+      <div>
+        <div class="brand-name">SOC Analyst Program</div>
+        <div class="brand-sub">MCCoE</div>
+      </div>
+    </div>
+    <nav class="nav" aria-label="Main">
+      <a href="#today" data-view="today">Today</a>
+      <a href="#console" data-view="console">SOC Console</a>
+      <a href="#search" data-view="search">Search</a>
+      <a href="#tools" data-view="tools">Tools</a>
+      <a href="#exam" data-view="exam">Exam Prep</a>
+      <a href="#portfolio" data-view="portfolio">My Portfolio</a>
+    </nav>
+    <div class="user">
+      <span id="user-name"></span>
+      <button class="btn btn-ghost btn-sm" id="signout">Sign out</button>
+    </div>
+  </header>
+  <div id="banner" class="banner" hidden></div>
+  <main id="main"></main>
+</div>
+
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-database-compat.js"></script>
+<script src="js/config.js"></script>
+<script src="data/soc-weeks.js"></script>
+<script src="data/console-alerts.js"></script>
+<script src="data/exam-bank.js"></script>
+<script src="data/weeks/week01.js"></script>
+<script src="data/video/w01d3-frameworks.js"></script>
+<script src="data/weeks/week02.js"></script>
+<script src="data/video/w02d1-windows-events.js"></script>
+<script src="data/video/w02d3-ad-attacks.js"></script>
+<script src="data/weeks/week03.js"></script>
+<script src="data/weeks/week04.js"></script>
+<script src="data/weeks/week05.js"></script>
+<script src="data/video/w05d2-beaconing.js"></script>
+<script src="data/weeks/week06.js"></script>
+<script src="data/video/w06d1-spf-dkim-dmarc.js"></script>
+<script src="data/weeks/week07.js"></script>
+<script src="data/video/w07d1-persistence.js"></script>
+<script src="data/weeks/week08.js"></script>
+<script src="data/video/w08d2-cloud-identity.js"></script>
+<script src="data/weeks/week09.js"></script>
+<script src="data/video/w09d2-ioc-ttp-pyramid.js"></script>
+<script src="data/weeks/week10.js"></script>
+<script src="data/weeks/week11.js"></script>
+<script src="data/video/w11d2-credentialed-scans.js"></script>
+<script src="data/weeks/week12.js"></script>
+<script src="data/video/w12d2-risk-appetite.js"></script>
+<script src="data/video/w12d1-cvss-prioritization.js"></script>
+<script src="data/weeks/week13.js"></script>
+<script src="data/video/w13d2-volatility-memory.js"></script>
+<script src="data/weeks/week14.js"></script>
+<script src="data/weeks/week15.js"></script>
+<script src="data/weeks/week16.js"></script>
+<script src="js/pace.js"></script>
+<script src="js/spl.js"></script>
+<script src="data/siem/catalog.js"></script>
+<script src="js/store.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/toolkit.js"></script>
+<script>window.SOC_EXTRA_TOOLS = [{ id: 'search', name: 'Kestrel Search', category: 'SIEM', description: 'Search every Kestrel log source with SPL: events, statistics, charts and saved searches.', href: '#search' }, { id: 'console', name: 'SOC Console', category: 'Ticketing', description: 'Work the alert queue: triage, severity, ATT&CK mapping and escalation.', href: '#console' }];</script>
+<script src="js/tools/edr.js"></script>
+<script src="js/tools/terminal.js"></script>
+<script src="js/tools/packets.js"></script>
+<script src="js/tools/decoder.js"></script>
+<script src="js/tools/mailhdr.js"></script>
+<script src="js/tools/regex.js"></script>
+<script src="js/tools/yara.js"></script>
+<script src="js/tools/jq.js"></script>
+<script src="js/tools/attack.js"></script>
+<script src="js/tools/cvss.js"></script>
+<script src="js/tools/scanner.js"></script>
+<script src="js/tools/intel.js"></script>
+<script src="js/tools/soar.js"></script>
+<script src="js/tools/cases.js"></script>
+<script src="js/tools/identity.js"></script>
+<script src="js/tools/cloud.js"></script>
+<script src="js/tools/ircase.js"></script>
+<script src="js/tools/placement.js"></script>
+<script src="js/tools/xdr.js"></script>
+<script src="js/tools/explore.js"></script>
+<script src="js/today.js"></script>
+<script src="js/console.js"></script>
+<script src="js/search.js"></script>
+<script src="js/exam.js"></script>
+<script src="js/portfolio.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

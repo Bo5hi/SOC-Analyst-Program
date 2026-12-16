@@ -1,0 +1,5 @@
+SOC_TOOLS.registerCatalog('ircase', [
+  { id: 'tutorial', title: 'Tutorial: Friday afternoon alert queue', week: 0, summary: 'Twelve alerts and an open VPN spray case. Assign, filter, merge two related alerts into a new case, merge into an existing case, close with resolution statuses, then work the case: summary, assets, IOC, timeline with a CST time, tasks, evidence, classification, outcome, close and reopen.' },
+  { id: 'w01-first-shift', title: 'Week 1 Thursday: first shift on the case desk', week: 1, summary: 'The Week 1 First shift alerts plus two follow-up detections, as they reach the IR case desk. Decide which become cases, merge the follow-ups, close the rest with the right resolution status and a note. No answer key.' },
+  { id: 'w10-pb07', title: 'Week 10 Day 3: cases opened by KST-PB-07', week: 10, summary: 'The nine cases KST-PB-07 opened from the morning\'s 12 EDR alerts, and two auto-closed alerts sent back for re-review. Merge re-review #10101 into a new case, follow the Linked cases on its IOCs and assets, and decide whether #10105 needs a case.' }
+]);

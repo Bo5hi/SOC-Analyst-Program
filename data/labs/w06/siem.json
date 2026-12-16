@@ -1,0 +1,6 @@
+{
+  "events": {
+    "w06-mail-trace-2027-02-15.csv": { "index": "email", "sourcetype": "kestrel:mailtrace", "timeField": "received_utc", "host": "mail-gateway", "format": "csv" },
+    "w06-proxy-2027-02-15.csv": { "index": "proxy", "sourcetype": "kestrel:proxy", "timeField": "time_utc", "host": "KST-SPLUNK-01", "format": "csv" }
+  }
+}
