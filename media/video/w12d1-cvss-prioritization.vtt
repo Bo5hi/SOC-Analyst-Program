@@ -1,141 +1,141 @@
 WEBVTT
 
 1
-00:00:00.800 --> 00:00:08.135
-Sunday's scan gave you 40 findings, and IT can patch maybe a dozen this week. So which ones go first?
+00:00:00.800 --> 00:00:07.927
+Sunday's scan gave you 40 findings, and the tech team can patch maybe a dozen this week. So which ones go first?
 
 2
-00:00:08.485 --> 00:00:14.410
+00:00:08.277 --> 00:00:14.106
 Sort by the scanner's score and you'll get the order wrong. Let's see why, and what fixes it.
 
 3
-00:00:15.110 --> 00:00:19.840
+00:00:14.806 --> 00:00:19.695
 Keep this formula in your head: risk equals likelihood times impact.
 
 4
-00:00:20.190 --> 00:00:27.945
-CVSS mostly measures one thing, the technical severity of the flaw. It has no idea which server runs payroll.
+00:00:20.045 --> 00:00:29.717
+The Common Vulnerability Scoring System mostly measures one thing, the technical severity of the flaw. It has no idea which server runs payroll.
 
 5
-00:00:28.295 --> 00:00:37.725
-Last quarter, Q4-03 scored a perfect 10. But it sat on a training PC with no network connection, so it ranked P4.
+00:00:30.067 --> 00:00:39.265
+Last quarter, Q4-03 scored a perfect 10. But it sat on a training computer with no network connection, so it ranked priority 4.
 
 6
-00:00:38.075 --> 00:00:49.095
-Q4-11 scored lower, 9.1. But it was on the internet, listed in KEV, with an EPSS of 0.89. That was the P1.
+00:00:39.615 --> 00:00:52.157
+Q4-11 scored lower, 9.1. But it was on the internet, in the Known Exploited Vulnerabilities catalog, with an exploit prediction score of 0.89. That was priority 1.
 
 7
-00:00:49.445 --> 00:00:54.135
+00:00:52.507 --> 00:00:57.470
 The scanner shouted about the 10. The real risk was the 9.1.
 
 8
-00:00:54.835 --> 00:01:03.245
-Now, a 4.0 vector. It always starts with CVSS 4.0, then eleven Base metrics in a fixed order.
+00:00:58.170 --> 00:01:06.253
+Now, a version 4.0 vector. It always starts with the scoring system's name and version, then eleven Base metrics in a fixed order.
 
 9
-00:01:03.595 --> 00:01:13.810
+00:01:06.603 --> 00:01:16.150
 The first five are exploitability. This one reads: over the network, low complexity, no attack requirements, no privileges, no user needed.
 
 10
-00:01:14.160 --> 00:01:22.470
+00:01:16.500 --> 00:01:25.317
 The next three are impact on the vulnerable system itself. Here, confidentiality, integrity and availability are all high.
 
 11
-00:01:22.820 --> 00:01:28.820
+00:01:25.667 --> 00:01:31.754
 The last three are subsequent systems, anything beyond the flawed one. Here, none.
 
 12
-00:01:29.170 --> 00:01:39.430
+00:01:32.104 --> 00:01:42.439
 That vector is a 9.3, Base only. The matching 3.1 vector is a 9.8. So always record the version, and never compare across them.
 
 13
-00:01:40.130 --> 00:01:50.805
-The exam loves what changed from 3.1. First, attack requirements is new. AT:P means a condition the attacker can't control, like a race.
+00:01:43.139 --> 00:01:56.265
+The exam loves what changed from 3.1. First, attack requirements is new. Attack requirements present means a condition the attacker can't control, like a race.
 
 14
-00:01:51.155 --> 00:02:00.600
+00:01:56.615 --> 00:02:06.815
 User interaction now has three values. Passive is ordinary and involuntary, like just viewing a page. Active means a deliberate action.
 
 15
-00:02:00.950 --> 00:02:06.870
+00:02:07.165 --> 00:02:13.237
 Scope is gone. The split between the vulnerable system and subsequent systems replaced it.
 
 16
-00:02:07.220 --> 00:02:15.745
+00:02:13.587 --> 00:02:22.084
 Temporal became Threat, with only exploit maturity left. And supplemental metrics add context, but they never change the score.
 
 17
-00:02:16.445 --> 00:02:26.210
-CVSS gives you severity. Now you need likelihood. EPSS is the probability a CVE gets exploited in the wild in the next 30 days.
+00:02:22.784 --> 00:02:34.264
+The severity score tells you how bad the flaw is. Now you need likelihood. The Exploit Prediction Scoring System is the probability a vulnerability gets exploited in the wild in the next 30 days.
 
 18
-00:02:26.560 --> 00:02:35.185
-Read the percentile too. Most CVEs score tiny, so an EPSS of 0.08 can still beat ninety percent of them.
+00:02:34.614 --> 00:02:44.505
+Read the percentile too. Most vulnerabilities score tiny, so an exploit prediction score of 0.08 can still beat ninety percent of them.
 
 19
-00:02:35.535 --> 00:02:44.405
-KEV is CISA's catalog of vulnerabilities with reliable evidence of exploitation. It's yes or no, and it's your strongest single signal.
+00:02:44.855 --> 00:02:57.887
+The Known Exploited Vulnerabilities catalog, from the Cybersecurity and Infrastructure Security Agency, lists vulnerabilities with reliable evidence of exploitation. It's yes or no, and your strongest single signal.
 
 20
-00:02:44.755 --> 00:02:54.040
-BOD 22-01 makes federal agencies fix KEV entries by their due dates. Kestrel isn't bound by it, but follows those dates anyway.
+00:02:58.237 --> 00:03:09.211
+Binding Operational Directive 22-01 makes federal agencies fix catalog entries by their due dates. Kestrel isn't bound by it, but follows those dates anyway.
 
 21
-00:02:54.390 --> 00:03:01.330
-One catch. If it's not in KEV, that doesn't prove it's safe. It may just not be listed yet.
+00:03:09.561 --> 00:03:16.415
+One catch. If it's not in the catalog, that doesn't prove it's safe. It may just not be listed yet.
 
 22
-00:03:02.030 --> 00:03:06.750
-SSVC skips the score entirely and asks four questions instead.
+00:03:17.115 --> 00:03:24.115
+Stakeholder-Specific Vulnerability Categorization skips the score entirely and asks four questions instead.
 
 23
-00:03:07.100 --> 00:03:15.025
+00:03:24.465 --> 00:03:31.756
 Is it being exploited? Can an attacker automate it? Do they get total control? And how much does it hit the mission?
 
 24
-00:03:15.375 --> 00:03:21.525
+00:03:32.106 --> 00:03:38.758
 The answers lead to one of four outcomes: Track, Track*, Attend, or Act.
 
 25
-00:03:21.875 --> 00:03:28.560
+00:03:39.108 --> 00:03:45.848
 Worst answer on all four means Act, right away. And every outcome comes with a reason anyone can check.
 
 26
-00:03:29.260 --> 00:03:37.770
-Kestrel pulls all of this into one rule, VM-STD-04. Risk is likelihood times impact, and R maps to a priority.
+00:03:46.548 --> 00:03:55.480
+Kestrel's prioritization standard pulls all of this into one rule. Risk is likelihood times impact, and that risk score maps to a priority.
 
 27
-00:03:38.120 --> 00:03:47.015
-Likelihood starts at 5 if it's in KEV, otherwise it comes from the EPSS band. Then subtract for exposure, but never below 1.
+00:03:55.830 --> 00:04:07.548
+Likelihood starts at 5 if it's in the Known Exploited Vulnerabilities catalog. Otherwise it comes from the exploit prediction score band. Then subtract for exposure, never below 1.
 
 28
-00:03:47.365 --> 00:03:54.400
-Impact comes from the asset's criticality, minus one if the CVSS 3.1 Base score is under 7.
+00:04:07.898 --> 00:04:16.952
+Impact comes from the asset's criticality, minus one if the version 3.1 Base severity score is under 7.
 
 29
-00:03:54.750 --> 00:04:01.190
-Multiply them. An R of 20 or more is P1, all the way down to P4 at 4 or less.
+00:04:17.302 --> 00:04:25.496
+Multiply them. A risk score of 20 or more is priority 1, all the way down to priority 4 at 4 or less.
 
 30
-00:04:01.540 --> 00:04:07.880
-And the override: any KEV finding on an internet-facing asset is P1, no matter what R says.
+00:04:25.846 --> 00:04:36.636
+And the override: any finding in the Known Exploited Vulnerabilities catalog on an internet-facing asset is priority 1, no matter what the risk score says.
 
 31
-00:04:08.580 --> 00:04:11.515
+00:04:37.336 --> 00:04:39.558
 Alright, three things for the exam.
 
 32
-00:04:11.865 --> 00:04:17.765
-CVSS measures severity, not risk. Risk is likelihood times impact.
+00:04:39.908 --> 00:04:47.466
+The Common Vulnerability Scoring System measures severity, not risk. Risk is likelihood times impact.
 
 33
-00:04:18.115 --> 00:04:25.415
-In 4.0, AT is a condition the attacker can't control, and SC, SI and SA replaced Scope.
+00:04:47.816 --> 00:04:59.588
+In 4.0, attack requirements is a condition the attacker can't control, and subsequent system confidentiality, integrity and availability replaced Scope.
 
 34
-00:04:25.765 --> 00:04:32.335
-EPSS is a probability, KEV is proof of exploitation, and SSVC gives you a decision.
+00:04:59.938 --> 00:05:08.394
+The exploit prediction score is a probability, the Known Exploited Vulnerabilities catalog is proof of exploitation, and the decision tree gives you a decision.
 
 35
-00:04:32.685 --> 00:04:41.885
-Now open the lab. You'll rank all 40 findings by CVSS alone, then by VM-STD-04, and see how different the lists look.
+00:05:08.744 --> 00:05:18.126
+Now open the lab. You'll rank all 40 findings by severity score alone, then by Kestrel's prioritization standard, and see how different the lists look.

@@ -4,182 +4,182 @@ window.SOC_VIDEOS["w12d1-cvss-prioritization"] = {
  "title": "Reading CVSS 4.0, and why severity is not risk",
  "src": "media/video/w12d1-cvss-prioritization.mp4",
  "poster": "media/video/w12d1-cvss-prioritization.jpg",
- "seconds": 283,
+ "seconds": 319,
  "cues": [
   {
    "start": 0.8,
-   "end": 8.135,
-   "text": "Sunday's scan gave you 40 findings, and IT can patch maybe a dozen this week. So which ones go first?"
+   "end": 7.927,
+   "text": "Sunday's scan gave you 40 findings, and the tech team can patch maybe a dozen this week. So which ones go first?"
   },
   {
-   "start": 8.485,
-   "end": 14.41,
+   "start": 8.277,
+   "end": 14.106,
    "text": "Sort by the scanner's score and you'll get the order wrong. Let's see why, and what fixes it."
   },
   {
-   "start": 15.11,
-   "end": 19.84,
+   "start": 14.806,
+   "end": 19.695,
    "text": "Keep this formula in your head: risk equals likelihood times impact."
   },
   {
-   "start": 20.19,
-   "end": 27.945,
-   "text": "CVSS mostly measures one thing, the technical severity of the flaw. It has no idea which server runs payroll."
+   "start": 20.045,
+   "end": 29.717,
+   "text": "The Common Vulnerability Scoring System mostly measures one thing, the technical severity of the flaw. It has no idea which server runs payroll."
   },
   {
-   "start": 28.295,
-   "end": 37.725,
-   "text": "Last quarter, Q4-03 scored a perfect 10. But it sat on a training PC with no network connection, so it ranked P4."
+   "start": 30.067,
+   "end": 39.265,
+   "text": "Last quarter, Q4-03 scored a perfect 10. But it sat on a training computer with no network connection, so it ranked priority 4."
   },
   {
-   "start": 38.075,
-   "end": 49.095,
-   "text": "Q4-11 scored lower, 9.1. But it was on the internet, listed in KEV, with an EPSS of 0.89. That was the P1."
+   "start": 39.615,
+   "end": 52.157,
+   "text": "Q4-11 scored lower, 9.1. But it was on the internet, in the Known Exploited Vulnerabilities catalog, with an exploit prediction score of 0.89. That was priority 1."
   },
   {
-   "start": 49.445,
-   "end": 54.135,
+   "start": 52.507,
+   "end": 57.47,
    "text": "The scanner shouted about the 10. The real risk was the 9.1."
   },
   {
-   "start": 54.835,
-   "end": 63.245,
-   "text": "Now, a 4.0 vector. It always starts with CVSS 4.0, then eleven Base metrics in a fixed order."
+   "start": 58.17,
+   "end": 66.253,
+   "text": "Now, a version 4.0 vector. It always starts with the scoring system's name and version, then eleven Base metrics in a fixed order."
   },
   {
-   "start": 63.595,
-   "end": 73.81,
+   "start": 66.603,
+   "end": 76.15,
    "text": "The first five are exploitability. This one reads: over the network, low complexity, no attack requirements, no privileges, no user needed."
   },
   {
-   "start": 74.16,
-   "end": 82.47,
+   "start": 76.5,
+   "end": 85.317,
    "text": "The next three are impact on the vulnerable system itself. Here, confidentiality, integrity and availability are all high."
   },
   {
-   "start": 82.82,
-   "end": 88.82,
+   "start": 85.667,
+   "end": 91.754,
    "text": "The last three are subsequent systems, anything beyond the flawed one. Here, none."
   },
   {
-   "start": 89.17,
-   "end": 99.43,
+   "start": 92.104,
+   "end": 102.439,
    "text": "That vector is a 9.3, Base only. The matching 3.1 vector is a 9.8. So always record the version, and never compare across them."
   },
   {
-   "start": 100.13,
-   "end": 110.805,
-   "text": "The exam loves what changed from 3.1. First, attack requirements is new. AT:P means a condition the attacker can't control, like a race."
+   "start": 103.139,
+   "end": 116.265,
+   "text": "The exam loves what changed from 3.1. First, attack requirements is new. Attack requirements present means a condition the attacker can't control, like a race."
   },
   {
-   "start": 111.155,
-   "end": 120.6,
+   "start": 116.615,
+   "end": 126.815,
    "text": "User interaction now has three values. Passive is ordinary and involuntary, like just viewing a page. Active means a deliberate action."
   },
   {
-   "start": 120.95,
-   "end": 126.87,
+   "start": 127.165,
+   "end": 133.237,
    "text": "Scope is gone. The split between the vulnerable system and subsequent systems replaced it."
   },
   {
-   "start": 127.22,
-   "end": 135.745,
+   "start": 133.587,
+   "end": 142.084,
    "text": "Temporal became Threat, with only exploit maturity left. And supplemental metrics add context, but they never change the score."
   },
   {
-   "start": 136.445,
-   "end": 146.21,
-   "text": "CVSS gives you severity. Now you need likelihood. EPSS is the probability a CVE gets exploited in the wild in the next 30 days."
+   "start": 142.784,
+   "end": 154.264,
+   "text": "The severity score tells you how bad the flaw is. Now you need likelihood. The Exploit Prediction Scoring System is the probability a vulnerability gets exploited in the wild in the next 30 days."
   },
   {
-   "start": 146.56,
-   "end": 155.185,
-   "text": "Read the percentile too. Most CVEs score tiny, so an EPSS of 0.08 can still beat ninety percent of them."
+   "start": 154.614,
+   "end": 164.505,
+   "text": "Read the percentile too. Most vulnerabilities score tiny, so an exploit prediction score of 0.08 can still beat ninety percent of them."
   },
   {
-   "start": 155.535,
-   "end": 164.405,
-   "text": "KEV is CISA's catalog of vulnerabilities with reliable evidence of exploitation. It's yes or no, and it's your strongest single signal."
+   "start": 164.855,
+   "end": 177.887,
+   "text": "The Known Exploited Vulnerabilities catalog, from the Cybersecurity and Infrastructure Security Agency, lists vulnerabilities with reliable evidence of exploitation. It's yes or no, and your strongest single signal."
   },
   {
-   "start": 164.755,
-   "end": 174.04,
-   "text": "BOD 22-01 makes federal agencies fix KEV entries by their due dates. Kestrel isn't bound by it, but follows those dates anyway."
+   "start": 178.237,
+   "end": 189.211,
+   "text": "Binding Operational Directive 22-01 makes federal agencies fix catalog entries by their due dates. Kestrel isn't bound by it, but follows those dates anyway."
   },
   {
-   "start": 174.39,
-   "end": 181.33,
-   "text": "One catch. If it's not in KEV, that doesn't prove it's safe. It may just not be listed yet."
+   "start": 189.561,
+   "end": 196.415,
+   "text": "One catch. If it's not in the catalog, that doesn't prove it's safe. It may just not be listed yet."
   },
   {
-   "start": 182.03,
-   "end": 186.75,
-   "text": "SSVC skips the score entirely and asks four questions instead."
+   "start": 197.115,
+   "end": 204.115,
+   "text": "Stakeholder-Specific Vulnerability Categorization skips the score entirely and asks four questions instead."
   },
   {
-   "start": 187.1,
-   "end": 195.025,
+   "start": 204.465,
+   "end": 211.756,
    "text": "Is it being exploited? Can an attacker automate it? Do they get total control? And how much does it hit the mission?"
   },
   {
-   "start": 195.375,
-   "end": 201.525,
+   "start": 212.106,
+   "end": 218.758,
    "text": "The answers lead to one of four outcomes: Track, Track*, Attend, or Act."
   },
   {
-   "start": 201.875,
-   "end": 208.56,
+   "start": 219.108,
+   "end": 225.848,
    "text": "Worst answer on all four means Act, right away. And every outcome comes with a reason anyone can check."
   },
   {
-   "start": 209.26,
-   "end": 217.77,
-   "text": "Kestrel pulls all of this into one rule, VM-STD-04. Risk is likelihood times impact, and R maps to a priority."
+   "start": 226.548,
+   "end": 235.48,
+   "text": "Kestrel's prioritization standard pulls all of this into one rule. Risk is likelihood times impact, and that risk score maps to a priority."
   },
   {
-   "start": 218.12,
-   "end": 227.015,
-   "text": "Likelihood starts at 5 if it's in KEV, otherwise it comes from the EPSS band. Then subtract for exposure, but never below 1."
+   "start": 235.83,
+   "end": 247.548,
+   "text": "Likelihood starts at 5 if it's in the Known Exploited Vulnerabilities catalog. Otherwise it comes from the exploit prediction score band. Then subtract for exposure, never below 1."
   },
   {
-   "start": 227.365,
-   "end": 234.4,
-   "text": "Impact comes from the asset's criticality, minus one if the CVSS 3.1 Base score is under 7."
+   "start": 247.898,
+   "end": 256.952,
+   "text": "Impact comes from the asset's criticality, minus one if the version 3.1 Base severity score is under 7."
   },
   {
-   "start": 234.75,
-   "end": 241.19,
-   "text": "Multiply them. An R of 20 or more is P1, all the way down to P4 at 4 or less."
+   "start": 257.302,
+   "end": 265.496,
+   "text": "Multiply them. A risk score of 20 or more is priority 1, all the way down to priority 4 at 4 or less."
   },
   {
-   "start": 241.54,
-   "end": 247.88,
-   "text": "And the override: any KEV finding on an internet-facing asset is P1, no matter what R says."
+   "start": 265.846,
+   "end": 276.636,
+   "text": "And the override: any finding in the Known Exploited Vulnerabilities catalog on an internet-facing asset is priority 1, no matter what the risk score says."
   },
   {
-   "start": 248.58,
-   "end": 251.515,
+   "start": 277.336,
+   "end": 279.558,
    "text": "Alright, three things for the exam."
   },
   {
-   "start": 251.865,
-   "end": 257.765,
-   "text": "CVSS measures severity, not risk. Risk is likelihood times impact."
+   "start": 279.908,
+   "end": 287.466,
+   "text": "The Common Vulnerability Scoring System measures severity, not risk. Risk is likelihood times impact."
   },
   {
-   "start": 258.115,
-   "end": 265.415,
-   "text": "In 4.0, AT is a condition the attacker can't control, and SC, SI and SA replaced Scope."
+   "start": 287.816,
+   "end": 299.588,
+   "text": "In 4.0, attack requirements is a condition the attacker can't control, and subsequent system confidentiality, integrity and availability replaced Scope."
   },
   {
-   "start": 265.765,
-   "end": 272.335,
-   "text": "EPSS is a probability, KEV is proof of exploitation, and SSVC gives you a decision."
+   "start": 299.938,
+   "end": 308.394,
+   "text": "The exploit prediction score is a probability, the Known Exploited Vulnerabilities catalog is proof of exploitation, and the decision tree gives you a decision."
   },
   {
-   "start": 272.685,
-   "end": 281.885,
-   "text": "Now open the lab. You'll rank all 40 findings by CVSS alone, then by VM-STD-04, and see how different the lists look."
+   "start": 308.744,
+   "end": 318.126,
+   "text": "Now open the lab. You'll rank all 40 findings by severity score alone, then by Kestrel's prioritization standard, and see how different the lists look."
   }
  ]
 };

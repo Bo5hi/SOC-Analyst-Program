@@ -1,129 +1,129 @@
 WEBVTT
 
 1
-00:00:00.800 --> 00:00:06.550
+00:00:00.800 --> 00:00:06.412
 When malware wants to survive a reboot, it has to write itself somewhere Windows reads at startup.
 
 2
-00:00:06.900 --> 00:00:12.345
+00:00:06.762 --> 00:00:11.856
 That's good news for you, because the list of those places is short, and it's well known.
 
 3
-00:00:13.045 --> 00:00:20.070
+00:00:12.556 --> 00:00:20.094
 Persistence is any method that lets an attacker keep access across reboots, logoffs and password changes.
 
 4
-00:00:20.420 --> 00:00:27.775
+00:00:20.444 --> 00:00:29.163
 Malware that runs once is gone after a reboot. Malware that registers itself to start every time is a long-term problem.
 
 5
-00:00:28.125 --> 00:00:35.635
+00:00:29.513 --> 00:00:36.621
 But here's the gift. To survive, it has to write something to a place Windows reads at startup, and that list is short.
 
 6
-00:00:35.985 --> 00:00:41.110
+00:00:36.971 --> 00:00:42.621
 So you don't need to know what the malware is. You just need to know where it hooks in.
 
 7
-00:00:41.460 --> 00:00:55.220
-That's your job on KST-ENG-WS-007, Brian Wells's engineering desktop. The EDR caught rundll32 talking to an IP no other Kestrel host has ever contacted.
+00:00:42.971 --> 00:00:58.540
+That's your job on KST-ENG-WS-007, Brian Wells's engineering desktop. The endpoint agent caught rundll32 talking to an address no other Kestrel host has ever contacted.
 
 8
-00:00:55.920 --> 00:00:58.300
+00:00:59.240 --> 00:01:01.309
 Here are the four you'll see most.
 
 9
-00:00:58.650 --> 00:01:05.735
-Run keys are the oldest trick and still the most common. An HKCU entry starts when that one user logs on.
+00:01:01.659 --> 00:01:11.413
+Run keys are the oldest trick and still the most common. An entry in the current user's registry hive starts when that one user logs on.
 
 10
-00:01:06.085 --> 00:01:14.630
-An HKLM entry starts for every user and needs admin rights to create. So if you find one, the attacker already had elevation.
+00:01:11.763 --> 00:01:21.483
+An entry in the machine-wide registry hive starts for every user and needs admin rights to create. So if you find one, the attacker already had elevation.
 
 11
-00:01:14.980 --> 00:01:20.650
+00:01:21.833 --> 00:01:26.536
 The Startup folder is the same idea. Drop a file in it, and it runs at logon.
 
 12
-00:01:21.000 --> 00:01:31.710
+00:01:26.886 --> 00:01:37.418
 Services start at boot, before anyone logs on, usually as LocalSystem. Event 7045, a service was installed, is one of the best events you've got.
 
 13
-00:01:32.060 --> 00:01:41.785
+00:01:37.768 --> 00:01:49.392
 Scheduled tasks can run at boot, at logon or on a timer. Attackers bury them among the real Microsoft tasks, with names that sound like maintenance.
 
 14
-00:01:42.485 --> 00:01:51.540
-Now the stealthier ones. WMI event subscriptions live in the WMI repository, not in a file or a familiar registry key.
+00:01:50.092 --> 00:02:00.310
+Now the stealthier ones. Windows Management Instrumentation event subscriptions live in their own repository, not in a file or a familiar registry key.
 
 15
-00:01:51.890 --> 00:02:01.445
+00:02:00.660 --> 00:02:10.636
 They have three parts. The filter is the trigger, the consumer is what runs, and the binding ties them together. No binding, nothing fires.
 
 16
-00:02:01.795 --> 00:02:11.615
+00:02:10.986 --> 00:02:24.967
 Winlogon: Userinit should be userinit.exe with a trailing comma, and Shell should be explorer.exe. Anything added runs at every logon.
 
 17
-00:02:11.965 --> 00:02:22.340
-IFEO: set a Debugger on sethc.exe, the Sticky Keys program, point it at cmd.exe, and you get a SYSTEM prompt right from the logon screen.
+00:02:25.317 --> 00:02:40.716
+Image File Execution Options: set a Debugger on sethc.exe, the Sticky Keys program, point it at cmd.exe, and you get a system-level command prompt right from the logon screen.
 
 18
-00:02:22.690 --> 00:02:32.745
-And COM hijacking. Windows checks HKCU before HKLM for COM objects, so a normal user can point a trusted program at a malicious DLL.
+00:02:41.066 --> 00:02:52.220
+And Component Object Model hijacking. Windows checks the current user's registry hive before the machine-wide one, so a normal user can point a trusted program at a malicious library.
 
 19
-00:02:33.445 --> 00:02:44.510
+00:02:52.920 --> 00:03:03.798
 So how do you check all of this? Autoruns shows every autostart location in one place. Its command-line twin, autorunsc, is what you run through live response.
 
 20
-00:02:44.860 --> 00:02:54.655
+00:03:04.148 --> 00:03:13.509
 Turn on signature checks. Not verified means the signature is missing or invalid. The company name beside it is just text, and anyone can fake that.
 
 21
-00:02:55.005 --> 00:03:01.075
+00:03:13.859 --> 00:03:20.752
 Now the trap. Hide Microsoft entries hides any entry whose image is Microsoft-signed.
 
 22
-00:03:01.425 --> 00:03:11.240
-So a task running PowerShell with an encoded command, a WMI consumer running mshta, or a Debugger set to cmd.exe all vanish.
+00:03:21.102 --> 00:03:35.746
+So a task running PowerShell with an encoded command, a Windows Management Instrumentation consumer running mshta, or a Debugger set to cmd.exe all vanish.
 
 23
-00:03:11.590 --> 00:03:19.745
-Turn the filter off for tasks, WMI, image hijacks and Winlogon, and read the launch string, not just the image.
+00:03:36.096 --> 00:03:46.834
+Turn the filter off for tasks, Windows Management Instrumentation, image hijacks and Winlogon, and read the launch string, not just the image.
 
 24
-00:03:20.445 --> 00:03:27.810
+00:03:47.534 --> 00:03:55.467
 Here's the order of work. Volatile first: save the process tree and network connections before anything changes.
 
 25
-00:03:28.160 --> 00:03:37.010
+00:03:55.817 --> 00:04:05.029
 Then export every autostart entry with signatures and hashes, filters off. Start with the unverified entries and VirusTotal hits.
 
 26
-00:03:37.360 --> 00:03:46.715
+00:04:05.379 --> 00:04:15.548
 Tie each finding to something else: a running process, a file, a connection or a log event. Two independent pieces of evidence make it solid.
 
 27
-00:03:47.065 --> 00:03:56.105
+00:04:15.898 --> 00:04:24.463
 And don't clean up yet. Delete one Run key while three others survive, and you've told the attacker you're watching. Remove everything at once.
 
 28
-00:03:56.805 --> 00:03:59.740
+00:04:25.163 --> 00:04:27.467
 Alright, three things for the exam.
 
 29
-00:04:00.090 --> 00:04:11.160
-Persistence has to land in a short list of places: Run keys, the Startup folder, services, tasks, WMI, Winlogon, IFEO and COM.
+00:04:27.817 --> 00:04:45.850
+Persistence has to land in a short list of places: Run keys, the Startup folder, services, tasks, Windows Management Instrumentation, Winlogon, Image File Execution Options and Component Object Model hijacks.
 
 30
-00:04:11.510 --> 00:04:22.620
-Event 7045 means a new service. 4698 means a new scheduled task. And WMI persistence needs a filter, a consumer and a binding.
+00:04:46.200 --> 00:04:58.858
+Event 7045 means a new service. 4698 means a new scheduled task. And Windows Management Instrumentation persistence needs a filter, a consumer and a binding.
 
 31
-00:04:22.970 --> 00:04:30.270
+00:04:59.208 --> 00:05:08.035
 And hiding Microsoft-signed entries also hides abused tools like PowerShell and mshta. Always read the launch string.
 
 32
-00:04:30.620 --> 00:04:39.975
+00:05:08.385 --> 00:05:18.368
 Now open the lab. Five persistence mechanisms are planted on KST-ENG-WS-007. Find all five.

@@ -1,117 +1,117 @@
 WEBVTT
 
 1
-00:00:00.800 --> 00:00:09.230
-An advisory lands with a list of IP addresses and hashes, plus a section on how the actor operates. Which part deserves your time?
+00:00:00.800 --> 00:00:09.414
+An advisory lands with a list of network addresses and hashes, plus a section on how the actor operates. Which part deserves your time?
 
 2
-00:00:09.580 --> 00:00:13.845
+00:00:09.764 --> 00:00:14.157
 That's today's question, and the Pyramid of Pain is how you answer it.
 
 3
-00:00:14.545 --> 00:00:23.940
-You're working with two kinds of evidence. An IOC, an indicator of compromise, is an artifact that shows a system was probably compromised.
+00:00:14.857 --> 00:00:23.274
+You're working with two kinds of evidence. An indicator of compromise is an artifact that shows a system was probably compromised.
 
 4
-00:00:24.290 --> 00:00:32.995
-A hash, a C2 domain, an IP address, a file path. You usually match it exactly, and often after the fact.
+00:00:23.624 --> 00:00:33.245
+A hash, a command-and-control domain, a network address, a file path. You usually match it exactly, and often after the fact.
 
 5
-00:00:33.345 --> 00:00:42.255
-TTPs, tactics, techniques and procedures, describe how a particular actor operates. Think ATT&CK techniques.
+00:00:33.595 --> 00:00:41.339
+Tactics, techniques and procedures describe how a particular actor operates. Think ATT&CK techniques.
 
 6
-00:00:42.605 --> 00:00:52.490
-For example: the actor creates scheduled tasks under fake Windows folders, and dumps LSASS with rundll32 and comsvcs.dll.
+00:00:41.689 --> 00:00:56.665
+For example: the actor creates scheduled tasks under fake Windows folders, and dumps the Local Security Authority process with rundll32 and comsvcs.dll.
 
 7
-00:00:52.840 --> 00:00:58.215
+00:00:57.015 --> 00:01:02.178
 Detect that behavior, and you still catch them after they change their tools or their servers.
 
 8
-00:00:58.915 --> 00:01:05.445
+00:01:02.878 --> 00:01:09.422
 David Bianco's Pyramid of Pain ranks indicators by how much it hurts the attacker when you detect and block them.
 
 9
-00:01:05.795 --> 00:01:13.185
+00:01:09.772 --> 00:01:17.821
 At the bottom, hash values. Trivial. Change one byte or recompile, and the hash is brand new.
 
 10
-00:01:13.535 --> 00:01:19.265
-IP addresses are easy. A cloud server or a proxy gives them a new one in seconds.
+00:01:18.171 --> 00:01:23.628
+Network addresses are easy. A cloud server or a proxy gives them a new one in seconds.
 
 11
-00:01:19.615 --> 00:01:25.290
+00:01:23.978 --> 00:01:29.290
 Domain names are simple. Registering a new one costs a few dollars and a few minutes.
 
 12
-00:01:25.640 --> 00:01:35.900
+00:01:29.640 --> 00:01:40.452
 Network and host artifacts, like a distinctive user agent or a scheduled task name, are annoying. The attacker has to change their tool's configuration and redeploy it.
 
 13
-00:01:36.250 --> 00:01:41.310
+00:01:40.802 --> 00:01:44.806
 Tools are challenging. They have to find or build a new one, and test it.
 
 14
-00:01:41.660 --> 00:01:48.075
-And at the top, TTPs. Tough. Now they have to learn and practice a whole new way of operating.
+00:01:45.156 --> 00:01:53.149
+And at the top, tactics, techniques and procedures. Tough. Now they have to learn and practice a whole new way of operating.
 
 15
-00:01:48.775 --> 00:01:56.945
-Remember yesterday's four levels of intelligence? Raw indicators are technical intelligence. TTPs are tactical.
+00:01:53.849 --> 00:02:01.731
+Remember yesterday's four levels of intelligence? Raw indicators are technical intelligence. Tactics, techniques and procedures are tactical.
 
 16
-00:01:57.295 --> 00:02:05.125
-Technical intel is the easiest to automate, and the quickest to go stale, because attackers swap IPs and recompile malware cheaply.
+00:02:02.081 --> 00:02:09.561
+Technical intel is the easiest to automate, and the quickest to go stale, because attackers swap addresses and recompile malware cheaply.
 
 17
-00:02:05.475 --> 00:02:10.780
+00:02:09.911 --> 00:02:14.761
 Tactical intel lasts much longer, because changing how you operate is expensive.
 
 18
-00:02:11.130 --> 00:02:16.405
-So a SOC that only matches IOCs is always one infrastructure change behind.
+00:02:15.111 --> 00:02:20.706
+So a security team that only matches indicators of compromise is always one infrastructure change behind.
 
 19
-00:02:16.755 --> 00:02:25.385
-You saw it in yesterday's feedback example, too. Tier 3 said the indicators were stale, but the TTP section led to a finding.
+00:02:21.056 --> 00:02:29.221
+You saw it in yesterday's feedback example, too. Tier 3 said the indicators were stale, but the section on the actor's techniques led to a finding.
 
 20
-00:02:26.085 --> 00:02:35.120
-Now, that doesn't make IOCs worthless. They're fast to deploy, almost never a false positive when they're correct, and great for scoping.
+00:02:29.921 --> 00:02:40.339
+Now, that doesn't make indicators of compromise worthless. They're fast to deploy, almost never a false positive when they're correct, and great for scoping.
 
 21
-00:02:35.470 --> 00:02:42.795
+00:02:40.689 --> 00:02:47.651
 Block the recent, specific ones. Use the older ones for retrospective searches back through your stored logs.
 
 22
-00:02:43.145 --> 00:02:51.915
-TTPs are what you hunt. You look for the behavior itself, and a good hunt becomes a detection that survives the attacker's next tool swap.
+00:02:48.001 --> 00:02:57.136
+The actor's techniques are what you hunt. You look for the behavior itself, and a good hunt becomes a detection that survives the attacker's next tool swap.
 
 23
-00:02:52.265 --> 00:02:59.990
-So if an advisory's IPs are months old, but it describes how the actor sets up persistence, you hunt for that persistence.
+00:02:57.486 --> 00:03:04.560
+So if an advisory's addresses are months old, but it describes how the actor sets up persistence, you hunt for that persistence.
 
 24
-00:03:00.340 --> 00:03:06.480
-Go ahead and block the old IPs too, it's cheap. It just shouldn't be your main response.
+00:03:04.910 --> 00:03:11.294
+Go ahead and block the old addresses too, it's cheap. It just shouldn't be your main response.
 
 25
-00:03:07.180 --> 00:03:10.480
+00:03:11.994 --> 00:03:14.278
 Alright, three things to take into the exam.
 
 26
-00:03:10.830 --> 00:03:17.280
-The easiest indicator for an attacker to change is a hash value. The hardest is their TTPs.
+00:03:14.628 --> 00:03:21.304
+The easiest indicator for an attacker to change is a hash value. The hardest is their tactics, techniques and procedures.
 
 27
-00:03:17.630 --> 00:03:25.180
-Raw indicators are technical intelligence, and they go stale fast. TTPs are tactical, and they last.
+00:03:21.654 --> 00:03:30.210
+Raw indicators are technical intelligence, and they go stale fast. Tactics, techniques and procedures are tactical, and they last.
 
 28
-00:03:25.530 --> 00:03:33.300
-And when an advisory's indicators are old, the most useful part is the TTPs and the detection guidance, not the IP list.
+00:03:30.560 --> 00:03:39.889
+And when an advisory's indicators are old, the most useful part is the actor's techniques and the detection guidance, not the address list.
 
 29
-00:03:33.650 --> 00:03:43.205
+00:03:40.239 --> 00:03:49.966
 Now head to the lab. You'll build the SLAG RIVER event, then sweep 30 days of logs for its indicators. Watch which ones still turn anything up.

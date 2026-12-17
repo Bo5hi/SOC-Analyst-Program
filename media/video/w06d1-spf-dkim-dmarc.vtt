@@ -1,137 +1,137 @@
 WEBVTT
 
 1
-00:00:00.800 --> 00:00:07.440
-Almost every header question comes down to three checks: SPF, DKIM and DMARC.
+00:00:00.800 --> 00:00:13.371
+Almost every header question comes down to three checks: Sender Policy Framework, DomainKeys Identified Mail, and Domain-based Message Authentication, Reporting and Conformance.
 
 2
-00:00:07.790 --> 00:00:14.450
+00:00:13.721 --> 00:00:20.404
 Each one asks a different question. Mix them up and you'll misread the header, so let's take them one at a time.
 
 3
-00:00:15.150 --> 00:00:19.960
+00:00:21.104 --> 00:00:24.930
 First, a quick reminder. Every email has two senders.
 
 4
-00:00:20.310 --> 00:00:28.405
-The envelope sender is the MAIL FROM in the SMTP conversation. Servers use it, and it ends up in the Return-Path header.
+00:00:25.280 --> 00:00:34.912
+The envelope sender is the MAIL FROM in the conversation between mail servers. Servers use it, and it ends up in the Return-Path header.
 
 5
-00:00:28.755 --> 00:00:34.315
+00:00:35.262 --> 00:00:40.985
 The header From is inside the message. That's the one the user actually sees in Outlook.
 
 6
-00:00:34.665 --> 00:00:42.685
-Nothing in SMTP forces those two to match. SPF, DKIM and DMARC exist to close that gap.
+00:00:41.335 --> 00:00:48.144
+Nothing in the mail protocol forces those two to match. These three checks exist to close that gap.
 
 7
-00:00:43.385 --> 00:00:52.970
-SPF asks: is this server allowed to send for this domain? The receiver takes the MAIL FROM domain and checks the connecting IP against its SPF record.
+00:00:48.844 --> 00:01:01.267
+The Sender Policy Framework asks: is this server allowed to send for this domain? The receiver takes the MAIL FROM domain and checks the connecting address against its published list.
 
 8
-00:00:53.320 --> 00:01:00.095
+00:01:01.617 --> 00:01:09.339
 Kestrel's record lists exactly two addresses, then ends in dash all. Anything else is a hard fail.
 
 9
-00:01:00.445 --> 00:01:09.275
+00:01:09.689 --> 00:01:21.700
 Tilde all is a softfail: accept it, but treat it as suspicious. Question mark all is neutral. And none means there's no record.
 
 10
-00:01:09.625 --> 00:01:17.075
-So when a partsfinder server sends with a Kestrel address in MAIL FROM, it isn't on the list. SPF fails.
+00:01:22.050 --> 00:01:31.346
+So when a partsfinder server sends with a Kestrel address in MAIL FROM, it isn't on the list. The sender policy check fails.
 
 11
-00:01:17.425 --> 00:01:27.470
-Two limits. SPF checks the envelope, not the From the user sees. And it breaks on plain forwarding, because the forwarder's IP was never listed.
+00:01:31.696 --> 00:01:43.290
+Two limits. The sender policy checks the envelope, not the From the user sees. And it breaks on plain forwarding, because the forwarder's address was never listed.
 
 12
-00:01:28.170 --> 00:01:34.470
-DKIM asks something different: did this domain sign the message, and has it changed since?
+00:01:43.990 --> 00:01:51.803
+DomainKeys Identified Mail asks something different: did this domain sign the message, and has it changed since?
 
 13
-00:01:34.820 --> 00:01:41.000
+00:01:52.153 --> 00:01:58.174
 The sender hashes the body, then signs that hash along with a list of headers, using its private key.
 
 14
-00:01:41.350 --> 00:01:51.200
-Two tags matter most. d= is the signing domain. s= is the selector, which tells the receiver where to find the public key in DNS.
+00:01:58.524 --> 00:02:09.400
+Two tags matter most. d= is the signing domain. s= is the selector, which tells the receiver where to find the public key in the domain's records.
 
 15
-00:01:51.550 --> 00:01:58.735
+00:02:09.750 --> 00:02:16.383
 Pass means it verified. Fail means something in the signed content changed. None means nobody signed it.
 
 16
-00:01:59.085 --> 00:02:08.680
-Unlike SPF, DKIM survives forwarding, because the signature travels inside the message. But a mailing list footer or a link rewrite breaks it.
+00:02:16.733 --> 00:02:27.198
+Unlike the sender policy, this signature survives forwarding, because it travels inside the message. But a mailing list footer or a link rewrite breaks it.
 
 17
-00:02:09.380 --> 00:02:17.370
-DMARC is the one that connects all this to what the user actually sees. It ties SPF and DKIM to the domain in the From header.
+00:02:27.898 --> 00:02:37.791
+The third check, the domain's policy check, connects all this to what the user actually sees. It ties the other two checks to the domain in the From header.
 
 18
-00:02:17.720 --> 00:02:25.420
-To pass, it needs one of two things. Either SPF passed, and the MAIL FROM domain lines up with the From domain.
+00:02:38.141 --> 00:02:46.055
+To pass, it needs one of two things. Either the sender policy passed, and the MAIL FROM domain lines up with the From domain.
 
 19
-00:02:25.770 --> 00:02:33.250
-Or DKIM passed, and the d= domain lines up with the From domain. That lining up is called alignment.
+00:02:46.405 --> 00:02:54.165
+Or the signature passed, and the d= domain lines up with the From domain. That lining up is called alignment.
 
 20
-00:02:33.600 --> 00:02:41.170
+00:02:54.515 --> 00:03:02.979
 Relaxed alignment is the default. It just needs the same organizational domain. Strict needs an exact match.
 
 21
-00:02:41.870 --> 00:02:47.450
+00:03:03.679 --> 00:03:09.783
 Let's try it. The message is From statements@fprairiebank.example.
 
 22
-00:02:47.800 --> 00:02:58.670
-SPF passed for the mailer's domain, which doesn't align. But DKIM passed for fprairiebank itself. One aligned pass is enough, so DMARC passes.
+00:03:10.133 --> 00:03:23.218
+The sender policy passed for the mailer's domain, which doesn't align. But the signature passed for fprairiebank itself. One aligned pass is enough, so the policy check passes.
 
 23
-00:02:59.020 --> 00:03:07.580
-Here both pass, but only for the mailer's domains. Neither matches the From. DMARC fails, even with two passes.
+00:03:23.568 --> 00:03:32.800
+Here both pass, but only for the mailer's domains. Neither matches the From. The policy check fails, even with two passes.
 
 24
-00:03:07.930 --> 00:03:16.330
-And here SPF passed for a bounce subdomain of fprairiebank. Under relaxed alignment, that counts. Pass.
+00:03:33.150 --> 00:03:42.669
+And here the sender policy passed for a bounce subdomain of fprairiebank. Under relaxed alignment, that counts. Pass.
 
 25
-00:03:16.680 --> 00:03:26.315
-When DMARC fails, the receiver applies the domain's policy. And attackers love domains stuck at p=none: reports, but no protection.
+00:03:43.019 --> 00:03:55.583
+When the policy check fails, the receiver applies the domain's published policy. And attackers love domains stuck at p=none: reports, but no protection.
 
 26
-00:03:27.015 --> 00:03:37.445
+00:03:56.283 --> 00:04:08.556
 You'll find all three results in one header: Authentication-Results. Only trust the one your own gateway stamped, here mx1.kestrelmfg.example.
 
 27
-00:03:37.795 --> 00:03:47.470
-smtp.mailfrom is the domain SPF checked. header.d is the DKIM signer. And header.from is the domain DMARC protected.
+00:04:08.906 --> 00:04:21.161
+smtp.mailfrom is the domain the sender policy checked. header.d is the signing domain. And header.from is the domain the policy check protected.
 
 28
-00:03:47.820 --> 00:03:55.190
+00:04:21.511 --> 00:04:29.631
 p= is the published policy. dis= is the disposition: what actually happened to this message.
 
 29
-00:03:55.540 --> 00:04:04.190
+00:04:29.981 --> 00:04:38.525
 One warning. A pass only means the domain really sent it. A lookalike domain or a hijacked supplier mailbox can pass all three.
 
 30
-00:04:04.890 --> 00:04:07.730
+00:04:39.225 --> 00:04:41.368
 Okay, three things for the exam.
 
 31
-00:04:08.080 --> 00:04:12.195
-SPF checks the envelope sender against the IP that connected.
+00:04:41.718 --> 00:04:46.478
+The Sender Policy Framework checks the envelope sender against the address that connected.
 
 32
-00:04:12.545 --> 00:04:16.290
-DKIM checks a signature for the d= domain.
+00:04:46.828 --> 00:04:52.317
+DomainKeys Identified Mail checks a signature for the d= domain.
 
 33
-00:04:16.640 --> 00:04:22.200
-DMARC checks alignment with the From header. And p=none means monitor only.
+00:04:52.667 --> 00:05:02.310
+Domain-based Message Authentication, Reporting and Conformance checks alignment with the From header. And p=none means monitor only.
 
 34
-00:04:22.550 --> 00:04:28.175
+00:05:02.660 --> 00:05:08.237
 Now head to the lab and work the Monday queue: eleven reported emails and gateway alerts.
