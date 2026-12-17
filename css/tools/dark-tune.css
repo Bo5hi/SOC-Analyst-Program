@@ -1,0 +1,44 @@
+/* Dark mode hand fixes for the in-site tools, on top of the generated css/tools/dark.css.
+   Use this file for colors that are written in the tools' JavaScript, or where the generated colors need a nudge.
+   Rule of thumb: every label must stay readable (contrast 4.5:1, or 3:1 for large text). */
+@media screen {
+  /* Badges and buttons with white labels: a slightly deeper shade of the same color so the label reads well on a dark page. */
+  html[data-theme="dark"] .cases-navcnt-hot { background: #c9302c; }
+  html[data-theme="dark"] .cases-av { background: #4a6698; }
+  html[data-theme="dark"] .cases-sev2 { background: #f0a020; color: #1d1a10; }
+  html[data-theme="dark"] .cases-sev3 { background: #c4461a; }
+  html[data-theme="dark"] .edr-count { background: #d02a31; }
+  html[data-theme="dark"] .intel-sm-on, html[data-theme="dark"] .intel-sm-on:hover { background: #08699e; }
+  html[data-theme="dark"] .intel-tc-green { background: #2a7d00; }
+  html[data-theme="dark"] .irc-st-open, html[data-theme="dark"] .irc-st-saved { background: #247a3a; }
+  html[data-theme="dark"] .mh-mark-ok { background: #1a7a35; }
+  html[data-theme="dark"] .rx-brand-mark { background: #2f6fd0; }
+  html[data-theme="dark"] .scn-btn-pri { background: #236aa6; }
+  /* Scanner severity counts: keep the severity colors, use dark numbers on the light ones (as Low already does). */
+  html[data-theme="dark"] .scn-sb-medium, html[data-theme="dark"] .scn-pill-medium, html[data-theme="dark"] .scn-rep-medium { color: #2b1704; }
+  html[data-theme="dark"] .scn-sb-log, html[data-theme="dark"] .scn-pill-log, html[data-theme="dark"] .scn-rep-log { color: #0a2131; }
+  html[data-theme="dark"] .scn-sb-high, html[data-theme="dark"] .scn-pill-high, html[data-theme="dark"] .scn-rep-high { background: #c93842; }
+  html[data-theme="dark"] .soar-av { background: #1f78b4; }
+  html[data-theme="dark"] .terminal-ico-sh { background: #b8461d; }
+  html[data-theme="dark"] .rx-panel-h, html[data-theme="dark"] .rx-lvl { color: #a3a8ae; }
+  html[data-theme="dark"] .irc-muted { color: #aab2cc; }
+  html[data-theme="dark"] .yara-file { color: #6cb6ff; }
+
+  /* Yellow walkthrough boxes: the same quiet amber as the site's own notes. */
+  html[data-theme="dark"] .cases-guide, html[data-theme="dark"] .irc-guide { background: #29231a; border-color: #5c4b24; }
+
+  /* Severity counts colored by xdr.js (Elastic UI dark shades of the same severity colors). */
+  html[data-theme="dark"] .xdr-sev-n[style*="#BD271E" i] { color: #f86b63 !important; }
+  html[data-theme="dark"] .xdr-sev-n[style*="#B88514" i] { color: #f0c05a !important; }
+  html[data-theme="dark"] .xdr-sev-n[style*="#006BB8" i] { color: #36a2ef !important; }
+  html[data-theme="dark"] .xdr-sev-n[style*="#00807A" i] { color: #3ccfc4 !important; }
+
+  /* Light chart tracks and "Other" series drawn in the tools' JavaScript. */
+  html[data-theme="dark"] .tool-host svg [stroke="#EEF0F3" i], html[data-theme="dark"] .tool-host svg [stroke="#e3e7ec" i] { stroke: #343741; }
+  html[data-theme="dark"] .tool-host svg [fill="#D3DAE6" i] { fill: #535966; }
+  html[data-theme="dark"] .tool-host svg circle[fill="#343741"] { fill: #5a6070; }
+
+  /* Packet analyzer toolbar icons drawn in dark gray: lighter gray on the dark toolbar, like the desktop app's dark theme. */
+  html[data-theme="dark"] .pk-app svg [stroke="#555"], html[data-theme="dark"] .pk-app svg [stroke="#777"], html[data-theme="dark"] .pk-app svg [stroke="#888"], html[data-theme="dark"] .pk-app svg [stroke="#999"], html[data-theme="dark"] .pk-app svg [stroke="#7a7a7a"] { stroke: #b4b4b4; }
+  html[data-theme="dark"] .pk-app svg [fill="#7a7a7a"], html[data-theme="dark"] .pk-app svg [fill="#a0a0a0"] { fill: #b4b4b4; }
+}

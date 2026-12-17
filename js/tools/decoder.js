@@ -1059,7 +1059,32 @@
         s.textContent = '#banner a[data-target="#download-modal"]{display:none!important}';
         d.head.appendChild(s);
       } catch (e) {}
+      themeFrame(frame);
     });
+  }
+  // Follow the site's dark mode with CyberChef's own Dark theme (Classic in light mode).
+  function siteTheme() { return document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'classic'; }
+  function themeFrame(frame) {
+    var tries = 0;
+    (function apply() {
+      if (!document.body.contains(frame)) return;
+      var w; try { w = frame.contentWindow; } catch (e) { return; }
+      var opt = w && w.app && w.app.manager && w.app.manager.options;
+      if (!opt || !opt.changeTheme) { if (++tries < 60) setTimeout(apply, 250); return; }
+      // light mode: whatever theme the student picked in CyberChef's own Options (default Classic)
+      try { opt.changeTheme(siteTheme() === 'dark' ? 'dark' : ((w.app.options && w.app.options.theme) || 'classic')); } catch (e) {}
+    })();
+  }
+  var themeWatch = null;
+  function watchTheme(getFrame) {
+    if (themeWatch) themeWatch.disconnect();
+    if (!window.MutationObserver) return;
+    themeWatch = new MutationObserver(function () {
+      var f = getFrame();
+      if (!f || !document.body.contains(f)) { themeWatch.disconnect(); themeWatch = null; return; }
+      themeFrame(f);
+    });
+    themeWatch.observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
   }
   function evPreview(s) {
     s = String(s || '');
@@ -1099,6 +1124,7 @@
 
     var frame = host.querySelector('.emb-frame');
     fitFrame(frame);
+    watchTheme(function () { return frame; });
     function load(input, recipe) {
       var n = frame.cloneNode(false);
       n.src = ccSrc(input, recipe);
